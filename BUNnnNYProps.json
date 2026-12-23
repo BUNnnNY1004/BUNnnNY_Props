@@ -6,6 +6,7 @@
         "Electronics & Appliances/Clocks & Timepieces",
         "Food & Kitchen/Cookware",
         "Food & Kitchen/Drinks",
+        "Food & Kitchen/Tableware",
         "Food & Kitchen/Utensils",
         "Industrial & Infrastructure/Gears",
         "Lighting/Street & Outdoor"
@@ -54,6 +55,24 @@
             "size": 92985,
             "columns": 8,
             "rows": 3,
+            "cellPixels": 256
+        },
+        {
+            "id": "food-kitchen-tableware-01",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/food-kitchen-tableware-01-18771d7b.jpg",
+            "sha256": "18771d7b5ae09e10e0b39002e5cd1ba984991785cbd2e2a4b2a4ed825118ee7d",
+            "size": 232080,
+            "columns": 8,
+            "rows": 8,
+            "cellPixels": 256
+        },
+        {
+            "id": "food-kitchen-tableware-02",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/food-kitchen-tableware-02-51118e29.jpg",
+            "sha256": "51118e295c18eda3a13ed2f7502d3136f242fed49699a5c8c02436292f33cf93",
+            "size": 53394,
+            "columns": 8,
+            "rows": 2,
             "cellPixels": 256
         },
         {
@@ -8324,6 +8343,2987 @@
             ],
             "sheet": "food-kitchen-drinks-01",
             "cell": 21,
+            "hidden": false
+        },
+        {
+            "id": "bowl-batter",
+            "name": "Batter Bowl",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-batter-1.0.0.unitypackage",
+            "sha256": "1f987e87fea51f3ebfbdf669e9af425e0fbf741e9eb9cf4aa28414de2e809ecd",
+            "size": 1020574,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-batter",
+            "prefab": "73ea36a9684ddc84fa9632c2dfc9eb4b",
+            "manifest": "d7f755ad9aab8f5489f48ac9f9a09022",
+            "guids": [
+                "2f75dc2a7d90f9d488360e1b9453543b",
+                "6d52725e72c28134ca6d70348bba9256",
+                "73ea36a9684ddc84fa9632c2dfc9eb4b",
+                "886240e4c0aa7be4999b2f1db6bd9554",
+                "8b8630e64dcf77248a5c407399e4205d",
+                "e6cee159a042690488eac03dfa03ca56",
+                "ecd323366201a9d41af976d61f1f41c3"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-batter/Materials/Grip.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-batter/Models/bowl-batter.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-batter/bowl-batter.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-batter",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-batter/Materials/Bowl.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-batter/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-batter/Models"
+            ],
+            "content": "5feac603cc5b56a540eac1adbe8697a1269264d2cde202387d5918ecae9c53db",
+            "parts": [
+                "Bowl",
+                "Grip"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 0,
+            "hidden": false
+        },
+        {
+            "id": "bowl-blue-pattern",
+            "name": "Blue Pattern Bowl",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-blue-pattern-1.0.0.unitypackage",
+            "sha256": "e83767bc87c29bc6e53ef7f52bbbc1938a989a68680047bc2cb2cddea476d89b",
+            "size": 299113,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-blue-pattern",
+            "prefab": "b028e4b8f456e654c854184f87a9230a",
+            "manifest": "63e17fe7ca761de4bbd4d78f86d26cdf",
+            "guids": [
+                "3f9f7f7b27b54f242bed65e33a9baf66",
+                "520cc26f8d199ed41a3acfa41a52557f",
+                "7c505b0b8455fbd4d91b08980b900e86",
+                "9b714c0c61518ae4bb8b34938175f8f6",
+                "9b8eb7d455b1dda438f59860544b60d8",
+                "b028e4b8f456e654c854184f87a9230a",
+                "db3b23fd7561a704dbc41e6ac3ad6409"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-blue-pattern/Materials/Porcelain.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-blue-pattern/Materials/Blue.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-blue-pattern/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-blue-pattern",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-blue-pattern/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-blue-pattern/bowl-blue-pattern.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-blue-pattern/Models/bowl-blue-pattern.fbx"
+            ],
+            "content": "71dea2c65c4db2872da7fba3762dab7e7db30b3b0d602e5b8bd68851746aac7e",
+            "parts": [
+                "Porcelain",
+                "Blue"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 1,
+            "hidden": false
+        },
+        {
+            "id": "bowl-cereal",
+            "name": "Cereal Bowl",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-cereal-1.0.0.unitypackage",
+            "sha256": "e91289461d16a846ff9ecacb1ececc43ced4206c5bd657b86c374fdd7d6694e4",
+            "size": 1522227,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-cereal",
+            "prefab": "5fff787b286f81c40b0880608981f1b9",
+            "manifest": "1ae32b435cece2844b8e5d1bc90d1034",
+            "guids": [
+                "0c3d351386bae4848b9bf4267e615ff1",
+                "5fff787b286f81c40b0880608981f1b9",
+                "813176cd248a6b540809ffe79cad6331",
+                "97b64d1a1d4d1324e88f00c6734776aa",
+                "bb005d935b8e2b7409cc90b244c0bcc4",
+                "bb4b4351708846741a78e141f9322e35",
+                "d6e3a1b9ef9dbbc478efdc8143ed75fc"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-cereal/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-cereal/bowl-cereal.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-cereal/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-cereal/Materials/Glaze.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-cereal",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-cereal/Materials/Base.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-cereal/Models/bowl-cereal.fbx"
+            ],
+            "content": "f85584dcc25766a84f8f8dc6076efaeea35183da8f2b45e634c4aec931129a4b",
+            "parts": [
+                "Base",
+                "Glaze"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 2,
+            "hidden": false
+        },
+        {
+            "id": "bowl-dolsot",
+            "name": "Dolsot Stone Bowl",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-dolsot-1.0.0.unitypackage",
+            "sha256": "656d8a5dc25cc4cf6348a60bea1b949b6aad98bde7d189a806424e382ab17c83",
+            "size": 3351386,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-dolsot",
+            "prefab": "dcf52b5515b31aa4f87308585fd498b2",
+            "manifest": "84eb0dc8c4e0056498464f468c6b32cf",
+            "guids": [
+                "2038f7a8d0f4b5d469c3d8ee64fc59a8",
+                "22f1433fbc200bc4695d38c06a7d988b",
+                "53993a99e6d57ed408a8e56ca020b88b",
+                "6db0676a38b301447a18a0657d9729b3",
+                "9fd87848a750d5e43a9a66ef1316893d",
+                "dcf52b5515b31aa4f87308585fd498b2",
+                "e0d08180b2d461749b30436154832759",
+                "f800f22e230450949b17c5f75f4b66fd"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-dolsot/Materials/Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-dolsot/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-dolsot/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-dolsot/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-dolsot/Models/bowl-dolsot.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-dolsot/bowl-dolsot.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-dolsot",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-dolsot/Materials"
+            ],
+            "content": "8a96cceab71268f1ef45754d6129bdcb1ab041d80ea7edb70d2f9a2a115e7376",
+            "parts": [
+                "Wood",
+                "Stone",
+                "Band"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 3,
+            "hidden": false
+        },
+        {
+            "id": "bowl-glass",
+            "name": "Glass Bowl",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-glass-1.0.0.unitypackage",
+            "sha256": "993765d4736cbe11869265d2baf0cfd88fb4f222862a4ede12a6a58646ac16f8",
+            "size": 197304,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-glass",
+            "prefab": "6e968e58c7b79644caecaf0df1368cd3",
+            "manifest": "c16af00105e200f49b9c0a358bc7ed33",
+            "guids": [
+                "1cd14e8da17acc04db453f2fbeaca0d1",
+                "6e968e58c7b79644caecaf0df1368cd3",
+                "87061da79b340cc42b9cc456c1948c86",
+                "dd1853f46246ec24585c19baa5724be8",
+                "e10c107c88c924b48b1e8581da2f1d87",
+                "e9dfc02f1825193409d5392000e0ee7c"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-glass/Models/bowl-glass.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-glass/bowl-glass.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-glass/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-glass/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-glass/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-glass"
+            ],
+            "content": "dbc8e63559804906dea23f74367b297d92128c2b6f77cd123d42e3b5452acfdb",
+            "parts": [
+                "Glass"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 4,
+            "hidden": false
+        },
+        {
+            "id": "bowl-korean-brass",
+            "name": "Korean Brass Bowl with Lid",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-korean-brass-1.0.0.unitypackage",
+            "sha256": "11b914d2fbe1a937d0aa01b98bbb9d3c8a90db52142b5d765576ae344cc80c9e",
+            "size": 463836,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-korean-brass",
+            "prefab": "08e2f427ea63775488009a4d2c97dbf7",
+            "manifest": "a52ab573393bef74fb21c1c21fe9a0a4",
+            "guids": [
+                "08e2f427ea63775488009a4d2c97dbf7",
+                "12187c71393e57a459db966d363682ea",
+                "22fdae37087dd214f9a0967a575ed935",
+                "69bfce10908202c49bc3eb0c1133e5bf",
+                "e04a1e356407cc94981e2ef7cd82d8a4",
+                "f20d7be17e7c33f4bb944c7ae1f10628"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-korean-brass/bowl-korean-brass.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-korean-brass/Materials/Brass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-korean-brass/Models/bowl-korean-brass.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-korean-brass/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-korean-brass/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-korean-brass"
+            ],
+            "content": "cd549213b05fdb6368c6a11b0f7c1c44e4916b342654d59ccb1e4085e540aad8",
+            "parts": [
+                "Brass"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 5,
+            "hidden": false
+        },
+        {
+            "id": "bowl-mixing-steel",
+            "name": "Steel Mixing Bowl",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-mixing-steel-1.0.0.unitypackage",
+            "sha256": "10e748916a64aa0027241d5f1ee272d58440c9931b19e7b64b1c895c1512f753",
+            "size": 610032,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-mixing-steel",
+            "prefab": "8a81509feabb4fb47aef7186cfaaed6d",
+            "manifest": "5c16cddc8e211654c94829a1c8192faf",
+            "guids": [
+                "3b7bb04adc2396e459efaf6f7e7b59fb",
+                "51bbdb1c5279bbc49a901f43edede85b",
+                "8a81509feabb4fb47aef7186cfaaed6d",
+                "9d065b435aeca8c4cba05ecb401c18b8",
+                "bb12e03a0c074c941a3e97334d580f25",
+                "cd2b5ea61e55f3e40ac990be04e3dfb5"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-mixing-steel/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-mixing-steel/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-mixing-steel/bowl-mixing-steel.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-mixing-steel/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-mixing-steel",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-mixing-steel/Models/bowl-mixing-steel.fbx"
+            ],
+            "content": "d10cf17465d3e31edc140efaafb25f10cfa7b6af754814dd6a93cf0fb0e2b597",
+            "parts": [
+                "Steel"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 6,
+            "hidden": false
+        },
+        {
+            "id": "bowl-noodle-steel",
+            "name": "Steel Noodle Bowl",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-noodle-steel-1.0.0.unitypackage",
+            "sha256": "bd78bae0492e3b1c2284b427091b5adf892618632671966c77d66d1fa149dac0",
+            "size": 415195,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-noodle-steel",
+            "prefab": "4eb6a602fb9ad55468987848c9cfc61f",
+            "manifest": "a0314b2ce0e996840b4502d81bf6bf48",
+            "guids": [
+                "3d6dd0a6ee1833a4db58e87b81870c75",
+                "4eb6a602fb9ad55468987848c9cfc61f",
+                "531624f2ddeeca54eb92900b0c764073",
+                "9d598b96a1d45a349b242f43340e6d6f",
+                "be3722030f4e5d845b16c13b7b081c2e",
+                "da080bc5710421d4d9c2ae439b98ce8d"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-noodle-steel/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-noodle-steel/bowl-noodle-steel.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-noodle-steel/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-noodle-steel/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-noodle-steel/Models/bowl-noodle-steel.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-noodle-steel"
+            ],
+            "content": "952d3f188c7e3fa8ba4d93ad1a5882d2299d1edf728b1b91ca6c88a5e252971d",
+            "parts": [
+                "Steel"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 7,
+            "hidden": false
+        },
+        {
+            "id": "bowl-ramekin",
+            "name": "Ramekin",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-ramekin-1.0.0.unitypackage",
+            "sha256": "b4e226bab22d829c35c2474403446f332378143b04eee693df8eea0987cd06c3",
+            "size": 210542,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramekin",
+            "prefab": "a42955c1353442f488f241a3db8b6569",
+            "manifest": "85a8e54ba77160e4ab0708832b1d7663",
+            "guids": [
+                "492b830880f2e344c8f08eb2205846e9",
+                "686e83b757e80944eb80c51b7f2e82fa",
+                "7b58775848a26da4e9213c45c45d824a",
+                "a42955c1353442f488f241a3db8b6569",
+                "ace18f7544c6e3042b84fb2b6cdb0e43",
+                "d975ab5799da67b41806b799a1ca797a"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramekin/Models/bowl-ramekin.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramekin/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramekin",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramekin/bowl-ramekin.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramekin/Materials/Porcelain.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramekin/Models"
+            ],
+            "content": "568175532189c14722e020d726d673ec9b97aef77ab9821fd545f394d5679034",
+            "parts": [
+                "Porcelain"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 8,
+            "hidden": false
+        },
+        {
+            "id": "bowl-ramen",
+            "name": "Ramen Bowl",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-ramen-1.0.0.unitypackage",
+            "sha256": "c2975f76528367952ac15fb57aa03db85a7662c358215e389744e50fad470cd4",
+            "size": 281097,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramen",
+            "prefab": "278ade88308a7e34fbc38c3aa7f2a243",
+            "manifest": "8d1142a7b805f4d4fab2d6d47c6ea290",
+            "guids": [
+                "278ade88308a7e34fbc38c3aa7f2a243",
+                "2e4c24201f900dd429650b60ceb0d05b",
+                "42dbf3911d0de344782465ca10997cc3",
+                "4ad448f7a458476409bdec1d7a239d5d",
+                "69ea88108b3a3c444bece04dd8d22d52",
+                "794477f28dfc60540ba08f9162a3788a",
+                "90ff26b90f636a04c8421c7390316457",
+                "f4fe5d7d447971f43ae76fd16a010fa2"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramen/bowl-ramen.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramen/Materials/Inside.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramen/Materials/Pattern.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramen/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramen/Materials/Outside.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramen",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramen/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ramen/Models/bowl-ramen.fbx"
+            ],
+            "content": "95edbf8580053da10c8e1b702c672f53f15edd2b2ac0e100616b417f0579346e",
+            "parts": [
+                "Outside",
+                "Inside",
+                "Pattern"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 9,
+            "hidden": false
+        },
+        {
+            "id": "bowl-rice",
+            "name": "Rice Bowl",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-rice-1.0.0.unitypackage",
+            "sha256": "3687cbc9495297991131c04e72b72e88ae5ead020553c9d55dccd5f02261845d",
+            "size": 247274,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-rice",
+            "prefab": "cee996ca4daaa8c4ab92413149a8b886",
+            "manifest": "e8f89883b20b3d84eaa0b982f7c60ed1",
+            "guids": [
+                "0156bdd6e5de85a48b6c953fdaefbf63",
+                "1e57d8ce179f10940bb606bcb009f38a",
+                "2169acbb9e29c1949877607795e4f783",
+                "22d7d07ec9d670845b1f900cbeebc3b2",
+                "449b8147b45200745b1cd964042fa870",
+                "92cd7ff181cc04844a80ffa23da09851",
+                "cee996ca4daaa8c4ab92413149a8b886"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-rice/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-rice/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-rice/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-rice",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-rice/Materials/Porcelain.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-rice/Models/bowl-rice.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-rice/bowl-rice.prefab"
+            ],
+            "content": "e290fab2bd0a9036d1785dd40ffab5f761bbae1ec0ecb701e7c1d9ee6da4a079",
+            "parts": [
+                "Porcelain",
+                "Print"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 10,
+            "hidden": false
+        },
+        {
+            "id": "bowl-rice-steel",
+            "name": "Steel Rice Bowl with Lid",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-rice-steel-1.0.0.unitypackage",
+            "sha256": "e79b7e99c2208e33222f44ae0c1506214b7f32335027f0fbf7e8bf5bc5885571",
+            "size": 434925,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-rice-steel",
+            "prefab": "cd58b7e0ff948b540a98429fb5ad0800",
+            "manifest": "ba797d687fa91db4c94af9b6306e6417",
+            "guids": [
+                "58269db3a2617384da8feda399d67cbb",
+                "63228cb18afc65a458f25a33e5f16343",
+                "a28b8891a2a72394991eebe9e92ce93f",
+                "cd58b7e0ff948b540a98429fb5ad0800",
+                "e329ae7f1ce3f4f4ab5bc9118378f468",
+                "efece6247d0df4c4c8d82332bdd1e603"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-rice-steel/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-rice-steel/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-rice-steel/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-rice-steel/bowl-rice-steel.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-rice-steel/Models/bowl-rice-steel.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-rice-steel"
+            ],
+            "content": "8628dd2dd39c93699c4998125bf2bfa861c6326d7e095226d483364d89f2c97a",
+            "parts": [
+                "Steel"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 11,
+            "hidden": false
+        },
+        {
+            "id": "bowl-salad-wood",
+            "name": "Wooden Salad Bowl",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-salad-wood-1.0.0.unitypackage",
+            "sha256": "f562c01207b5cda06aaf9c7a24f3b7f0f408fd7e486fce865f0b6fae066721b9",
+            "size": 1085035,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-salad-wood",
+            "prefab": "1bde5b5c9db35c1479ad746f340b5d22",
+            "manifest": "2366203c274bec2429a9a739ede8055f",
+            "guids": [
+                "1bde5b5c9db35c1479ad746f340b5d22",
+                "22ae30ab7a72cb34781e7b8be6761be1",
+                "55ec8edf1137f7743878f2fa6017a4fb",
+                "a21986fc25e807344b38501e4a3ced4b",
+                "b1995e4b3662ce14d9930afc66cdc443",
+                "d1f3cecda96ad694cb54de053ba82b19"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-salad-wood/bowl-salad-wood.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-salad-wood/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-salad-wood/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-salad-wood",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-salad-wood/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-salad-wood/Models/bowl-salad-wood.fbx"
+            ],
+            "content": "d5c616fd762459a555f724260261c0f8d599b064dfbd3d603bb3ec410aaaaa66",
+            "parts": [
+                "Wood"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 12,
+            "hidden": false
+        },
+        {
+            "id": "bowl-soup-handled",
+            "name": "Handled Soup Bowl",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-soup-handled-1.0.0.unitypackage",
+            "sha256": "cac681939d6d8ce1ecf6da042daf14c13587e2c913c7205223b7dbe4986b2d40",
+            "size": 255581,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-soup-handled",
+            "prefab": "3d32ddaa85cadbe428f9c8cbcb1c60fd",
+            "manifest": "da8a1d14a8fee204ba7ceb26287284ad",
+            "guids": [
+                "06289c475019f1049b1a7f9b01d0aa43",
+                "3d32ddaa85cadbe428f9c8cbcb1c60fd",
+                "42b5704f9d1bfb44fb70027db32a94ea",
+                "51beb4c0931466548a17dad81233682b",
+                "6823069e7479d3843976e471c59c8d24",
+                "989eb56ddbee1f44a9f963330eb34765",
+                "d6eba145c4feaf14dae45287a0baecfd"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-soup-handled/Materials/Glaze.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-soup-handled/bowl-soup-handled.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-soup-handled/Models/bowl-soup-handled.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-soup-handled/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-soup-handled/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-soup-handled",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-soup-handled/Materials/Rim.mat"
+            ],
+            "content": "52e0716dc97191f8a2fbc9d895b7433e48391c6bdc3529cd2491e50181ea4937",
+            "parts": [
+                "Glaze",
+                "Rim"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 13,
+            "hidden": false
+        },
+        {
+            "id": "bowl-soup-steel",
+            "name": "Steel Soup Bowl",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-soup-steel-1.0.0.unitypackage",
+            "sha256": "f8ea30d859e2eedb274d457c79dbf14192f1f2edc52e3b0599605b512b866add",
+            "size": 385831,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-soup-steel",
+            "prefab": "0669eabe25fb8a64680da21e38603bd6",
+            "manifest": "037214d79dc18874f9d5491d536f0814",
+            "guids": [
+                "0669eabe25fb8a64680da21e38603bd6",
+                "0c86bdc2d54d8924d81385960525e3f8",
+                "231f4bfa0ff93754aa86d24328161f2d",
+                "49b1a06cc80db2648b857e196bc76323",
+                "639245920c4139f4aa2a932fce39218a",
+                "ba97e93755edd4d459d38d422e48c64e"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-soup-steel/bowl-soup-steel.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-soup-steel",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-soup-steel/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-soup-steel/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-soup-steel/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-soup-steel/Models/bowl-soup-steel.fbx"
+            ],
+            "content": "5e82a4a7d302be3022ffa1edc04b656834dd50b1f2b86551d92300c22aeb2929",
+            "parts": [
+                "Steel"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 14,
+            "hidden": false
+        },
+        {
+            "id": "bowl-ttukbaegi",
+            "name": "Ttukbaegi Earthen Pot",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, bowl, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/bowl-ttukbaegi-1.0.0.unitypackage",
+            "sha256": "39e068cf3975085a25ecf4998fb6a213fb2bd478df4605f945c75ba4409e1d20",
+            "size": 1988923,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ttukbaegi",
+            "prefab": "13fd7dafd9ee9d344b39056da64d38cd",
+            "manifest": "8cf2064f742a3994eb8f0cf1bfeb2549",
+            "guids": [
+                "13fd7dafd9ee9d344b39056da64d38cd",
+                "2c0787b60ffd9b34fbdbda70d1f3c4fa",
+                "3a6f77dfc7a80da44a57ce074ec36de5",
+                "4b3339bd8e068ff45a4d83394962ee87",
+                "59a340999e742134b8a606c70ae94c69",
+                "6135d18452f6be749a6605f175bb9f14",
+                "8b1c250db2a5f0546bdcb853782024a0",
+                "cee1703234039c24ebfb0707d708842d"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ttukbaegi/bowl-ttukbaegi.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ttukbaegi/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ttukbaegi/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ttukbaegi/Materials/Tray.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ttukbaegi/Models/bowl-ttukbaegi.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ttukbaegi",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ttukbaegi/Materials/Inside.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/bowl-ttukbaegi/Materials/Glaze.mat"
+            ],
+            "content": "790eb63d231819c7e06a0bb8e527f161a14b80009d851e9b8f7b1db143a43ce9",
+            "parts": [
+                "Tray",
+                "Glaze",
+                "Inside"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 15,
+            "hidden": false
+        },
+        {
+            "id": "cake-stand",
+            "name": "Cake Stand",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/cake-stand-1.0.0.unitypackage",
+            "sha256": "4a9e59fc78b124091a04c5d0722ea7bfd013fc2875e261ddaca45d92a71c935b",
+            "size": 1256198,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cake-stand",
+            "prefab": "232f9e03ff3463942980bf58d04ac2c8",
+            "manifest": "a68bb71a142ff874e9860d6dc7843bda",
+            "guids": [
+                "049b46870a314bd45a8950cdf962dc92",
+                "06f7a1fe32e15bf4ab18e86f82b94fb4",
+                "11e37a400e15eeb4cb635a97e8e2ec8b",
+                "232f9e03ff3463942980bf58d04ac2c8",
+                "71c01093d82d57e44b529d8b57c97ad9",
+                "bb61a182f3db22c46908ab845b499c1b",
+                "e10d5b28bc185a640871ba3483a8facc",
+                "ff9cca6703a20824f9447ad39c354244"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cake-stand/Materials/Knob.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cake-stand/Materials/Dome.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cake-stand/Models/cake-stand.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cake-stand/cake-stand.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cake-stand/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cake-stand/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cake-stand",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cake-stand/Materials/Stand.mat"
+            ],
+            "content": "a0204dfd2a59697f288e57c6f39db90ac8e678f8bb2056e0d9f1438e4ede3b83",
+            "parts": [
+                "Stand",
+                "Dome",
+                "Knob"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 16,
+            "hidden": false
+        },
+        {
+            "id": "chopsticks-disposable",
+            "name": "Disposable Chopsticks",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/chopsticks-disposable-1.0.0.unitypackage",
+            "sha256": "a4ef28f5e2ea87fc69dfed9936f65737f610fd8ff79e71d291a415ccccd97f62",
+            "size": 1015325,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-disposable",
+            "prefab": "76c5ace66e04b8449ae492c4afb65bb4",
+            "manifest": "5b04cb7f904a3f944a000f741eeeede6",
+            "guids": [
+                "2ce28aae0eb3a4c4fa935c36c1b3df37",
+                "6121dc41009d17d4bafc9052ddf49917",
+                "6328a612b117c374aafcfac92624731e",
+                "76c5ace66e04b8449ae492c4afb65bb4",
+                "a354721691cf0f44a93f896cad05a8fa",
+                "aa90be424f31a23458db666781977ab9",
+                "bf9d040110b1ea54890274baba1d071e",
+                "f9f247dc39bb670439da0b178905177e"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-disposable/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-disposable/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-disposable/Materials/Sleeve.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-disposable/chopsticks-disposable.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-disposable",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-disposable/Models/chopsticks-disposable.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-disposable/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-disposable/Models"
+            ],
+            "content": "40d8cce28cb5ae0816b3a092f1777f78c275d16b2515c002d16907f8b8185811",
+            "parts": [
+                "Wood",
+                "Sleeve",
+                "Print"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 17,
+            "hidden": false
+        },
+        {
+            "id": "chopsticks-korean-brass",
+            "name": "Korean Brass Chopsticks",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/chopsticks-korean-brass-1.0.0.unitypackage",
+            "sha256": "74fcdedaaf167cc0a2a6537efde27edf1f14863ac0acc59243ec89c858022626",
+            "size": 330206,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-korean-brass",
+            "prefab": "fe96fc9a3837e4c4ba42d57cd0d77e90",
+            "manifest": "9fbfecd3dcac87e42bf4e2cd24ab576c",
+            "guids": [
+                "14477eada609c204388b33afc477cafc",
+                "5ef1bb525dd49d3428d4f52fd3ea69aa",
+                "7a5de093712de884e86a0644783a9339",
+                "a9c7f080179851245a3a7deaf505dc1e",
+                "fe083c6c492957f4ca0fc8522b457bbf",
+                "fe96fc9a3837e4c4ba42d57cd0d77e90"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-korean-brass",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-korean-brass/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-korean-brass/Materials/Brass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-korean-brass/Models/chopsticks-korean-brass.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-korean-brass/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-korean-brass/chopsticks-korean-brass.prefab"
+            ],
+            "content": "56671c10ef8bc19fd39f26db4001aa313a15170939285d206ee8ece2bffeee5a",
+            "parts": [
+                "Brass"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 18,
+            "hidden": false
+        },
+        {
+            "id": "chopsticks-korean-steel",
+            "name": "Korean Steel Chopsticks",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/chopsticks-korean-steel-1.0.0.unitypackage",
+            "sha256": "396a70683919557037c4f3ec46488f7491d9918e4344f4a0d039c9dce6d956e3",
+            "size": 326363,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-korean-steel",
+            "prefab": "aba11f5c7b3fc4246922690ba619c785",
+            "manifest": "967969d84356565488b33b0b27ab3eb9",
+            "guids": [
+                "025a2f08b84160343a0f0b67fb9317f2",
+                "119ff76e8192c774d85431a134a87d90",
+                "2668b26378f296b45accff066d402b40",
+                "6148abf4e8bb7e444969376523d51fff",
+                "aba11f5c7b3fc4246922690ba619c785",
+                "d9b5fab1688502546a18aded131cda95",
+                "f1dde3a8d1d34694fbed06fd5e27972c"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-korean-steel/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-korean-steel/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-korean-steel/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-korean-steel/Materials/Engraving.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-korean-steel/chopsticks-korean-steel.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-korean-steel/Models/chopsticks-korean-steel.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-korean-steel"
+            ],
+            "content": "66990e5c4d953310a8344fbc681192c1a5ee8ba9c91e559c5cb4315352059efb",
+            "parts": [
+                "Steel",
+                "Engraving"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 19,
+            "hidden": false
+        },
+        {
+            "id": "chopsticks-lacquer",
+            "name": "Lacquered Chopsticks",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/chopsticks-lacquer-1.0.0.unitypackage",
+            "sha256": "b9a7660b8d6ded2e77bfa8eded2f61d708f920c24618102c6182a238b276b487",
+            "size": 352806,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-lacquer",
+            "prefab": "76d0bbd337b912a4394aa574db65c03c",
+            "manifest": "7b8c0ef12d7bf8f409d9995621f1df48",
+            "guids": [
+                "34ede7e3eb5f6844793c4180fa3ddc20",
+                "42811392c17e35c439a834a3797183b6",
+                "58f202fc79c7486428a20538a03e2f2d",
+                "76d0bbd337b912a4394aa574db65c03c",
+                "79f805cd6abbe3048b22b67f6d45e24c",
+                "bf013fe4e4bd44e41b4b526c6bd6790e",
+                "dc98e4bf5f2475c4e8b3bee44434acdf",
+                "f484d88b16d86ca48ad2554bbcdf0892"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-lacquer/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-lacquer",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-lacquer/Materials/Tip.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-lacquer/chopsticks-lacquer.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-lacquer/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-lacquer/Materials/Lacquer.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-lacquer/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-lacquer/Models/chopsticks-lacquer.fbx"
+            ],
+            "content": "64c96cf634088db91122a57be1a6fabfd0570c63444979e72d8c89775a7ee8a8",
+            "parts": [
+                "Lacquer",
+                "Tip",
+                "Band"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 20,
+            "hidden": false
+        },
+        {
+            "id": "chopsticks-wood",
+            "name": "Wooden Chopsticks with Rest",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/chopsticks-wood-1.0.0.unitypackage",
+            "sha256": "144a2d9121fac287c263ab07832e9a1f746533e5e8769a854b186a086e5e9437",
+            "size": 1073727,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-wood",
+            "prefab": "a2da23df675c27f4484aea835b2bfd8f",
+            "manifest": "357c0c39c7d60404fbb21fe0cb69049d",
+            "guids": [
+                "0a331ed05201ce0489b09f16f861f681",
+                "1117c3e804ac89348b80d71e290ed6ef",
+                "39abdbd1bc1b3b145a4fc423057d8c0b",
+                "72f130cd9861ba747b5ef108a9dfa250",
+                "a2da23df675c27f4484aea835b2bfd8f",
+                "a8bf348617292084c92358fc5ea061f3",
+                "fbc9d2846db39d246bfbbc28cf36a241"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-wood/Models/chopsticks-wood.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-wood/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-wood",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-wood/Materials/Rest.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-wood/chopsticks-wood.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-wood/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/chopsticks-wood/Materials/Wood.mat"
+            ],
+            "content": "23b715440afa0a4060811cec82fabd78ee1da624d96fc98f567e79a0b2cc4740",
+            "parts": [
+                "Rest",
+                "Wood"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 21,
+            "hidden": false
+        },
+        {
+            "id": "cutlery-kids",
+            "name": "Kids Spoon and Fork",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/cutlery-kids-1.0.0.unitypackage",
+            "sha256": "20300dbee282e65522341ff6f0c2c31ee5043f80f2c4e3b4b42a7ca958ac373f",
+            "size": 1221416,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cutlery-kids",
+            "prefab": "e0d576ba1982744409235f8de5a1e33f",
+            "manifest": "4002f72e4cf53fa4181a5d83a61c9e1f",
+            "guids": [
+                "088faa25b181590429bd6a1cb5ab1ba1",
+                "16831c12597eb3a488c6cf1b84fe4f42",
+                "2917fa43af2dc4644ac265ed8b79a0e1",
+                "5e508f7a1e3a29f41889cc2c2983c28f",
+                "80f801c813c91ea4d830f675ec1d4140",
+                "cf8171d5284f3e44d91b8a48cc81272e",
+                "e0d576ba1982744409235f8de5a1e33f",
+                "f334a1c1861031c45af884b32a3c9b3f",
+                "fb61571bc12e06d4dadb631b6151999b"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cutlery-kids/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cutlery-kids/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cutlery-kids/Models/cutlery-kids.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cutlery-kids/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cutlery-kids",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cutlery-kids/Materials/Sky.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cutlery-kids/cutlery-kids.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cutlery-kids/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/cutlery-kids/Materials/Pink.mat"
+            ],
+            "content": "11820c65b1b16865f5edc8dd9dda1466938c4ff5d12cf078b7ca69aee47df134",
+            "parts": [
+                "Steel",
+                "Sky",
+                "Print",
+                "Pink"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 22,
+            "hidden": false
+        },
+        {
+            "id": "dish-sauce",
+            "name": "Sauce Dish",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/dish-sauce-1.0.0.unitypackage",
+            "sha256": "0931b5f5c5afb92de667b0f25b603e062e007b905dd791057719fb4357ee9289",
+            "size": 236342,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/dish-sauce",
+            "prefab": "293154eace520844c96030b26762189e",
+            "manifest": "f51417c8e91df1740bce20240a8ae007",
+            "guids": [
+                "293154eace520844c96030b26762189e",
+                "49cfda6ae29c31f48aff71434df159e2",
+                "77bd1cbeb46a18443a4aa87bd120807d",
+                "9e09d788f5ecb264098d06e066bd84ff",
+                "a25278e34e7e62445b50b3637b589e04",
+                "bc21c6f9a30f667439e0a8c1fefbc565",
+                "c4c11465e4f2951488fc886e1ec88093"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/dish-sauce/dish-sauce.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/dish-sauce/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/dish-sauce",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/dish-sauce/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/dish-sauce/Materials/Glaze.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/dish-sauce/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/dish-sauce/Models/dish-sauce.fbx"
+            ],
+            "content": "f2a6587b79fa608f0ce84c0c4aebb8a870da63efe9c34ee65ab1f4c479741ebc",
+            "parts": [
+                "Glaze",
+                "Print"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 23,
+            "hidden": false
+        },
+        {
+            "id": "dish-three-part",
+            "name": "Three Part Dish",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/dish-three-part-1.0.0.unitypackage",
+            "sha256": "aa7856d4665b0ec39de27fb1e9a97a755da891a44da5846fc4882dd248fd04f3",
+            "size": 606855,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/dish-three-part",
+            "prefab": "ac3d52fcece1fc7428f8a72aa3b7e8ef",
+            "manifest": "7f584235ed3be2a45a751c7cc337eeed",
+            "guids": [
+                "1829ce45935429c4fb5c67137202e051",
+                "5d442961c5510e14eb957f90af65b02b",
+                "a9e27e9ff14fc5d47a9ae3815a8d4541",
+                "ac3d52fcece1fc7428f8a72aa3b7e8ef",
+                "c1628d5d69b07d943adba39d6ec61fc4",
+                "e25e25ce0371fb043a5bdf79fd328bcf"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/dish-three-part",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/dish-three-part/Models/dish-three-part.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/dish-three-part/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/dish-three-part/dish-three-part.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/dish-three-part/Materials/Glaze.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/dish-three-part/Models"
+            ],
+            "content": "275b9e9660318f44820591cde55d6ec42112e267a12338cbf54960d0dec86bb7",
+            "parts": [
+                "Glaze"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 24,
+            "hidden": false
+        },
+        {
+            "id": "fork-dessert",
+            "name": "Dessert Fork",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/fork-dessert-1.0.0.unitypackage",
+            "sha256": "ddb74d985374d41b74136bc0809c6a46a8485a7b6127efbfd08d75e329b265ac",
+            "size": 335823,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-dessert",
+            "prefab": "eb322b46d503ab94b802592c49da2a8f",
+            "manifest": "c54e4d5a20a11ac4e866b79a0401aea2",
+            "guids": [
+                "0b612abe0d9ec4b4982d0b5be1df1670",
+                "1498c72ae29cde84c8cb947426d15bdd",
+                "b373866bd78cfc34bb69956b27a6e373",
+                "c4b65911bef1c184b89a346178fb93ca",
+                "eb322b46d503ab94b802592c49da2a8f",
+                "f871aa6924d064e4bbe3ea397c341fc9"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-dessert/Models/fork-dessert.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-dessert/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-dessert/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-dessert",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-dessert/fork-dessert.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-dessert/Materials/Gold.mat"
+            ],
+            "content": "c278ce6dd721f179e91b3edbcdf6038fb5e3815c04b98fab665033aab246c1c8",
+            "parts": [
+                "Gold"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 25,
+            "hidden": false
+        },
+        {
+            "id": "fork-dinner",
+            "name": "Dinner Fork",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/fork-dinner-1.0.0.unitypackage",
+            "sha256": "2bb47bf1164f03ba71f9955077b41cf5e7a4d77a309b07390241f6708803f67b",
+            "size": 372518,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-dinner",
+            "prefab": "dc8bb8d610497a244af21815490cf218",
+            "manifest": "158425a16b53b004a956ac6678c90d11",
+            "guids": [
+                "5360dda83b3f9024fb6a33f2de482add",
+                "879d1154e3da2d7439555b1a164f2a09",
+                "8c5b128290750814a9f49f50e3175b8d",
+                "b0e1c851dd94e6645ba21c6a6d7d8777",
+                "b26cbcc5c0fb4cf4e84ab0bf3fb90d71",
+                "b79c215255c920145953d60465f92a52",
+                "dc8bb8d610497a244af21815490cf218"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-dinner/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-dinner/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-dinner",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-dinner/Models/fork-dinner.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-dinner/Materials/Engraving.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-dinner/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-dinner/fork-dinner.prefab"
+            ],
+            "content": "789ed91ddd372d0592881ef9fe4e80dbccc05f7b1c706a53818f712f49497552",
+            "parts": [
+                "Steel",
+                "Engraving"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 26,
+            "hidden": false
+        },
+        {
+            "id": "fork-fruit",
+            "name": "Fruit Fork",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/fork-fruit-1.0.0.unitypackage",
+            "sha256": "c15a567a4f4200713afc10fdf1b09db4bda052958569e695c9dd0682fa79d5b9",
+            "size": 345647,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-fruit",
+            "prefab": "96286ce3652e63e43a34ce3bc10e0baa",
+            "manifest": "2dbc9253273b5d342a9af65b1357ef93",
+            "guids": [
+                "177ea104f9ffa2649ac16af6ec6614b6",
+                "325a1060cba5b634f937ee3d1585e894",
+                "58362c8d8c4cf4649a1159da6033a8e1",
+                "5c22d5f15194bdf47bec205415d8931b",
+                "896067cda3571cc43ac28c19dad920bd",
+                "96286ce3652e63e43a34ce3bc10e0baa",
+                "ee1d2ac9d39b8c046a0867aa70b4e4e5"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-fruit/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-fruit/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-fruit/Materials/Handle.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-fruit/Models/fork-fruit.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-fruit",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-fruit/fork-fruit.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-fruit/Models"
+            ],
+            "content": "d03c091f3bcb5719f638f1105620e7e01ca35eda3eac2873f7c2001671def616",
+            "parts": [
+                "Steel",
+                "Handle"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 27,
+            "hidden": false
+        },
+        {
+            "id": "fork-salad",
+            "name": "Salad Fork",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/fork-salad-1.0.0.unitypackage",
+            "sha256": "a14a3ea325bd4633bb6e84e3757024755c23f57064272f64f37b9c3e67c09103",
+            "size": 373114,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-salad",
+            "prefab": "faeb9c620fcfca1419c4d2fcb03b7bd2",
+            "manifest": "b7758b27e0d84ab429fb2d9dc8933a50",
+            "guids": [
+                "096bd0f8e3c7ff44498954607c796528",
+                "8ce9652dff11a8047a9c22c7608b5f0f",
+                "939212c9127b59b40814eb58f78aab82",
+                "95efcf152f7e93a4d87b06c111493051",
+                "9bb1c03698a27964e9cbdee57a44cdd2",
+                "df94f09386594774ab1a83496b87a9eb",
+                "faeb9c620fcfca1419c4d2fcb03b7bd2"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-salad",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-salad/Materials/Engraving.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-salad/Models/fork-salad.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-salad/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-salad/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-salad/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-salad/fork-salad.prefab"
+            ],
+            "content": "e41d04713fe500855d1c9a561bc584462e6a15bfd2fef33f5a18eb97ae3166f0",
+            "parts": [
+                "Steel",
+                "Engraving"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 28,
+            "hidden": false
+        },
+        {
+            "id": "fork-slim-black",
+            "name": "Slim Black Fork",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/fork-slim-black-1.0.0.unitypackage",
+            "sha256": "dd2a2390c828205c95b37f47f0410cb6b168b89bd6556de5483d7a65c1e58273",
+            "size": 1145713,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-slim-black",
+            "prefab": "b3b9e7dfca54bb746a647da1ad39bbcf",
+            "manifest": "c007b6d8c730a8a45ba4f329dbb249df",
+            "guids": [
+                "58cece0b00c30ce4781521f2af2cc1c9",
+                "5dc610856a3c7294fb3e04f2bd0c09a7",
+                "6182ab0ade06a584485ac1cf5611e386",
+                "75459f7247626ac4e943cb30ccf2bcbb",
+                "936fd18912ce8af4192ea8a153beac4b",
+                "b3b9e7dfca54bb746a647da1ad39bbcf",
+                "bd321e66470130c4b956064164d671d4"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-slim-black/Materials/Handle.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-slim-black/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-slim-black/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-slim-black/Models/fork-slim-black.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-slim-black",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-slim-black/fork-slim-black.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/fork-slim-black/Materials/Metal.mat"
+            ],
+            "content": "1dc0668e943ecf0915dd92fb41959a50cb59a7cd54608029670fbd1f4511de59",
+            "parts": [
+                "Metal",
+                "Handle"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 29,
+            "hidden": false
+        },
+        {
+            "id": "knife-butter",
+            "name": "Butter Knife",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/knife-butter-1.0.0.unitypackage",
+            "sha256": "63dd53d6a06f0bb24efdbf688428f45f56515c3eca6a28d1d7ec1c409fd87eb7",
+            "size": 377673,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-butter",
+            "prefab": "828509220ad5c054c85e4f3a7a6b4c05",
+            "manifest": "efdaf8d51b8d0244cbcfda6bede0d1f2",
+            "guids": [
+                "449abbd996f8e9a4ea5fe3430e6d36a8",
+                "6308f4aafece5e34ab78c77e09f25e04",
+                "828509220ad5c054c85e4f3a7a6b4c05",
+                "91d2c764185d8b746a272488df45df67",
+                "9e03ddaf5b37bd140a448774f04c3c19",
+                "f49e4c9cb7751654dbcb5cb819105181",
+                "fa0cf2716d83b4e45b09b055a2e4ea8c"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-butter/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-butter",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-butter/knife-butter.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-butter/Materials/Handle.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-butter/Models/knife-butter.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-butter/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-butter/Models"
+            ],
+            "content": "f7cf5682369c3e9f9eef4ef4970b24613b2f1c451ae38344c00d284dfbf33f6f",
+            "parts": [
+                "Steel",
+                "Handle"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 30,
+            "hidden": false
+        },
+        {
+            "id": "knife-dinner",
+            "name": "Dinner Knife",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/knife-dinner-1.0.0.unitypackage",
+            "sha256": "744a355ff56ef361943b99923cc2b6afaa4dd7296e5e6258ff5fb1a63bce44db",
+            "size": 380617,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-dinner",
+            "prefab": "6562b2738926c5744a56ce988ce8bf44",
+            "manifest": "79c51c69ebbfc8744ab69b25a69911a7",
+            "guids": [
+                "6562b2738926c5744a56ce988ce8bf44",
+                "6c7ec7228ef0aea478e0350feed21d82",
+                "89486f23e7baf214c9936d921b80ece9",
+                "8a7c3fb1f06daf64ebe0fea7df002769",
+                "b36122d8261e603449d0ed037ad00317",
+                "bc70ea3f3bf573449a5338d029afc7da",
+                "c81cfbbd7e553d349917b8abc465a439"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-dinner/knife-dinner.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-dinner/Models/knife-dinner.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-dinner/Materials/Engraving.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-dinner/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-dinner",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-dinner/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-dinner/Materials"
+            ],
+            "content": "0e27218f7f3ab6fd97b3d99666be446ad442bb92bea7dcf3d89c7f55c444537f",
+            "parts": [
+                "Steel",
+                "Engraving"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 31,
+            "hidden": false
+        },
+        {
+            "id": "knife-slim-black",
+            "name": "Slim Black Knife",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/knife-slim-black-1.0.0.unitypackage",
+            "sha256": "c5014a96f5db9de9882ce207a6c021c0666c31aa514f468a5412b849a16dd4f8",
+            "size": 1099099,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-slim-black",
+            "prefab": "106bc8a7e84625e44886854ac051a012",
+            "manifest": "c728a862af3d18342944a558953653a4",
+            "guids": [
+                "0e5494058bdc52e438b2fce8b7629526",
+                "106bc8a7e84625e44886854ac051a012",
+                "753b057e8cb62ad449d346c763ac86ee",
+                "8c9328ac4b968cd439d62d8e1d9c7be5",
+                "c5e6eb56bbe934f47882f52d2e509f0b",
+                "e792265039df48744a901557f485b1b7",
+                "f5547b105fb52c945b495c0fd3ff75ce"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-slim-black/Materials/Handle.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-slim-black/knife-slim-black.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-slim-black/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-slim-black",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-slim-black/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-slim-black/Models/knife-slim-black.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-slim-black/Materials/Metal.mat"
+            ],
+            "content": "db41aac3eeab431bf7cb314762285ed65acdf7ca64fc1126a256dc0b4c62b640",
+            "parts": [
+                "Metal",
+                "Handle"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 32,
+            "hidden": false
+        },
+        {
+            "id": "knife-steak",
+            "name": "Steak Knife",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/knife-steak-1.0.0.unitypackage",
+            "sha256": "3943244756d08fe722a1308e792460ff93816b1cfe2f237c20e73f2b88b8ce48",
+            "size": 1712002,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-steak",
+            "prefab": "9e26eb8b0f57eb74fbdce4587950d2ae",
+            "manifest": "65a75406bf754b046a09458199ead417",
+            "guids": [
+                "01f6b7feb0a102f4285c8e4626910b05",
+                "0e705a2ff6cf8314b91de0785b4068b4",
+                "36b96e6ef5986574391710f8683b41a6",
+                "5442c56b988540649a2db3754bcca497",
+                "836d633636d4a6a4790679b08a28e899",
+                "9a322456deae4f24ca5733f31cfc6c70",
+                "9e26eb8b0f57eb74fbdce4587950d2ae",
+                "a01f457e882d52f42b12c675fc4f0bde"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-steak/Models/knife-steak.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-steak/Materials/Rivets.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-steak/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-steak",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-steak/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-steak/Materials/Handle.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-steak/knife-steak.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/knife-steak/Materials/Blade.mat"
+            ],
+            "content": "0d30bf8bdaeed7cd829e9a3b70c26fe4229f85bc621992b657b58af1b3513110",
+            "parts": [
+                "Blade",
+                "Handle",
+                "Rivets"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 33,
+            "hidden": false
+        },
+        {
+            "id": "plate-blue-pattern",
+            "name": "Blue Pattern Plate",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/plate-blue-pattern-1.0.0.unitypackage",
+            "sha256": "12ba3836d4a5556b8b35d04524a9d39f212f6b160c9f69298c1f2a95826e14f8",
+            "size": 300329,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-blue-pattern",
+            "prefab": "37e81369fa806a14d88c24e281b61fec",
+            "manifest": "b12a9a7856428434189c7a9694ef4a21",
+            "guids": [
+                "1ba862e2ec62e7d469c2924735c8e3a8",
+                "1d1cc3844265f1549be8fbe2601c9ee4",
+                "37e81369fa806a14d88c24e281b61fec",
+                "826d27d205f67c946b20e945cfffba9c",
+                "b2c391f2386be4c4c86286614c8198e9",
+                "eaf897fb46343594ca132fe9e9eeda57",
+                "edfe9e0cc166eb44c80c4cb3ad21705b"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-blue-pattern/Materials/Porcelain.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-blue-pattern/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-blue-pattern/plate-blue-pattern.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-blue-pattern/Models/plate-blue-pattern.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-blue-pattern/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-blue-pattern",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-blue-pattern/Materials/Blue.mat"
+            ],
+            "content": "32dd77e45b295b54148c8754e4f506d16a007e14622730ccd04130ebedba9c91",
+            "parts": [
+                "Porcelain",
+                "Blue"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 34,
+            "hidden": false
+        },
+        {
+            "id": "plate-coupe-stoneware",
+            "name": "Stoneware Coupe Plate",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/plate-coupe-stoneware-1.0.0.unitypackage",
+            "sha256": "608fd51e0f60e664494dddcf784fa3ebdb85e826dcb9a09898896ab199837f0d",
+            "size": 698470,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-coupe-stoneware",
+            "prefab": "846044210d477824cbfc16275f878f97",
+            "manifest": "c01556060953d5445af887e3dce3aa5a",
+            "guids": [
+                "0ff230f42e6700f40939cfea5257ec62",
+                "5024b8b337cbd4942adaeeef778e20cb",
+                "846044210d477824cbfc16275f878f97",
+                "9e33fb140eaaf64459dea36d045843f6",
+                "e946a7a9dd0465e42b0897a73f1b89e6",
+                "efe76e7afcee59847809164915098d3d",
+                "f920f0ad25290fe43acebf0677810a9a"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-coupe-stoneware/Materials/Glaze.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-coupe-stoneware/Materials/Rim.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-coupe-stoneware/plate-coupe-stoneware.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-coupe-stoneware/Models/plate-coupe-stoneware.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-coupe-stoneware",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-coupe-stoneware/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-coupe-stoneware/Materials"
+            ],
+            "content": "a84808dffc936dd1454a3b5bb50f2f6b1fa67b7d06be57cfa6b28e81f4353e9d",
+            "parts": [
+                "Glaze",
+                "Rim"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 35,
+            "hidden": false
+        },
+        {
+            "id": "plate-dinner",
+            "name": "Dinner Plate",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/plate-dinner-1.0.0.unitypackage",
+            "sha256": "1bc4faa240905ad0c27b1560867468458df465b3296caccb55a1d24c280b6649",
+            "size": 229785,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-dinner",
+            "prefab": "622bec0e7edbb1e439571bdea1b69d2c",
+            "manifest": "9d5cc02081d778d489f25ca32872489a",
+            "guids": [
+                "28eb072c9b5137c488175cfaff350d23",
+                "2c4dac29143e7e144b37b1812ab3a2a9",
+                "2fad7d7b3ca362541bba711bc4062ff0",
+                "406fb502e7c7b2845a4588f290fa016e",
+                "622bec0e7edbb1e439571bdea1b69d2c",
+                "f4cd588e535b1c440b8331f33e333dc0"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-dinner/Models/plate-dinner.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-dinner/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-dinner",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-dinner/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-dinner/plate-dinner.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-dinner/Materials/Porcelain.mat"
+            ],
+            "content": "68bfb7db14c0a857368a1405e56403a6288fb86cd673dbe1aae4bda70ca508b2",
+            "parts": [
+                "Porcelain"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 36,
+            "hidden": false
+        },
+        {
+            "id": "plate-enamel",
+            "name": "Enamel Plate",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/plate-enamel-1.0.0.unitypackage",
+            "sha256": "d9b26f8b18fe0138eca1cf01ac86e611306a693c3da9cdb5cd835d37e19b28d0",
+            "size": 238569,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-enamel",
+            "prefab": "32e94a33390d64d47b09ea44f33534e6",
+            "manifest": "e11ec721a53fab544b6c824e8e00331b",
+            "guids": [
+                "1aa979ab587074945826539f2530814e",
+                "3178f998305200745b7b6ec4a5dc01a7",
+                "32e94a33390d64d47b09ea44f33534e6",
+                "37f7f7393e8e30a498ca18056c92fdf1",
+                "479c21acb050172428ef89297abea7ac",
+                "4c0d65969c433e942b5f076ce22adfd6",
+                "dace715c2d57af743982ee7c2c3e4d30"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-enamel",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-enamel/Materials/Rim.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-enamel/plate-enamel.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-enamel/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-enamel/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-enamel/Materials/Enamel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-enamel/Models/plate-enamel.fbx"
+            ],
+            "content": "8c8260b14ec91c9b27aafce16abdb885d9da1d04197d9d4f81f12c8f142cbb54",
+            "parts": [
+                "Enamel",
+                "Rim"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 37,
+            "hidden": false
+        },
+        {
+            "id": "plate-glass",
+            "name": "Glass Plate",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/plate-glass-1.0.0.unitypackage",
+            "sha256": "4205c4de5d86883d69f6d14d012d5b51f90e1c1847d89a15d55eee3ce4fa1c9d",
+            "size": 246536,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-glass",
+            "prefab": "4d9d7d937af43d34e82602b38ec3fb5e",
+            "manifest": "1595b087f56ccf04b9c2c6257daecc0b",
+            "guids": [
+                "249c18e4545d3af4eb14e6035c4a860b",
+                "354091364dfa867408c98d2b3b5bad3b",
+                "4d9d7d937af43d34e82602b38ec3fb5e",
+                "9680cc0d078d1ce4389f08fb0336e160",
+                "b21c9eb213e6b7a4cba667bb78fa6198",
+                "b305a4f8ae61fcc40b2d0bc8d58da16e"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-glass/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-glass/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-glass/plate-glass.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-glass/Models/plate-glass.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-glass",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-glass/Materials"
+            ],
+            "content": "96081561feb4bff12f0c5be1e7b00f662e7aa8e78d41bb37bd71b474690ab2dd",
+            "parts": [
+                "Glass"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 38,
+            "hidden": false
+        },
+        {
+            "id": "plate-kids-divided",
+            "name": "Kids Divided Plate",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/plate-kids-divided-1.0.0.unitypackage",
+            "sha256": "e389c92ce8bc8d5a15ecf83d6f7c285adb01bb679351988ce4d2fdab65d6bf04",
+            "size": 996480,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-kids-divided",
+            "prefab": "db4979ce3aa729a43ac77565323cb4d4",
+            "manifest": "e141b166f9f6a1c439dbe702caa4f945",
+            "guids": [
+                "235ddfdb1ec700147994e3250cfb5990",
+                "5f3533508f5e3174491eac9f53e39c0c",
+                "a8ba2ca32de5fd84e807c4347e424da0",
+                "d22efba781ffc494bb3422f921247161",
+                "db4979ce3aa729a43ac77565323cb4d4",
+                "ded1b376212908a429a091e54c794137",
+                "eb1c2075d1dd13243a278c98132c732c"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-kids-divided/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-kids-divided/Materials/Plate.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-kids-divided/Models/plate-kids-divided.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-kids-divided",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-kids-divided/plate-kids-divided.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-kids-divided/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-kids-divided/Materials/Print.mat"
+            ],
+            "content": "c6b5a0eec1b643c8a72f11a98f792f77a3bea0f1b19301707d6062c346a2dcdc",
+            "parts": [
+                "Plate",
+                "Print"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 39,
+            "hidden": false
+        },
+        {
+            "id": "plate-pasta",
+            "name": "Pasta Plate",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/plate-pasta-1.0.0.unitypackage",
+            "sha256": "ae38fc95211e07b38bec545d4f8121c0683da0d192c7eebaaafcc46cf9308119",
+            "size": 246425,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-pasta",
+            "prefab": "0466cd5e93a47ed4eb829efe792b107b",
+            "manifest": "2022de2439cf16a429b2830c62fe6e8b",
+            "guids": [
+                "0466cd5e93a47ed4eb829efe792b107b",
+                "05e15296dd75c8d4ab4fbca441200d5e",
+                "21316e52a4f4d0a4e957bf6b580af310",
+                "3d0ff1de3cc307d409c0857cebe3644d",
+                "924bfbb36fec6ec47902716b2c0c04a8",
+                "c0d93672baf5c954185efc31cf7a6a1f"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-pasta/plate-pasta.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-pasta/Models/plate-pasta.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-pasta/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-pasta/Materials/Porcelain.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-pasta/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-pasta"
+            ],
+            "content": "f33ad1938abd76bab707742f67853d5e0d5c79f1de66371c97bb8a1dc86b1c6a",
+            "parts": [
+                "Porcelain"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 40,
+            "hidden": false
+        },
+        {
+            "id": "plate-side-lined",
+            "name": "Lined Side Plate",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/plate-side-lined-1.0.0.unitypackage",
+            "sha256": "d53a86ae786e73fb1184dca9d9655a92510f3995b5aeaee78bf6dca18926791e",
+            "size": 261142,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-side-lined",
+            "prefab": "75fcdb541a3bc7740933d253ba6a2579",
+            "manifest": "ba8b4aaff6718ca42b34587e4d8b5168",
+            "guids": [
+                "085e987e992ea0d49aa53edfa7f8f07a",
+                "4c125094b82d9b646ba4dc70db4a836f",
+                "5fe0a4c7ddd345a4cbee11ba02efbb49",
+                "747559fbd471ca245afef24c2a28548a",
+                "75fcdb541a3bc7740933d253ba6a2579",
+                "c14bf6a8b8ccbbe4b98fadb2ef24e23d",
+                "ce069d66795a5e94fb03c456de2c6a43"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-side-lined/Models/plate-side-lined.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-side-lined/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-side-lined",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-side-lined/Materials/Line.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-side-lined/plate-side-lined.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-side-lined/Materials/Porcelain.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-side-lined/Models"
+            ],
+            "content": "1704ccce1081770ad4e8036fd02b17b239b78bc9bf47dcaf74adeeaf28750b4a",
+            "parts": [
+                "Porcelain",
+                "Line"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 41,
+            "hidden": false
+        },
+        {
+            "id": "plate-sizzling",
+            "name": "Sizzling Steak Plate",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/plate-sizzling-1.0.0.unitypackage",
+            "sha256": "0764a35ac622b412028677dd495b3b730ecd3acda841f14f9cef523cfadb49ae",
+            "size": 1785115,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sizzling",
+            "prefab": "264136c64b5596742ab1ae1330eca245",
+            "manifest": "bec33e5b3941b954cad01077f9301789",
+            "guids": [
+                "0bd4d00150b66b74da6fd49e7a9a368b",
+                "19edb5adedbcdd149a146f988aec1a31",
+                "264136c64b5596742ab1ae1330eca245",
+                "76960cbdb0e66af479c363e3f76be0e7",
+                "8392c3c72f20b334bbb0a34056d144da",
+                "8fd82a3caab087e479198def0933d431",
+                "c8746bdc0c70065459913a82d4833c19"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sizzling/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sizzling/Materials/Iron.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sizzling/plate-sizzling.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sizzling/Models/plate-sizzling.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sizzling/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sizzling/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sizzling"
+            ],
+            "content": "c8eee753daf4acf47c89205ba1ea7a500d695557e44fed579b133352e8c4348d",
+            "parts": [
+                "Wood",
+                "Iron"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 42,
+            "hidden": false
+        },
+        {
+            "id": "plate-square",
+            "name": "Square Plate",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/plate-square-1.0.0.unitypackage",
+            "sha256": "5f5246729aadfb62b3cfcf519b46b88038b57f173c407987c8edf45941d43590",
+            "size": 131124,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-square",
+            "prefab": "afac3ddb71a0ab946a2e3272342e32b8",
+            "manifest": "39a5dc03c4b028146aa2278106f86d9b",
+            "guids": [
+                "0457c50f01d686f498386f1ed153fd42",
+                "35b7cc78bad4a8c44b84da6a54c2b7ad",
+                "4a54ee13ad1ec434d942e32948ee9a62",
+                "4fa7ab03d7b69b84b93da4aacaff7567",
+                "7b9e867810913584cbbfdc9827d12420",
+                "afac3ddb71a0ab946a2e3272342e32b8"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-square/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-square",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-square/Materials/Porcelain.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-square/Models/plate-square.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-square/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-square/plate-square.prefab"
+            ],
+            "content": "ba134585dbaf75236cd7d8fda058efd7cc8620247d9e9b05a3dbe1e41bcd2b8d",
+            "parts": [
+                "Porcelain"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 43,
+            "hidden": false
+        },
+        {
+            "id": "plate-sushi",
+            "name": "Sushi Plate",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/plate-sushi-1.0.0.unitypackage",
+            "sha256": "b690facdd5f92f9fa140fd2c18b912e7486dbc3b5c56743197ea0911071d3143",
+            "size": 574761,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sushi",
+            "prefab": "781b523524901a044beda4cd25a267fe",
+            "manifest": "a3e1c75992c18e944a1b91e61cfe05c2",
+            "guids": [
+                "2b5b18863e178fe49be8459b3b102fb9",
+                "36ae195c7b629614192e6bb8ea0fe75e",
+                "464abec451a3635469c2b96a9a2d27de",
+                "681fc9614b7aed245beb45b15699a7a1",
+                "781b523524901a044beda4cd25a267fe",
+                "9d41f3df93e79224a924a54722dad990",
+                "df4f84845576274458d2c6c1232f1e81"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sushi/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sushi/Materials/Glaze.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sushi/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sushi/Models/plate-sushi.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sushi/plate-sushi.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sushi/Materials/Edge.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-sushi"
+            ],
+            "content": "8a39fca0840cea9571ccf3beb8f60d81afd28489ba20d23de6c18dc0ffe299e0",
+            "parts": [
+                "Glaze",
+                "Edge"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 44,
+            "hidden": false
+        },
+        {
+            "id": "plate-wood",
+            "name": "Wooden Plate",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/plate-wood-1.0.0.unitypackage",
+            "sha256": "18da50d5d9a3f7a9faedfcca0cecf7e469baed24b234c8cc7b660b56cc012c4d",
+            "size": 1111800,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-wood",
+            "prefab": "fb5abb8fa31eafc499d41e5b6b1b8d54",
+            "manifest": "991fc5509be31a146ae28b5cdafea740",
+            "guids": [
+                "3af885b60d3fc9844be8e68fa9d0ecf8",
+                "588513bb604792e4585d0578a8f1e018",
+                "648008e9eb157194598dc342ce4dd540",
+                "900f34ddfae5b2843998673597a793c5",
+                "9829c70ce16822c4da243dd74e196ebf",
+                "fb5abb8fa31eafc499d41e5b6b1b8d54"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-wood/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-wood/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-wood",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-wood/Models/plate-wood.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-wood/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/plate-wood/plate-wood.prefab"
+            ],
+            "content": "75f7d4dbe925a75ee49e5380fa3b252713170a67fda93e854d4d5f147dcc3fff",
+            "parts": [
+                "Wood"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 45,
+            "hidden": false
+        },
+        {
+            "id": "platter-oval",
+            "name": "Oval Platter",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/platter-oval-1.0.0.unitypackage",
+            "sha256": "66ea6e672e9553472972dfb68a6a53a8dca4c9e5daa3021434dc0978b55421e0",
+            "size": 468871,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/platter-oval",
+            "prefab": "c1d854908b8aa834cbcbb3d08a176917",
+            "manifest": "001ff3b0d08afa84bbae707bda28f1d8",
+            "guids": [
+                "763ec0d81b53ade4c81265a89cb38ffb",
+                "9b32ce45893c6e14fbab8b164ef81c6b",
+                "a6817eb7f68fc34499d370c0d878610c",
+                "acfdefd0caf3b6740bfeff3dae4bc5fb",
+                "b84e1226c0e30b548ae51e9c4ef27425",
+                "c1d854908b8aa834cbcbb3d08a176917",
+                "f0d444c4ae81ccc448a35c74c7e8a8d1"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/platter-oval/Materials/Porcelain.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/platter-oval/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/platter-oval",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/platter-oval/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/platter-oval/Models/platter-oval.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/platter-oval/platter-oval.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/platter-oval/Materials/Line.mat"
+            ],
+            "content": "107ce60975f5c242a33c5bd1d7203c09840c8e29714e6adbe8025fbaa233c444",
+            "parts": [
+                "Porcelain",
+                "Line"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 46,
+            "hidden": false
+        },
+        {
+            "id": "salad-servers",
+            "name": "Salad Servers",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/salad-servers-1.0.0.unitypackage",
+            "sha256": "1c95d6ed066f53945dfaac224d99527ba203b579e963e66fa00b74fa63c255ce",
+            "size": 1333785,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/salad-servers",
+            "prefab": "bcc4dad07a819ea45a77203483d144ad",
+            "manifest": "9f1c8eee5dc8f204f8c87af9a4ccae51",
+            "guids": [
+                "21e161da90e153a4f95e7e7270b04553",
+                "555c1934548578d47a7b708771c3cc24",
+                "7a617dd669414114ca98a98a3de2e11a",
+                "a25c30deaba12a54d8aa1570bd7f1497",
+                "bcc4dad07a819ea45a77203483d144ad",
+                "c1b3715e69681c342bbabaad819f3977",
+                "dcd3f584572d52646868463a3708b38c"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/salad-servers/Materials/Ring.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/salad-servers/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/salad-servers/Models/salad-servers.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/salad-servers/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/salad-servers/salad-servers.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/salad-servers",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/salad-servers/Materials"
+            ],
+            "content": "5531dfabf8a46a1bb6fe6a280b19c4fd3115f1f451d80b77543e7118d4db87bb",
+            "parts": [
+                "Wood",
+                "Ring"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 47,
+            "hidden": false
+        },
+        {
+            "id": "spoon-chinese",
+            "name": "Chinese Soup Spoon",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/spoon-chinese-1.0.0.unitypackage",
+            "sha256": "1c7292c36e6078eefeb9caa92c204af764cd625c173fe128ef68c2312c9a38f6",
+            "size": 168907,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-chinese",
+            "prefab": "7b0bdb207b7b97a4d94e40622cb6eacb",
+            "manifest": "df0a46b7049d0a143ad30f9c9bcc5b9e",
+            "guids": [
+                "0dc540e1abd6326428220f0660b13582",
+                "7b0bdb207b7b97a4d94e40622cb6eacb",
+                "96c3f6036eb7b8c44b107ce2f8b1f7e9",
+                "ce636e8f250c62f46a8ce83e8d692965",
+                "dc168d0bd209c5d48bcacc80da9e073b",
+                "ddb5392c359b8824ca39b6bd01c1e79e",
+                "f3d028f1948b478419a2cf4383567aa7"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-chinese/Materials/Porcelain.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-chinese/spoon-chinese.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-chinese",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-chinese/Models/spoon-chinese.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-chinese/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-chinese/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-chinese/Materials/Blue.mat"
+            ],
+            "content": "53a3ade285a2592c53b7824c1216326a0164418d142d435fe49c04a8824dcc42",
+            "parts": [
+                "Blue",
+                "Porcelain"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 48,
+            "hidden": false
+        },
+        {
+            "id": "spoon-dinner",
+            "name": "Dinner Spoon",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/spoon-dinner-1.0.0.unitypackage",
+            "sha256": "e54dffe050dfc35d1a061734b22d7b1d01669f1b5c626c6e6ace729d4303a765",
+            "size": 352908,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-dinner",
+            "prefab": "d239f3d85a534394db92cd73f901ab1a",
+            "manifest": "ca5d1fba77e9f1b4591dcd1ff4ac582c",
+            "guids": [
+                "3643321c7f419ff46b20be91512e06c0",
+                "4f82b6c81a589d04fa9bfa82f07640e5",
+                "a19f25cce3d938a4694c73f63cc4057e",
+                "b9f8a402ff39674448cb32689145d395",
+                "d239f3d85a534394db92cd73f901ab1a",
+                "e39197893ce7e894b93aa0259cea8d56",
+                "ff6507c325c8c9d4db5340e5495eb06f"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-dinner/Materials/Engraving.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-dinner/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-dinner",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-dinner/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-dinner/spoon-dinner.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-dinner/Models/spoon-dinner.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-dinner/Materials/Steel.mat"
+            ],
+            "content": "613ed1a26cc0142822826a381cc757d1e8ab60293a260c6f0d1e27426e84123e",
+            "parts": [
+                "Steel",
+                "Engraving"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 49,
+            "hidden": false
+        },
+        {
+            "id": "spoon-korean-brass",
+            "name": "Korean Brass Spoon",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/spoon-korean-brass-1.0.0.unitypackage",
+            "sha256": "00e7a404a6c81eca8cb4a330fc867d03c5eaac5667ddd698192467fce6433d63",
+            "size": 752918,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-korean-brass",
+            "prefab": "24dbd3a49183926419ef272a1b3f278d",
+            "manifest": "3bdbc06d0f38616408cbecf3fa146e46",
+            "guids": [
+                "24dbd3a49183926419ef272a1b3f278d",
+                "6030187a358a89f489a56f5363f38dba",
+                "c37ca97ec5650cc4ca29dc64b57dfaa0",
+                "ceea5b8182ee51347b73ce0ae33b4426",
+                "da347c7936d217643b74f8a30cff4db7",
+                "e06e77ccd4b052240947bf50cc489c43"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-korean-brass/spoon-korean-brass.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-korean-brass/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-korean-brass/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-korean-brass/Materials/Brass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-korean-brass",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-korean-brass/Models/spoon-korean-brass.fbx"
+            ],
+            "content": "7131f5bed1a02ebcfab1b44f6054a43ab38a71a7c971550a06cd7d3bae9c70ed",
+            "parts": [
+                "Brass"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 50,
+            "hidden": false
+        },
+        {
+            "id": "spoon-korean-steel",
+            "name": "Korean Table Spoon",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/spoon-korean-steel-1.0.0.unitypackage",
+            "sha256": "1593ad701c60fa7ac692257511bf06ac982128ea6a09062db489d75a8cba87f9",
+            "size": 356181,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-korean-steel",
+            "prefab": "7ec7fe9171ac08545a01cae8b0fc2606",
+            "manifest": "7b31c15f6a80f9e42b5da706f7489484",
+            "guids": [
+                "1f1a13adc52d9bc4891bfb0ad8e69977",
+                "47ac1d16fa32d5c46808a49a6fe1b769",
+                "7316c526221d6ad43ab22be66c7b971d",
+                "7ec7fe9171ac08545a01cae8b0fc2606",
+                "9698e1e98286545429901ff31452413c",
+                "d2cccf7d30b583646b3c858a5fa47ac3",
+                "d2ffa4157d9dbb241b78f8363efa24f9"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-korean-steel/Materials/Engraving.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-korean-steel/Models/spoon-korean-steel.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-korean-steel/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-korean-steel/spoon-korean-steel.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-korean-steel",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-korean-steel/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-korean-steel/Models"
+            ],
+            "content": "3e77ca5e2655e0a70defccd0d2bac97078a66c59f0e8c2da08600bc69aca25b7",
+            "parts": [
+                "Steel",
+                "Engraving"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 51,
+            "hidden": false
+        },
+        {
+            "id": "spoon-slim-black",
+            "name": "Slim Black Spoon",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/spoon-slim-black-1.0.0.unitypackage",
+            "sha256": "428d851100520dc9e00d09a75725787eb4ffbe26d1c16c31abc92e0a29e29db2",
+            "size": 1116349,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-slim-black",
+            "prefab": "a7a8fe10154a0bd43b30a5fbf1ef8a98",
+            "manifest": "7c3cfff56fee67943a31f3c8e77ff708",
+            "guids": [
+                "070476e58217b144ea12c9e4ee351803",
+                "1c24e28f8180fd94b9f48fc0ac54b4cf",
+                "24cb7ed63c773e54ea7da010016d5d6f",
+                "381a88e7aa776e5448a1685c1f69ee7f",
+                "4f4a2ffc092ca404e9c806bc9d43b2a0",
+                "69ab440193dbc8b49b58058addc6a57a",
+                "a7a8fe10154a0bd43b30a5fbf1ef8a98"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-slim-black/Models/spoon-slim-black.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-slim-black/Materials/Handle.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-slim-black/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-slim-black",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-slim-black/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-slim-black/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-slim-black/spoon-slim-black.prefab"
+            ],
+            "content": "f0ce83d61f283ef80ca1daf0bb7f47b2b9bb49f6c270891035a6c3f249e79701",
+            "parts": [
+                "Metal",
+                "Handle"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 52,
+            "hidden": false
+        },
+        {
+            "id": "spoon-soup",
+            "name": "Soup Spoon",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/spoon-soup-1.0.0.unitypackage",
+            "sha256": "da7656972ab6e5b1167dfb6a6fb3dd78b0beb48f9ceaba6a5dd3bdcac8dee0d5",
+            "size": 328248,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-soup",
+            "prefab": "b2e75ddda31aec8489fb2bc60706f01d",
+            "manifest": "ad468e6929922174a8f21c1b3af5f6e9",
+            "guids": [
+                "4898ae480f6ea4a47ac093894f3107c8",
+                "54094c3ffc4abd44e9870d8a692c449a",
+                "58b5fc9ac61a39e48a165f14f86bd98c",
+                "80e82542d848b2240a89014e3afb067a",
+                "9095cff4948f191438ee191676b0e599",
+                "b2e75ddda31aec8489fb2bc60706f01d"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-soup/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-soup",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-soup/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-soup/Models/spoon-soup.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-soup/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-soup/spoon-soup.prefab"
+            ],
+            "content": "424df0fda39e400507b63ebffcb9d51df9c5052345407dc522dd6a1261b6f668",
+            "parts": [
+                "Steel"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 53,
+            "hidden": false
+        },
+        {
+            "id": "spoon-tea",
+            "name": "Tea Spoon",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/spoon-tea-1.0.0.unitypackage",
+            "sha256": "63ea8eaf1f4205e89d05053fe694c0ef6e78a0dcd813046dfe86cdb4801d6ce6",
+            "size": 330613,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-tea",
+            "prefab": "fa1915576055d40499dbafeeb9b1ccb3",
+            "manifest": "036fa04d511f59b409efd1c93712a1b4",
+            "guids": [
+                "1be75b8c823fdb64ca8880939e4e0819",
+                "208c3bdc298a30d4e8fab317962df0fd",
+                "360c92fb1d80a484b92303429b186250",
+                "64915b8c3f0f5aa409d83d3aaafc0021",
+                "69688832c3fa6e24ab3fe9aa08fa0e2e",
+                "fa1915576055d40499dbafeeb9b1ccb3"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-tea",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-tea/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-tea/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-tea/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-tea/Models/spoon-tea.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-tea/spoon-tea.prefab"
+            ],
+            "content": "00b88ba9638ef85e8c8adb1166f65212bde9fb3821a965a270b03a131632dc5c",
+            "parts": [
+                "Steel"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 54,
+            "hidden": false
+        },
+        {
+            "id": "spoon-wood",
+            "name": "Wooden Table Spoon",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, cutlery, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/spoon-wood-1.0.0.unitypackage",
+            "sha256": "c6479e7efad5e6d7bea0bd14652f52370ab1f728255f639a1564adb829117dd0",
+            "size": 1020588,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-wood",
+            "prefab": "0de7f6f70581797448eb094fafc8fea6",
+            "manifest": "b91748ba22732e84187db25a835b4836",
+            "guids": [
+                "0de7f6f70581797448eb094fafc8fea6",
+                "1cec8afdb21655c4587cb63653ce5e01",
+                "2b1a27475ebc8f74f98c7faa9142ab7f",
+                "4a932d70ba3c329408e504e37c3bb6dc",
+                "bc32e3b30473c8d4fa1472724a5c11f8",
+                "e6fe75b9338e4444897ffb59aa1f8605"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-wood/spoon-wood.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-wood/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-wood/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-wood/Models/spoon-wood.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-wood/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/spoon-wood"
+            ],
+            "content": "81153efc4f63102be20eb75cfaef519ce25bd3146d7eea8070c42df3469bd21a",
+            "parts": [
+                "Wood"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 55,
+            "hidden": false
+        },
+        {
+            "id": "table-butter-dish",
+            "name": "Butter Dish",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/table-butter-dish-1.0.0.unitypackage",
+            "sha256": "da9f6aaf05699b47d0a9d355f79427c479b65f839ee7e0b473a0b218b578d51e",
+            "size": 1106895,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-butter-dish",
+            "prefab": "af5352fe9f8f4df498734d60e55a0ae5",
+            "manifest": "4e05ab97b784d9545bb21143c800245a",
+            "guids": [
+                "2f8c603ea990ebf41befc10d40a45f86",
+                "3f3170b94884cbb459ac35e8c51592eb",
+                "4fee40dfec66d58499065a77de6e57a2",
+                "5284933501810104ea0067f710ef0eda",
+                "742cd54f0bf50dd4ea1bed913476d7bc",
+                "af5352fe9f8f4df498734d60e55a0ae5",
+                "b63c5fb15c493cb41b2731308bf495fe",
+                "daf0d67c5c5ed704ca899bdeee2c6d4f"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-butter-dish",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-butter-dish/Materials/Porcelain.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-butter-dish/Materials/Knob.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-butter-dish/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-butter-dish/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-butter-dish/table-butter-dish.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-butter-dish/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-butter-dish/Models/table-butter-dish.fbx"
+            ],
+            "content": "ceee398cb47bacd405fac037d8f3cbd44b386c3a77426db23984b8de12f92acf",
+            "parts": [
+                "Porcelain",
+                "Print",
+                "Knob"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 56,
+            "hidden": false
+        },
+        {
+            "id": "table-canister",
+            "name": "Kitchen Canister",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/table-canister-1.0.0.unitypackage",
+            "sha256": "5f9ca93ae50ce12a3dcee98f2076d08ee7b611cbec744fca788daa75012dc8fc",
+            "size": 602754,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-canister",
+            "prefab": "8b5e498a37cce8943b19debf651e99d0",
+            "manifest": "6cea1f1244d533c4e9b3bf683cd42543",
+            "guids": [
+                "3312c610be229524298aa6f8521bd3e4",
+                "54afb74c9ee393248b59acd2f5479e6b",
+                "5adf9b9ec862f0942bdaa4aa0bdcec7a",
+                "5baa29b13d5deb3458eeca0c39d04afb",
+                "7b17844d26874b04daaafe16a3509491",
+                "8b5e498a37cce8943b19debf651e99d0",
+                "a9e1d9159a1c24b40b305eba229dc7b0",
+                "f4d7d054a5101d5409d9d0b97c4f39f3"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-canister/Materials/Lid.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-canister/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-canister/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-canister/Models/table-canister.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-canister/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-canister/table-canister.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-canister/Materials/Enamel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-canister"
+            ],
+            "content": "200f1d358684302194e4376cd10708cd2231f1ba70ad1696747e962e261dede3",
+            "parts": [
+                "Enamel",
+                "Print",
+                "Lid"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 57,
+            "hidden": false
+        },
+        {
+            "id": "table-creamer",
+            "name": "Milk Creamer",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/table-creamer-1.0.0.unitypackage",
+            "sha256": "480d3440293282259d24ea688bdaacef0c848c04aa3d3ea0c4354b0e9d9c45d9",
+            "size": 262456,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-creamer",
+            "prefab": "9cd1336ce6154ab45bc1c8ebe7e9b2eb",
+            "manifest": "18e5223008e42b549bf2850e0f53411e",
+            "guids": [
+                "043869f4d75cd3349a23178545a1a53a",
+                "5893d9e58b77a8444bae35355472013a",
+                "6ca3317bd8319264c8bcdfeb6a938a67",
+                "9c2bce788b902414ab15a6de1bc01f91",
+                "9cd1336ce6154ab45bc1c8ebe7e9b2eb",
+                "cf2908d53b9da334884996a7ab628f18"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-creamer/Models/table-creamer.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-creamer/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-creamer/Materials/Porcelain.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-creamer",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-creamer/table-creamer.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-creamer/Materials"
+            ],
+            "content": "bcb53c42ec47394ff6377c17696ae57ba6937d1e12e4bf9439cbfce42c837490",
+            "parts": [
+                "Porcelain"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 58,
+            "hidden": false
+        },
+        {
+            "id": "table-dish-rack",
+            "name": "Dish Drying Rack",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/table-dish-rack-1.0.0.unitypackage",
+            "sha256": "b86284e9a1a4961574342a8f379364e0a3f40056b0e8c6fcd980a3540492872e",
+            "size": 1231169,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-dish-rack",
+            "prefab": "00fbf4467d4b97642a029b91d3a96898",
+            "manifest": "302cbdee66eec0e4a9f1ace7777b9b48",
+            "guids": [
+                "00fbf4467d4b97642a029b91d3a96898",
+                "1b81eaa005dcc2143bb4f9be18e5f01a",
+                "4e5988e8cc9646144815f71c64778981",
+                "745633b460c2b8f47b9503c0fb35066b",
+                "771c0ebb87e1ed542b72b172ab640d82",
+                "ab5c52f1a96a17e4fbeea45883c20eef",
+                "b07cc2785cb036e4b92072181aa9a67f",
+                "e83f802f9469f304895699b61395b80f"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-dish-rack/table-dish-rack.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-dish-rack/Materials/Tray.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-dish-rack/Models/table-dish-rack.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-dish-rack/Materials/Wire.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-dish-rack",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-dish-rack/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-dish-rack/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-dish-rack/Materials/Cup.mat"
+            ],
+            "content": "f2d54f8d2eb6e06f6e4321098532832655652d64150a07f2ae765f464630e1db",
+            "parts": [
+                "Tray",
+                "Wire",
+                "Cup"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 59,
+            "hidden": false
+        },
+        {
+            "id": "table-egg-cup",
+            "name": "Egg Cup with Egg",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/table-egg-cup-1.0.0.unitypackage",
+            "sha256": "6576abc4a03b2142bf82f88d95ee606b6fc0783fc7eb45fc67ca8494c523d130",
+            "size": 241458,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-egg-cup",
+            "prefab": "c5cf19cdd7a9b7644a5fdc9f965f997f",
+            "manifest": "5ae30f16560c30f488b79f3e596693fc",
+            "guids": [
+                "1af6e0bc021f5734b8022483bf42c3c1",
+                "87c447dafa35bab44b6d810e45d2a6f0",
+                "96fc7b1247d0b524591462ec076ef487",
+                "c3cc521734ad5544ab082d1327b92341",
+                "c5cf19cdd7a9b7644a5fdc9f965f997f",
+                "dd0135d31527c17498e8cd5cbc5f6104",
+                "e05270cec9d2b1e42a975e202a8724ef"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-egg-cup/Materials/Glaze.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-egg-cup/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-egg-cup/Materials/Egg.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-egg-cup/Models/table-egg-cup.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-egg-cup/table-egg-cup.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-egg-cup/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-egg-cup"
+            ],
+            "content": "ca07ac24bef426ed9cef691df76488708623de626cc66c2f7a05d5b3c81f76cf",
+            "parts": [
+                "Glaze",
+                "Egg"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 60,
+            "hidden": false
+        },
+        {
+            "id": "table-lunch-box",
+            "name": "Lunch Box",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/table-lunch-box-1.0.0.unitypackage",
+            "sha256": "d5906769be6b7f5221ff62d2bb6e49d18fa8ad64ce683481d6c8fec9fbe0e1fd",
+            "size": 1843961,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-lunch-box",
+            "prefab": "91dc89eda17ee8446824ebce298f7c89",
+            "manifest": "91f4042b41f77484e8c3ba95834e54c4",
+            "guids": [
+                "486948c7510d99248a404549c7acddf9",
+                "6a921da80f9cc70499f5bf63b4f1f351",
+                "6f30837b846b1a24d9ec37201b3bea96",
+                "78d292ae02d2dc14e82bed943e062e66",
+                "87f9dcca47c8da34e908f24eb1b35771",
+                "91dc89eda17ee8446824ebce298f7c89",
+                "bf205df18027f224cbd10d14c7fe38fb",
+                "c68c5fd89d18f5f44971808f936bd8fc",
+                "fc13aa33dd3aa0d4f9ed1e585326fa5f"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-lunch-box/Materials/Box.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-lunch-box/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-lunch-box/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-lunch-box/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-lunch-box/Models/table-lunch-box.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-lunch-box/table-lunch-box.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-lunch-box",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-lunch-box/Materials/Lid.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-lunch-box/Materials/Band.mat"
+            ],
+            "content": "62682cc94cca6998077f3f75b183b64c6e018cc990a681fb8e58b904433f0cd6",
+            "parts": [
+                "Box",
+                "Band",
+                "Lid",
+                "Print"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 61,
+            "hidden": false
+        },
+        {
+            "id": "table-napkin-holder",
+            "name": "Napkin Holder",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/table-napkin-holder-1.0.0.unitypackage",
+            "sha256": "0f4876b2c85394b836bd94709964e01e0680efb2bf4a9f449adc37b8c9d3206e",
+            "size": 1037334,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-napkin-holder",
+            "prefab": "d4678014763dd0745b5197abe8c934ba",
+            "manifest": "e7ea1e46683609442a95cb08c0970808",
+            "guids": [
+                "012f2882be766de418a4c918aa524b0c",
+                "064c36249dce70a4f80694bdb52ce6b9",
+                "22dcd87bcb110724a9b20a94e55a93d9",
+                "4fbe69b72935f44428c1f7a2cb71586a",
+                "a6b087c22a24a4148a0a383256e5bdf4",
+                "d4678014763dd0745b5197abe8c934ba",
+                "df5669858bfb5b74096f4f5340079123",
+                "e9015d27cf454b341a6482f0193171f6"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-napkin-holder/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-napkin-holder/Materials/Napkin.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-napkin-holder/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-napkin-holder/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-napkin-holder/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-napkin-holder/table-napkin-holder.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-napkin-holder/Models/table-napkin-holder.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-napkin-holder"
+            ],
+            "content": "e00822a8b13be10555db48fb1386b5097018b0f2e8cd4b25eb6247b1f57f2e2a",
+            "parts": [
+                "Wood",
+                "Print",
+                "Napkin"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 62,
+            "hidden": false
+        },
+        {
+            "id": "table-oil-bottle",
+            "name": "Olive Oil Bottle",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/table-oil-bottle-1.0.0.unitypackage",
+            "sha256": "5a4941297f3847473060097ab813060c44a4f4b5c387a7d20887a34a8b4e9a14",
+            "size": 1340498,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-oil-bottle",
+            "prefab": "eeebdeb13eebd82409b310db18411c4d",
+            "manifest": "a37d25cb129b57646a15c975496fb51c",
+            "guids": [
+                "0010ad8c826a6444cafce27a2e4d49dc",
+                "160fed37dabdce7438ff944e9358210b",
+                "4a3b855a6b71b734f80dba771523af09",
+                "6b2a49e3e214dd04baa9f263f9cfd265",
+                "6ed419ee4bc02144b8ec2e8d58462de6",
+                "983805671c86363489500b0bd6ea48da",
+                "9f1a97edae808c341a4e2104be8f03b2",
+                "b848e7caf7046e64092ba74df7c5803c",
+                "e6f93675be5269042b966e9f47b51f6e",
+                "eb6bd47efc7cf814e9b88c99b75e18fc",
+                "eeebdeb13eebd82409b310db18411c4d"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-oil-bottle/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-oil-bottle/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-oil-bottle/Materials/Cork.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-oil-bottle/Models/table-oil-bottle.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-oil-bottle/Materials/Oil.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-oil-bottle",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-oil-bottle/Materials/Label.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-oil-bottle/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-oil-bottle/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-oil-bottle/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-oil-bottle/table-oil-bottle.prefab"
+            ],
+            "content": "8d59c5e3be04b5680aed411df1f4d3dab140b28461c9f2e455151a5190746ef7",
+            "parts": [
+                "Glass",
+                "Oil",
+                "Label",
+                "Print",
+                "Cork",
+                "Steel"
+            ],
+            "sheet": "food-kitchen-tableware-01",
+            "cell": 63,
+            "hidden": false
+        },
+        {
+            "id": "table-pepper-mill",
+            "name": "Pepper Mill",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/table-pepper-mill-1.0.0.unitypackage",
+            "sha256": "cbfaabe596db92587a17ea40cca2b1e6ccd86a228c5db53b134d48e8ef2c4309",
+            "size": 1324260,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-pepper-mill",
+            "prefab": "f9281c8e79eaea84cb613eb78d42d6af",
+            "manifest": "568d3e58891a63e4d8c101cd040fec0f",
+            "guids": [
+                "16a7d8f392262274b825887354e30a0b",
+                "1f6c965ef85fa1546817f3045e76aaeb",
+                "2881a94ae99fbeb4397b977ed6ff31a7",
+                "3a306d91a2ce68840b8eb4dc08e36b79",
+                "a5966041faca768479652ca133786553",
+                "ea2f489a682328f4395b5bdaa8d6ccfa",
+                "f9281c8e79eaea84cb613eb78d42d6af"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-pepper-mill/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-pepper-mill/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-pepper-mill/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-pepper-mill/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-pepper-mill/Models/table-pepper-mill.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-pepper-mill",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-pepper-mill/table-pepper-mill.prefab"
+            ],
+            "content": "170ec0535d569387d1701613c3ddb43964a066f7d17aa214c011da9d437bbc5a",
+            "parts": [
+                "Wood",
+                "Steel"
+            ],
+            "sheet": "food-kitchen-tableware-02",
+            "cell": 0,
+            "hidden": false
+        },
+        {
+            "id": "table-salt-pepper",
+            "name": "Salt and Pepper Shakers",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/table-salt-pepper-1.0.0.unitypackage",
+            "sha256": "e10611910f9aa0fe5e0c3a900fb84f0f47ed563962b85bd09f57119937fec61b",
+            "size": 1311277,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-salt-pepper",
+            "prefab": "2e398288694020a45bac8f9d70709362",
+            "manifest": "a0f71299966d2cd438c687123dae0ee8",
+            "guids": [
+                "2e398288694020a45bac8f9d70709362",
+                "3a4452f9d9234054dbed85c33cbf3d97",
+                "5c2593de9fcfba847b5a59257e3adff9",
+                "6dcd9a0d40466d74c915000a600660c5",
+                "8ad3876fa735e9343ba898379e56c19e",
+                "a6100ea4337e4c2499e43dfc8de6ec30",
+                "b16a5d6186c41664885b25717ab854f7",
+                "b23fee10fd0cb51478098211aece4eff",
+                "ba2a5fdcd6407aa4886388886a71b897",
+                "d7488b16693171c4c9f6a6e186144778"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-salt-pepper/table-salt-pepper.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-salt-pepper/Materials/Salt.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-salt-pepper/Materials/Hole.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-salt-pepper/Materials/Pepper.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-salt-pepper/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-salt-pepper/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-salt-pepper/Models/table-salt-pepper.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-salt-pepper/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-salt-pepper/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-salt-pepper"
+            ],
+            "content": "210f2b59c0ddf20eb8d2418ecc8d5ee827b2b590c8ff37adacc11138cb7eaf72",
+            "parts": [
+                "Glass",
+                "Pepper",
+                "Steel",
+                "Hole",
+                "Salt"
+            ],
+            "sheet": "food-kitchen-tableware-02",
+            "cell": 1,
+            "hidden": false
+        },
+        {
+            "id": "table-soy-bottle",
+            "name": "Soy Sauce Bottle",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/table-soy-bottle-1.0.0.unitypackage",
+            "sha256": "dd6c7f17e95ab85fa10997a46de29491629906f19a5ee64f47579d5d2b951d44",
+            "size": 998587,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-soy-bottle",
+            "prefab": "9b712a8e7b8e52e439c4593c84db8dbf",
+            "manifest": "f8a88b18453654740b7317da760e3eda",
+            "guids": [
+                "1189be9c049608345b9d48a13db99065",
+                "5faa27c84d3b18d4d8820887e8c71b85",
+                "805ead0986f459c4dadb8f0a0c265fa4",
+                "87fd3da9f6b3477468e4d63e68786656",
+                "880b84af3afdd324793690997a70133b",
+                "9b712a8e7b8e52e439c4593c84db8dbf",
+                "cd29f8a338ec6a94683ae390a2d39e54",
+                "ff57cbc06469105489a3951a5b9a6dd4"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-soy-bottle/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-soy-bottle/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-soy-bottle/Models/table-soy-bottle.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-soy-bottle/Materials/Cap.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-soy-bottle/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-soy-bottle/table-soy-bottle.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-soy-bottle/Materials/Soy.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-soy-bottle"
+            ],
+            "content": "58126f5fe3ca7bfea8be6e331a71ada4379104477310230fbd94859d1e2ac42f",
+            "parts": [
+                "Glass",
+                "Soy",
+                "Cap"
+            ],
+            "sheet": "food-kitchen-tableware-02",
+            "cell": 2,
+            "hidden": false
+        },
+        {
+            "id": "table-spice-jar",
+            "name": "Spice Jar",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/table-spice-jar-1.0.0.unitypackage",
+            "sha256": "2065db2ca36e15067164516629f5cc3312a6b2751770bcdd52141d88d6b49677",
+            "size": 1415686,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-spice-jar",
+            "prefab": "cced247bac8646545be274d73417d5ac",
+            "manifest": "d0b4a3a8b394c5a458c0315669f53702",
+            "guids": [
+                "1233b0bbaa4d8de4788a5c0c3be82e12",
+                "1db172d752a515b45b0d10fd8bc64bb6",
+                "49ac5556a66c5e7429771580f8f973c6",
+                "5de3178207ef5c943b755031c6216c07",
+                "84f03aced8f4cf6459cc4fa7206979bb",
+                "b483eb4d85b9a014d88739c1423bd285",
+                "c8fbb4aea6b20954aadff36ef777d19c",
+                "cced247bac8646545be274d73417d5ac",
+                "d0e4a6f2f5ced0b4d823c0e4ad790a28",
+                "f5af9acae610e6342a64d68be37e33f3"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-spice-jar",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-spice-jar/Materials/Spice.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-spice-jar/Models/table-spice-jar.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-spice-jar/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-spice-jar/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-spice-jar/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-spice-jar/Materials/Label.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-spice-jar/table-spice-jar.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-spice-jar/Materials/Lid.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-spice-jar/Materials/Glass.mat"
+            ],
+            "content": "5c0c0be5ab87a791204ff450a91d849b2f1d3d9ea9d6c5c8ce324452449d5e52",
+            "parts": [
+                "Glass",
+                "Spice",
+                "Label",
+                "Print",
+                "Lid"
+            ],
+            "sheet": "food-kitchen-tableware-02",
+            "cell": 3,
+            "hidden": false
+        },
+        {
+            "id": "table-storage-jar",
+            "name": "Clip Top Storage Jar",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/table-storage-jar-1.0.0.unitypackage",
+            "sha256": "e261f0f326e8668e4a5e1effbdcb87fb442d474f93dbaa44e3b123976eadc4e7",
+            "size": 2069998,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-storage-jar",
+            "prefab": "b1a063eb9d1960b4ab5724af13b70a47",
+            "manifest": "997cd246f727f9a4d8466358c2cb842c",
+            "guids": [
+                "1ab7352d606bb354984a9107b93d1d79",
+                "29b5f120367d37e4f89ec3cf50b3ddb0",
+                "34aab25b9eb44504095605975c3b8123",
+                "68b0b1fb37fd7db468a9c9c526977ad7",
+                "7fea587d977604d46827bec68a88a282",
+                "90b79adadcbdc5c4fb0f404a1a83865f",
+                "accffbacd8914b74984e85b3d3cd1ca9",
+                "b1a063eb9d1960b4ab5724af13b70a47",
+                "b82055540ace1ab47a229c791a3d3355"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-storage-jar/Models/table-storage-jar.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-storage-jar",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-storage-jar/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-storage-jar/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-storage-jar/Materials/Wire.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-storage-jar/Materials/Pasta.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-storage-jar/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-storage-jar/table-storage-jar.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-storage-jar/Materials/Seal.mat"
+            ],
+            "content": "37f9c1f2c342ed8e6e6f6ef8ebeb6ef489e5c3610326ab3fffbe7979332cb38a",
+            "parts": [
+                "Glass",
+                "Pasta",
+                "Seal",
+                "Wire"
+            ],
+            "sheet": "food-kitchen-tableware-02",
+            "cell": 4,
+            "hidden": false
+        },
+        {
+            "id": "table-sugar-bowl",
+            "name": "Sugar Bowl",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/table-sugar-bowl-1.0.0.unitypackage",
+            "sha256": "2205c91b8994a61333778a01b444231c0515848751617d7dfa7092af3acaa862",
+            "size": 542678,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-sugar-bowl",
+            "prefab": "e548200afb3e60348a45fec6c7e894c3",
+            "manifest": "3bfe2a191997ed64ba01174210bc0d6a",
+            "guids": [
+                "2a531673e09885e4699b52b49fd4ce7e",
+                "574ea3cb7adb346429c38c95c40e0342",
+                "7abffb158fff48142af07cd9c2cb43c8",
+                "89ea491e6cb84c74999874cbbc4503c2",
+                "c0011b0d5496a244cb3b279e30a3f3f8",
+                "e548200afb3e60348a45fec6c7e894c3",
+                "fc7db5cc6685b884a9ce790257f3dd4b"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-sugar-bowl/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-sugar-bowl/Models/table-sugar-bowl.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-sugar-bowl",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-sugar-bowl/Materials/Line.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-sugar-bowl/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-sugar-bowl/table-sugar-bowl.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-sugar-bowl/Materials/Porcelain.mat"
+            ],
+            "content": "9f3598a9ca3fe8ccd95439a38c49da08a4bfee11af802f2030279118bfeb17d3",
+            "parts": [
+                "Porcelain",
+                "Line"
+            ],
+            "sheet": "food-kitchen-tableware-02",
+            "cell": 5,
+            "hidden": false
+        },
+        {
+            "id": "table-utensil-crock",
+            "name": "Utensil Crock",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/table-utensil-crock-1.0.0.unitypackage",
+            "sha256": "4e1b128457db6a897e585caa862be09bc492129a24e67abf7f2a6a84406bd811",
+            "size": 708828,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-utensil-crock",
+            "prefab": "f3304579efaab1344bec52eb46af36da",
+            "manifest": "eb2ed2b7123fc104fa66355714da8260",
+            "guids": [
+                "155b72e4d1040aa42bb32b8708e361ab",
+                "163cfd65e09a60946aa8b8cade8d1183",
+                "4ac492a37a5fb834e9b5ffec7ea3ffac",
+                "787b37f87bfb6a949b9413d165c5c3c7",
+                "885b55755272cb34b942c41d9b081b1b",
+                "dd78ae4aaf5013a4c906379c7d0cebcc",
+                "f3304579efaab1344bec52eb46af36da"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-utensil-crock/Materials/Glaze.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-utensil-crock/Models/table-utensil-crock.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-utensil-crock/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-utensil-crock/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-utensil-crock",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-utensil-crock/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/table-utensil-crock/table-utensil-crock.prefab"
+            ],
+            "content": "248784bb627256cd4f89c326d3a704a626ff6be3847c3b5bec56893a193742c8",
+            "parts": [
+                "Glaze",
+                "Print"
+            ],
+            "sheet": "food-kitchen-tableware-02",
+            "cell": 6,
+            "hidden": false
+        },
+        {
+            "id": "tray-meal-steel",
+            "name": "Steel Meal Tray",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/tray-meal-steel-1.0.0.unitypackage",
+            "sha256": "1ee193ff68b398df64f8d92e085423cbd0ea3c36d1089325c436b1ab15497bb3",
+            "size": 570364,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-meal-steel",
+            "prefab": "48c150b8f0f6e66498803cbd86b7c27a",
+            "manifest": "f362fa95ba20ada42aaa1b29b8843431",
+            "guids": [
+                "05673501da74ba64ba59bc4692c2d03c",
+                "48c150b8f0f6e66498803cbd86b7c27a",
+                "49ec4dfa994d5304b9cdbc3cd6f78803",
+                "96fbf1ed9b6f8a5478eb3fcdbaaf8c9b",
+                "b54b635196732124d9853558a7eae39c",
+                "e303eb453a1563d4d809da4d4c273740"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-meal-steel/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-meal-steel/tray-meal-steel.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-meal-steel/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-meal-steel",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-meal-steel/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-meal-steel/Models/tray-meal-steel.fbx"
+            ],
+            "content": "74ccf3266b7ef30f45442e6299f07471809e5a2cf83cb9247474bdfada693135",
+            "parts": [
+                "Steel"
+            ],
+            "sheet": "food-kitchen-tableware-02",
+            "cell": 7,
+            "hidden": false
+        },
+        {
+            "id": "tray-round-lacquer",
+            "name": "Round Lacquer Tray",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/tray-round-lacquer-1.0.0.unitypackage",
+            "sha256": "4f6b71edbbdc3b151dda3290b9a2f975ddbe76ea7468be618923d345894ecfc5",
+            "size": 447261,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-round-lacquer",
+            "prefab": "fe5e61ea8bf51434288dc166184ecc90",
+            "manifest": "35514f12a74e6a94d89dd2c5514762c7",
+            "guids": [
+                "23cf7291743b0bb46837f211d1128d53",
+                "a8b17db22aa3d44499552c887401e00e",
+                "af730a0a5b12d664392deeeb811b82e5",
+                "b563b1de487c8d842a91d519ccf553eb",
+                "c172ceb9ee3ca714a914c80776036e31",
+                "e780e5ab0bc79394f93643c921d17a0c",
+                "fe5e61ea8bf51434288dc166184ecc90"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-round-lacquer/Materials/Lacquer.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-round-lacquer/Models/tray-round-lacquer.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-round-lacquer/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-round-lacquer/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-round-lacquer",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-round-lacquer/Materials/Inside.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-round-lacquer/tray-round-lacquer.prefab"
+            ],
+            "content": "1d220d91ba248121f8647921638cb3f15250425065bf87fb89594b3cff2c2c73",
+            "parts": [
+                "Lacquer",
+                "Inside"
+            ],
+            "sheet": "food-kitchen-tableware-02",
+            "cell": 8,
+            "hidden": false
+        },
+        {
+            "id": "tray-serving-wood",
+            "name": "Wooden Serving Tray",
+            "category": "Food & Kitchen/Tableware",
+            "tags": "kitchen, plate, dish, tableware",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-211549/tray-serving-wood-1.0.0.unitypackage",
+            "sha256": "ceb49a3d183424ae7845b291a9163754ef3b99a42ba3c3966d6d3626bf951543",
+            "size": 1770525,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-serving-wood",
+            "prefab": "ba3fbd4b01cd89f468b73b5a6e073a01",
+            "manifest": "755c10c77ba094a4c928ee9a487f0c9a",
+            "guids": [
+                "19d2c6c3544fc274da413861740fb5de",
+                "5778884a28ae4d04b91ca58ed8524821",
+                "b4f4ae6a9a9c04a49b812dc8e79cc11f",
+                "ba3fbd4b01cd89f468b73b5a6e073a01",
+                "edf524e7aac7efd4987f68abf70cbdb7",
+                "f46393aafdfcce64c965e21e9800d22d",
+                "f7b0911b0755257478e6a5cd95bf84e4",
+                "fc3ce98190f0022408bcfd56f1034236"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-serving-wood/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-serving-wood/Models/tray-serving-wood.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-serving-wood/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-serving-wood/tray-serving-wood.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-serving-wood",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-serving-wood/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-serving-wood/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Tableware/tray-serving-wood/Materials"
+            ],
+            "content": "1b83f79c36bef87e73f3e0d40d378d306e46d6640f49b2ef15295f9b5a63206b",
+            "parts": [
+                "Wood",
+                "Metal",
+                "Print"
+            ],
+            "sheet": "food-kitchen-tableware-02",
+            "cell": 9,
             "hidden": false
         },
         {
