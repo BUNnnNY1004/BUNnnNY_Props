@@ -4,6 +4,7 @@
         "Buildings/Apartments",
         "Electronics & Appliances/Audio & Video",
         "Electronics & Appliances/Clocks & Timepieces",
+        "Food & Kitchen/Drinks",
         "Industrial & Infrastructure/Gears",
         "Lighting/Street & Outdoor"
     ],
@@ -33,6 +34,15 @@
             "size": 366468,
             "columns": 8,
             "rows": 8,
+            "cellPixels": 256
+        },
+        {
+            "id": "food-kitchen-drinks-01",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/food-kitchen-drinks-01-d0d617ea.jpg",
+            "sha256": "d0d617eadf0b92773cd7346b0585c74e0070fff26734b1000f918d2665613658",
+            "size": 92985,
+            "columns": 8,
+            "rows": 3,
             "cellPixels": 256
         },
         {
@@ -6253,6 +6263,898 @@
             ],
             "sheet": "electronics-appliances-clocks-timepieces-01",
             "cell": 56,
+            "hidden": false
+        },
+        {
+            "id": "coffee-dripper",
+            "name": "Coffee Dripper and Server",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, drink, tea, coffee",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/coffee-dripper-1.0.0.unitypackage",
+            "sha256": "373722ad45ce72f98efa96e0a41d6bce595b5fbfd7cef35b46df139cb7ae660c",
+            "size": 344039,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-dripper",
+            "prefab": "0a2064bf92c0ddd4daeadab8d7627b02",
+            "manifest": "77fe38f01c770e146b3f0ad3a0774745",
+            "guids": [
+                "03b61c16c1382d8409abaa69de881669",
+                "0a2064bf92c0ddd4daeadab8d7627b02",
+                "234a05cf8a1e3b34584a27341e0108c0",
+                "7076830340742ae428d99fd7f08ff4f2",
+                "908645a175b5dfe4abc75ebae2416fbe",
+                "ae32a42d14474fe45b59d57dfaaad327",
+                "b7b5f9f256cf8d34586e32cfc56b8d48",
+                "f228db5de97b5304d9f3702c113e888f",
+                "f6e194d540102cd46923cadee1a5ab67"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-dripper/Materials/Filter.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-dripper/coffee-dripper.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-dripper",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-dripper/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-dripper/Materials/Ceramic.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-dripper/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-dripper/Materials/Coffee.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-dripper/Models/coffee-dripper.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-dripper/Models"
+            ],
+            "content": "8fc08887266b978755ac1d71462dff14971afdc6ab1ce1fd826d79a533d32b08",
+            "parts": [
+                "Glass",
+                "Coffee",
+                "Ceramic",
+                "Filter"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 0,
+            "hidden": false
+        },
+        {
+            "id": "coffee-french-press",
+            "name": "French Press",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, drink, tea, coffee",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/coffee-french-press-1.0.0.unitypackage",
+            "sha256": "7e2e4277cca66419188643c081871e486b9498df771709e83337e412c6045062",
+            "size": 1260911,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-french-press",
+            "prefab": "10acead32c7a22747942d0e6887ea75b",
+            "manifest": "573e7c4c9542869439ba47e790364c67",
+            "guids": [
+                "04e9c344a5baaec4cb834deb634264c6",
+                "10acead32c7a22747942d0e6887ea75b",
+                "30782abfb75258647b4068a897b0662a",
+                "4ed3a8daa15ba6346a9fdeeabbba4667",
+                "53d91c0b88fdfc7468dbe6829c01792c",
+                "543b68d639fa76744a4da428c4be9552",
+                "7c1ac1d3be9400e46af5c6fde47d29ec",
+                "dbc69a46f6da6d8438f2465da5eda62c",
+                "dcad0a12d094636499c50693656d7a59"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-french-press/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-french-press/coffee-french-press.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-french-press/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-french-press/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-french-press/Models/coffee-french-press.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-french-press/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-french-press/Materials/Coffee.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-french-press/Materials/Handle.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/coffee-french-press"
+            ],
+            "content": "228f517da36452294c0cdc6d465362a6161bf815d81a23d52076381628fba211",
+            "parts": [
+                "Glass",
+                "Coffee",
+                "Steel",
+                "Handle"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 1,
+            "hidden": false
+        },
+        {
+            "id": "cup-espresso",
+            "name": "Espresso Cup and Saucer",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/cup-espresso-1.0.0.unitypackage",
+            "sha256": "e71415f06b7b0a448a9a6eebea7771fdc64b28c0fddec50d4d67a7f5f630dbb3",
+            "size": 278275,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-espresso",
+            "prefab": "755ce3150b80b0f4d8e845038cfda9fa",
+            "manifest": "4c95c61707099dc4f9a787ac2a824a96",
+            "guids": [
+                "061483de09ddf6949a9cc16c12f497b0",
+                "13c95286b99dcef44943cd8657477f22",
+                "5c4d426fb75f09140910eaa72e7a31ef",
+                "5f07cdbdb818e684baa39d0501479dbf",
+                "755ce3150b80b0f4d8e845038cfda9fa",
+                "7f8e29ae796070149b708e1361a789c4",
+                "d4d2364555453a74ba34e516c47aa801"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-espresso/Materials/Porcelain.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-espresso/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-espresso/Models/cup-espresso.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-espresso/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-espresso/cup-espresso.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-espresso",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-espresso/Materials/Line.mat"
+            ],
+            "content": "6590f9f4763f80d8a3aeff9dfc290e63c6db9f61c78406b14a1b31a8c51635d6",
+            "parts": [
+                "Porcelain",
+                "Line"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 2,
+            "hidden": false
+        },
+        {
+            "id": "cup-paper-coffee",
+            "name": "Paper Coffee Cup",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/cup-paper-coffee-1.0.0.unitypackage",
+            "sha256": "0cabd906959d61ad6e61bfcbfea1ac16a39542aebf1d8828823589f108f97a2c",
+            "size": 1855396,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-paper-coffee",
+            "prefab": "ef371a40b7a20d94a853be1fb9e3c4fd",
+            "manifest": "d8201deda22bebf47a742aba66d5013c",
+            "guids": [
+                "134219eba88d5984d8379ccfce87a8fd",
+                "1e74e95e9446b9e43a811ab672d7652b",
+                "682f8aa00198e7b49ab8b2b965f93f7f",
+                "6abba5e6b276a0f4d83f1d7ab3b5c2c9",
+                "9abea6191d4628c4c94dd10c1f81b12f",
+                "bc88268e10d8ac440bffb815df0d892e",
+                "c57c0c6e5ac2b8b4d8c451cfba797938",
+                "c9d30f0055891c244819cc5ef25e985b",
+                "ef371a40b7a20d94a853be1fb9e3c4fd"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-paper-coffee/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-paper-coffee/Materials/Cup.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-paper-coffee",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-paper-coffee/Models/cup-paper-coffee.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-paper-coffee/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-paper-coffee/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-paper-coffee/Materials/Lid.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-paper-coffee/Materials/Sleeve.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-paper-coffee/cup-paper-coffee.prefab"
+            ],
+            "content": "c909378d48d49f195828e9056967be27d5a4b7a731608db681547b16ab321302",
+            "parts": [
+                "Cup",
+                "Sleeve",
+                "Print",
+                "Lid"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 3,
+            "hidden": false
+        },
+        {
+            "id": "cup-steel",
+            "name": "Steel Cup",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/cup-steel-1.0.0.unitypackage",
+            "sha256": "e6edda1a3e444bd8769c843edc068411dd2640e68d0f24de59f2ad65500b4501",
+            "size": 353391,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-steel",
+            "prefab": "f5d52fd696089a048ab8514122776cfa",
+            "manifest": "d3eb12198ab173c46a2972b422d4299d",
+            "guids": [
+                "63a05b14bb973154c8c6a83991965073",
+                "6e19a8baa27184a4c83b69fd735d1c03",
+                "a02d795fac50aaa4db2dd5d919ed61b0",
+                "a6672eef6ed3d074d8e5360aba77ceea",
+                "d0306f145faf97d449e68619520ecfc5",
+                "f5d52fd696089a048ab8514122776cfa"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-steel",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-steel/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-steel/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-steel/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-steel/Models/cup-steel.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-steel/cup-steel.prefab"
+            ],
+            "content": "9fb3c1358618c0484c425d22ce4bed0c611e9f96f4eb9b08d1a088ea7d487ff5",
+            "parts": [
+                "Steel"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 4,
+            "hidden": false
+        },
+        {
+            "id": "cup-tea-saucer",
+            "name": "Tea Cup and Saucer",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/cup-tea-saucer-1.0.0.unitypackage",
+            "sha256": "6408dcc4ae01ced177a32007e97af82059a9ebb4792f744bda36fba0f909dcb4",
+            "size": 593026,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-saucer",
+            "prefab": "a3e7301b71ba04e41ad3091f640e4a8b",
+            "manifest": "93236da9fc030ca45a70b0b6831ea030",
+            "guids": [
+                "0032c2a2843f54c4c8a4ba7b9165ae20",
+                "0268cd4a685a65644bbcc9b4342f4098",
+                "42a07a47e53860e4aaa41771ae2eb728",
+                "81451e48774d9ba40b934be1a81dc99e",
+                "a3e7301b71ba04e41ad3091f640e4a8b",
+                "b9874e5e6cf42ac4597719c1aa7d6761",
+                "d759e947a848361459cc6506f36c29c7",
+                "de1699ccef81a2544bb84e363d45ba5e"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-saucer/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-saucer/Materials/Porcelain.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-saucer/Materials/Flower.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-saucer",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-saucer/cup-tea-saucer.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-saucer/Models/cup-tea-saucer.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-saucer/Materials/Gold.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-saucer/Materials"
+            ],
+            "content": "fd1abfdfba44c0c1cd31c5159a5f92ecf932764de5ff38a58fb7351291e3c5c0",
+            "parts": [
+                "Porcelain",
+                "Gold",
+                "Flower"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 5,
+            "hidden": false
+        },
+        {
+            "id": "cup-tea-yunomi",
+            "name": "Japanese Tea Cup",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/cup-tea-yunomi-1.0.0.unitypackage",
+            "sha256": "105dd94f9cae05106e09904f5241ffa2bb8ea1745c5e4af3db395b843d167cd6",
+            "size": 1512233,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-yunomi",
+            "prefab": "38fa6b49a04b85945a901b62d327cbd3",
+            "manifest": "bb03a7e3ccfc1cd45b66840161e81e08",
+            "guids": [
+                "080b4308ecb5da043859c3e22a10567e",
+                "2f54f36428676d74a85510c55cfc3798",
+                "38fa6b49a04b85945a901b62d327cbd3",
+                "ad5c5fc8c29904841b55e7bac4e96239",
+                "aefd6fc600eb5694b9009cf5456f7a51",
+                "e95fca3636d9b174d85aabf50deeafd4",
+                "fe6287ede29ad8542852873ca683e6c1"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-yunomi/Models/cup-tea-yunomi.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-yunomi/Materials/Clay.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-yunomi/cup-tea-yunomi.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-yunomi",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-yunomi/Materials/Glaze.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-yunomi/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-tea-yunomi/Models"
+            ],
+            "content": "584051af3f81dfb5b3c00ea3d455e0c2c4b6822ca12549dcbaca9f247cbf8b97",
+            "parts": [
+                "Clay",
+                "Glaze"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 6,
+            "hidden": false
+        },
+        {
+            "id": "glass-beer-mug",
+            "name": "Beer Mug",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/glass-beer-mug-1.0.0.unitypackage",
+            "sha256": "848a3eac09bc215e57960b25fc6a8ca487d22187742b8c2175fb3f5117feb7fc",
+            "size": 129675,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-beer-mug",
+            "prefab": "988016b88caa07941895bb4306f7dba3",
+            "manifest": "4a5ec143c5fa45c418a39416188ec29d",
+            "guids": [
+                "3231b789097ea2f4da0f1e36308f2d73",
+                "95b11817499d204469b8e46536847935",
+                "988016b88caa07941895bb4306f7dba3",
+                "afa0c26194c46c34a826daf7449d5f09",
+                "d4f84fb2892ef2f40a1766f1681a8048",
+                "db96896cc66688b4da52398000f742a3"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-beer-mug/Models/glass-beer-mug.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-beer-mug/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-beer-mug/glass-beer-mug.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-beer-mug/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-beer-mug/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-beer-mug"
+            ],
+            "content": "7928d8ac5caa6e56b253baa3ca953f3f0d113ac87fe9287440125800f9d85fcb",
+            "parts": [
+                "Glass"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 7,
+            "hidden": false
+        },
+        {
+            "id": "glass-champagne",
+            "name": "Champagne Flute",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/glass-champagne-1.0.0.unitypackage",
+            "sha256": "780747406287cfcd72ddc46b81b563871b05d940c8036464c7e72191d7e24d75",
+            "size": 182010,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-champagne",
+            "prefab": "a3597cf21b87bba438678f16de6e5fc4",
+            "manifest": "8c534e6a3edc24345ae8dfaca777c3e3",
+            "guids": [
+                "26ba922689c242c4eafc244f3569686a",
+                "4f7107b4e90f3e84c9d214f83d6af2bb",
+                "a3597cf21b87bba438678f16de6e5fc4",
+                "a6390501e995dd6468f34653d2ad7052",
+                "b0ad794c798d2364c849ede141ad0b85",
+                "ed7fde4b12be59e48a21f4b68929d310"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-champagne/Models/glass-champagne.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-champagne/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-champagne/glass-champagne.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-champagne/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-champagne",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-champagne/Models"
+            ],
+            "content": "98a712ad5cf28e56b5add23aaed0940d83b2314b79b091fa1316a89d6c6c639f",
+            "parts": [
+                "Glass"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 8,
+            "hidden": false
+        },
+        {
+            "id": "glass-iced-coffee",
+            "name": "Tall Glass with Straw",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/glass-iced-coffee-1.0.0.unitypackage",
+            "sha256": "47be4c244836c7b5dd3e76508ced68e4151b0ae30c54a0d0cdcf1458ebb00936",
+            "size": 986455,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-iced-coffee",
+            "prefab": "c6a27bcb658d26f47a51dbf74883c9a5",
+            "manifest": "594fb8ccdf6d3a44692d013dc714307c",
+            "guids": [
+                "26143fd967e18a446944c35957ba2461",
+                "30e894f3636f6ea4993fb5c14ca69839",
+                "3d251387a96f65f4b905c7cc203137fb",
+                "73a8bf7975585424baf3964c129c961c",
+                "87cca01d15aa38e40baa5aada763419b",
+                "c6a27bcb658d26f47a51dbf74883c9a5",
+                "fc566e7ddfb51994dafa57fe9f785646"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-iced-coffee/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-iced-coffee/Materials/Straw.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-iced-coffee/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-iced-coffee/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-iced-coffee/Models/glass-iced-coffee.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-iced-coffee/glass-iced-coffee.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-iced-coffee"
+            ],
+            "content": "c2aeb101e572266804830bc047d660798f91bdd544d2ae973b08b0d56cdcbd68",
+            "parts": [
+                "Glass",
+                "Straw"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 9,
+            "hidden": false
+        },
+        {
+            "id": "glass-martini",
+            "name": "Martini Glass",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/glass-martini-1.0.0.unitypackage",
+            "sha256": "a40f8d433d1076b70aa9872e27b7231e0d8a6e5b8eb921ce0836ba7efe89f489",
+            "size": 207367,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-martini",
+            "prefab": "4dec617302db3a643ad4fbec567e15b9",
+            "manifest": "9b0e918b5344a3e4d8c7863d28ec6a08",
+            "guids": [
+                "1dc5b692ccbb13046bf6be35cb1da3e1",
+                "28232ec62745d9d42af2ee49c27fdf8f",
+                "4dec617302db3a643ad4fbec567e15b9",
+                "8c850befddc3ff746994d44a4fd38c9c",
+                "9914ee41b707f73498b2a61b437a2d7f",
+                "ef7aed3ee430bca4b8e67017d07fcc79"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-martini",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-martini/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-martini/glass-martini.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-martini/Models/glass-martini.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-martini/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-martini/Materials"
+            ],
+            "content": "60c1a7a4a6a72e99a7fb44de31c17238e8fd1af59fdeab97372da27c7fc4afc5",
+            "parts": [
+                "Glass"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 10,
+            "hidden": false
+        },
+        {
+            "id": "glass-soju",
+            "name": "Soju Glass",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/glass-soju-1.0.0.unitypackage",
+            "sha256": "14e8f8952af88db1b0d813efd39daaf0d56af590eb4ccd57e894d63bee07aa11",
+            "size": 140595,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-soju",
+            "prefab": "cc241a38917ece9479cfdf33245dacd2",
+            "manifest": "10866823806af0f4e942a8a41ad062be",
+            "guids": [
+                "0c29c5666e39c574d8349678d6a44f4c",
+                "19150e64fe32d0c46928e120ee62e776",
+                "7c38ba4a24ac0dc47800072e78f7b128",
+                "c05083d2a5cd03a48bf10926b4e8b429",
+                "c4e5311a51b3ec241b11c859fa818dfc",
+                "cbcd4478240425048b1446d801389c83",
+                "cc241a38917ece9479cfdf33245dacd2"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-soju/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-soju/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-soju/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-soju",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-soju/Models/glass-soju.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-soju/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-soju/glass-soju.prefab"
+            ],
+            "content": "bc639149684086f108d82228b32edebfe64b47607a806418edcbad89dce938fb",
+            "parts": [
+                "Glass",
+                "Print"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 11,
+            "hidden": false
+        },
+        {
+            "id": "glass-water",
+            "name": "Water Glass",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/glass-water-1.0.0.unitypackage",
+            "sha256": "e072fbac525c82dbd52d04258cf2547a046cbf4181c29ede8d4502175623dfbb",
+            "size": 118090,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-water",
+            "prefab": "f2d6f79d31078f14cbe425a741518665",
+            "manifest": "2526b88a451f9f44f80131c1e38c0512",
+            "guids": [
+                "38d74a99327722e42adc3500618cc339",
+                "46b2f67d3e17a674cb9312b59510b2cc",
+                "5dbe966b767875349ae756ac01b76874",
+                "85097ee1e9be17543824ba0da38c6611",
+                "ee1acf5c733b2ea44a0b2da6ee8da130",
+                "f2d6f79d31078f14cbe425a741518665"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-water/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-water/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-water/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-water/Models/glass-water.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-water",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-water/glass-water.prefab"
+            ],
+            "content": "915a9977448cac60bfb8048805526664844aebf94d186bb5c206ee848e0e3338",
+            "parts": [
+                "Glass"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 12,
+            "hidden": false
+        },
+        {
+            "id": "glass-whisky",
+            "name": "Whisky Glass",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/glass-whisky-1.0.0.unitypackage",
+            "sha256": "a898618aaf47ac07142629445205b614f12baf4a4f5b260041106fc05c6615be",
+            "size": 91021,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-whisky",
+            "prefab": "3f6ab72ff4d128b43ba784e3209e2dea",
+            "manifest": "00f049420b555a045aae7fa5501396b1",
+            "guids": [
+                "3f6ab72ff4d128b43ba784e3209e2dea",
+                "5f119799b460ea4449549f4cffccbd8c",
+                "6bf170e94390f1344b7b3901104111cd",
+                "a184fe9d0e2329c428cc4aad724a6610",
+                "a57f1bdefb1885d4bb5dd2352e722142",
+                "c093d627577f222448aec5778de80957"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-whisky/glass-whisky.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-whisky/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-whisky",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-whisky/Models/glass-whisky.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-whisky/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-whisky/Materials/Glass.mat"
+            ],
+            "content": "a3de1ff3ff74d88e57a4398cb5eca1af87dddb83ebdddf489b1637f2f472691e",
+            "parts": [
+                "Glass"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 13,
+            "hidden": false
+        },
+        {
+            "id": "glass-wine-red",
+            "name": "Red Wine Glass",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/glass-wine-red-1.0.0.unitypackage",
+            "sha256": "4d2dd6f20650f57a428bb539cb151084db50e6fd01450c90fb615f823f521e0c",
+            "size": 194064,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-wine-red",
+            "prefab": "08c6eca9980b48346b6c14567b3c43b6",
+            "manifest": "3a97c4e45321d6349b5b2d5f6773ab60",
+            "guids": [
+                "08c6eca9980b48346b6c14567b3c43b6",
+                "6e7c9dfe6dc01f04eba7ea93e338fab4",
+                "7a10b30273d187c4db42bd0844d689fd",
+                "80196d10f2322d84c8dc362515108ff7",
+                "8370059273536094e8b1c1dac5f5f403",
+                "97c3f8a79de3a6b468e8a2815ee9ae4d"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-wine-red/glass-wine-red.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-wine-red/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-wine-red/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-wine-red",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-wine-red/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-wine-red/Models/glass-wine-red.fbx"
+            ],
+            "content": "2f360716716dc1ab14bd809fc6a52f02d22076fa9b8bca89741beb230b2849b6",
+            "parts": [
+                "Glass"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 14,
+            "hidden": false
+        },
+        {
+            "id": "glass-wine-white",
+            "name": "White Wine Glass",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/glass-wine-white-1.0.0.unitypackage",
+            "sha256": "e65fe8adfb7b6a69f74fd8b93b1ed013ae01d7d2fd99f1895dd6350b078e0c6c",
+            "size": 185770,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-wine-white",
+            "prefab": "d564337bce3e9f042ba1b0b17d46f8fd",
+            "manifest": "78cf67a392d7c194dab23db6ed7bac75",
+            "guids": [
+                "1cea8ae7623e3d54e86f855f63700109",
+                "42afca365347a9c419fa1f16a489b223",
+                "88ee30ee3aad70e42a26c542825b85a0",
+                "d564337bce3e9f042ba1b0b17d46f8fd",
+                "f5322dd8e2c9ab3459308f322e431571",
+                "f7b614809210ef14890867a41b51892d"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-wine-white/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-wine-white/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-wine-white/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-wine-white/glass-wine-white.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-wine-white/Models/glass-wine-white.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/glass-wine-white"
+            ],
+            "content": "4a2ced988f47c0fafcb8e0574c43eefca1f222b6573277af22b14e0b3247920a",
+            "parts": [
+                "Glass"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 15,
+            "hidden": false
+        },
+        {
+            "id": "mug",
+            "name": "Mug",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/mug-1.0.0.unitypackage",
+            "sha256": "9ca17a03c563798dfcbd7d305f4a1cef88926738f4fdb5c01b86042f615f034d",
+            "size": 268878,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug",
+            "prefab": "0cdfe3b525a25714592fb976fef66dc3",
+            "manifest": "455386788d6a57443aaae149ee129e12",
+            "guids": [
+                "0c1f9ac8b7419c54a9bd3fe10036d381",
+                "0cdfe3b525a25714592fb976fef66dc3",
+                "1fcc5d9cb8ede364b9617bde1d6751b0",
+                "4cc35aed19cc095449a8955ac3531cd5",
+                "6478925b649437447be20efeffc81980",
+                "67a05e187873e8841b9efc534d90832d",
+                "fc62e2ec297ec79499e115096acd69ec"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug/mug.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug/Materials/Mug.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug/Models/mug.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug/Models"
+            ],
+            "content": "0d3b89ec71e3294d3b42b8e8a6d977111ec3ff631a741fd4ebc126606b4f25f6",
+            "parts": [
+                "Mug",
+                "Print"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 16,
+            "hidden": false
+        },
+        {
+            "id": "mug-enamel",
+            "name": "Enamel Mug",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/mug-enamel-1.0.0.unitypackage",
+            "sha256": "d0070f31832180715759d1ebdb9226e1931105d3f2e390b312e1d3f2d16f0741",
+            "size": 256543,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-enamel",
+            "prefab": "4532c4a18b5f8b441881c64e6c8892f9",
+            "manifest": "ff4e9eae70d85d9469e7470477922153",
+            "guids": [
+                "0b07077ca57de294da74064b8047ee19",
+                "117672d8a821c2143940c7a4e88bc8af",
+                "2868542ffc6e00647912c91d4fbeb8b5",
+                "4532c4a18b5f8b441881c64e6c8892f9",
+                "7d682bfede8efaa4ba2c32c8b7359c94",
+                "810381d9f97157f4a9563f3b696cd7f0",
+                "a4bfe2dde58094345a904eb2daecd07c",
+                "b9e5ad4cd938d4c459bb90bc9a0092e3"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-enamel/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-enamel/Materials/Enamel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-enamel",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-enamel/mug-enamel.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-enamel/Models/mug-enamel.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-enamel/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-enamel/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-enamel/Materials/Rim.mat"
+            ],
+            "content": "e2ea31e500522496dbf017cdc8b331d7080a1eb8956aa2d25e54f16a3d246fa6",
+            "parts": [
+                "Enamel",
+                "Rim",
+                "Print"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 17,
+            "hidden": false
+        },
+        {
+            "id": "mug-latte-two-tone",
+            "name": "Two Tone Mug",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/mug-latte-two-tone-1.0.0.unitypackage",
+            "sha256": "0d25b4078311d711829b2f72aa1fe3835279a969021b01de5afd13fc8ebed1e2",
+            "size": 1535936,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-latte-two-tone",
+            "prefab": "fe6543ff80ff50a4fa46f0a203840f48",
+            "manifest": "198f7cb25e516cd48960d65ac9c48dcc",
+            "guids": [
+                "0f1f1badf073e1a41944a6709af7e58f",
+                "1f6c350118d900d46bf3347072760cdb",
+                "86be8c4025231d249a8f5fb5627a14f9",
+                "95c0214f38a1b0044a0fc2c1c242c892",
+                "ef0750c33ad36bc48a872b601970609a",
+                "f4f25c81e05231147b29c90cab2ad86b",
+                "fe6543ff80ff50a4fa46f0a203840f48"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-latte-two-tone/Models/mug-latte-two-tone.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-latte-two-tone/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-latte-two-tone",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-latte-two-tone/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-latte-two-tone/Materials/Glaze.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-latte-two-tone/Materials/Clay.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug-latte-two-tone/mug-latte-two-tone.prefab"
+            ],
+            "content": "14c6894b3d2ad00877177113616e394b9c4aa3d0a398e30b82c7d07e7b3d6463",
+            "parts": [
+                "Clay",
+                "Glaze"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 18,
+            "hidden": false
+        },
+        {
+            "id": "table-teapot",
+            "name": "Porcelain Teapot",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, drink, tea, coffee",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/table-teapot-1.0.0.unitypackage",
+            "sha256": "169dbb9dc2538475f0e26155d480f818f2d9e5958db7d9d020c8e86ff874c716",
+            "size": 276736,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-teapot",
+            "prefab": "32538e0d58de376499f6764df61c4a93",
+            "manifest": "38efbf3ab697bac4b8b0327cf0e7bddd",
+            "guids": [
+                "22a5666fc7d20d04cbcc6a8252163c88",
+                "29dbf39e218e68f4babc77df740782dd",
+                "32538e0d58de376499f6764df61c4a93",
+                "47663c545d98f87439c780a52f685fb4",
+                "c347a657ed1da974581c48b3598ea62f",
+                "ede244ca6dc88ea4bb359d3a36f8455d",
+                "f98ea4fa0dda34e4a8419a8175b541ea"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-teapot/Materials/Line.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-teapot/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-teapot/table-teapot.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-teapot",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-teapot/Models/table-teapot.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-teapot/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-teapot/Materials/Porcelain.mat"
+            ],
+            "content": "aa9b02f64bbc2f0cd97c3bd426454e679d4aab8993fa4d4d3a19e59a2e966d2d",
+            "parts": [
+                "Porcelain",
+                "Line"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 19,
+            "hidden": false
+        },
+        {
+            "id": "table-water-pitcher",
+            "name": "Glass Water Pitcher",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, drink, tea, coffee",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/table-water-pitcher-1.0.0.unitypackage",
+            "sha256": "50c94cbb1b7e0cb62212746dfbcba025304e38a7edf509a8ff38e01f63de693c",
+            "size": 782605,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-water-pitcher",
+            "prefab": "25b51b8b47b9b7048931cc0b44aebadd",
+            "manifest": "491b0f523e2850a4f96eb10b00080b84",
+            "guids": [
+                "0c18320ee0ddb8d4c8e68b1722e6f4c2",
+                "18c7111afb979b844bb2fc6bb6b5378b",
+                "25b51b8b47b9b7048931cc0b44aebadd",
+                "34375da8eedabf245922b2984048f9cb",
+                "4103aa7ad9ed12843ab566d105eadf61",
+                "60c79d4924ee9fe4c85b172ffa33af75",
+                "971b1d1ae67dcbc489ef0a42b170d6ae",
+                "b765cf4dacbbf484792ffd065613bc0a"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-water-pitcher/Materials/Lid.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-water-pitcher/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-water-pitcher/table-water-pitcher.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-water-pitcher/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-water-pitcher",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-water-pitcher/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-water-pitcher/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/table-water-pitcher/Models/table-water-pitcher.fbx"
+            ],
+            "content": "19e242159a9f7e69d91b30817eae2526f15892a7bfd4ba66adb56fd24c17a9c1",
+            "parts": [
+                "Glass",
+                "Lid",
+                "Steel"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 20,
+            "hidden": false
+        },
+        {
+            "id": "tumbler-steel",
+            "name": "Steel Tumbler",
+            "category": "Food & Kitchen/Drinks",
+            "tags": "kitchen, cup, glass, drink",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/tumbler-steel-1.0.0.unitypackage",
+            "sha256": "be8166efa29941a0ac4ca3cefa57c8426de0dc5fc3f46f49d5e76112894e1df1",
+            "size": 1430764,
+            "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/tumbler-steel",
+            "prefab": "237acea22446801409dda7e872cdb6f6",
+            "manifest": "b12b61eec1c0ca441878365c587a96c1",
+            "guids": [
+                "237acea22446801409dda7e872cdb6f6",
+                "46eabda0ecfe9be43950cf5b6ccf43f0",
+                "4db55d70e0109e044a4a01312ddca36b",
+                "4e0cec39dbebc054da3c717ead4f8c6b",
+                "7782ff5d58b95324f92ae7c136433bf2",
+                "8f14eea81fc3c7d44a9d82781fba54ef",
+                "95a8d677767b5a042954ce07e4ca1d9b",
+                "bb3f86f5dfb18044eacc28a694511471",
+                "d4b22bc43b4e5b84ab45ef933bdcbcf0",
+                "de371c08883cff84eb851e8a729a9fdc"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/tumbler-steel/tumbler-steel.prefab",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/tumbler-steel/Models",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/tumbler-steel/Models/tumbler-steel.fbx",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/tumbler-steel",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/tumbler-steel/Materials/Slider.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/tumbler-steel/Materials/Lid.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/tumbler-steel/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/tumbler-steel/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/tumbler-steel/Materials",
+                "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/tumbler-steel/Materials/Body.mat"
+            ],
+            "content": "f916aa8c9a488eb446d55711e699063d49c0005b776f69c556171a443167e520",
+            "parts": [
+                "Body",
+                "Steel",
+                "Print",
+                "Lid",
+                "Slider"
+            ],
+            "sheet": "food-kitchen-drinks-01",
+            "cell": 21,
             "hidden": false
         },
         {
@@ -12545,6 +13447,51 @@
             "guid": "7e46de87c7ad5ec449d481836540a33f",
             "path": "Assets/BUNnnNY_Tool/Props/Shared/clock_surfaces/Clock_Digits_Screen.png",
             "hash": "70810684ea16d8600552d0e8074ea12c9fe37fcc8839e6bdf3201d90dc0c306a"
+        },
+        {
+            "guid": "bf64fda0c4c3d1c4b9f03524880c9e34",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/kitchen_surfaces",
+            "hash": "ed0ed758fcda86f91bc540da728f7eb6ad67afc0766e2e1857d6c296b1f7f2fb"
+        },
+        {
+            "guid": "e328d0a3421f9e84fbbe9b6a7a98f76f",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/kitchen_surfaces/Kitchen_Glaze_Color.jpg",
+            "hash": "7249beffbae4f127b7fb185c04bf4323eb07833128c850aec751a497230b8329"
+        },
+        {
+            "guid": "436949f3eb4141948b657c4649407694",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/kitchen_surfaces/Kitchen_Glaze_Normal.jpg",
+            "hash": "abf7e105e4f475be38a656edb3b06f4064921e428719b2f91f1c8e060c08fa2d"
+        },
+        {
+            "guid": "55394b1317dfdf348a2971238bbd176d",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/kitchen_surfaces/Kitchen_Bisque_Color.jpg",
+            "hash": "edcc0b491acd1d152e78c3cde9335d12bc9fc0241478739696b2aab19ea80f1b"
+        },
+        {
+            "guid": "3a6fdc89876ea6f49a4d249d7b282f68",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/kitchen_surfaces/Kitchen_Bisque_Normal.jpg",
+            "hash": "d19a585f79212dd4ed59eed5ea77e85ee3349c84af38eed37c6ec8c8f67d9e00"
+        },
+        {
+            "guid": "84b8a2a711dd65549931364a7dfe4b46",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/kitchen_surfaces/Kitchen_Stoneware_Color.jpg",
+            "hash": "62a170c5cd29e7538e4e1d6ab8e8983b7c5928ee222d6eb40a0cfd15dd941349"
+        },
+        {
+            "guid": "d28fffca453b9a14292c584c949c6936",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/kitchen_surfaces/Kitchen_Stoneware_Normal.jpg",
+            "hash": "6cdf00a426e331800367df52a5fd105493c5de145efea6cda19819b5bfbfef5a"
+        },
+        {
+            "guid": "3f3602a9159c5d648a3a1f568a182a42",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/kitchen_surfaces/Kitchen_Bamboo_Color.jpg",
+            "hash": "c41867c80ede10b36e82b1fa2ec5f1efcec80040160aa55d1aa02d1a04bfb73f"
+        },
+        {
+            "guid": "452aab356f6e5f343972aa7503a52314",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/kitchen_surfaces/Kitchen_Bamboo_Normal.jpg",
+            "hash": "fdda1c1117d236da536840b9ebe7e1c6811214fb4eb2a462808a43f01e4519a7"
         }
     ]
 }
