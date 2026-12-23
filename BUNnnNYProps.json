@@ -18,9 +18,9 @@
         },
         {
             "id": "electronics-appliances-audio-video-01",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/electronics-appliances-audio-video-01-226fe8bd.jpg",
-            "sha256": "226fe8bd6c54a392b5d69d94bca6a8306d32439090cb84b245f4ba6a40d4393d",
-            "size": 79887,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/electronics-appliances-audio-video-01-f6fd59df.jpg",
+            "sha256": "f6fd59df357aa0e5cb6f8d79e67fd335de73ef981094f006dcc8d90b96f4f76f",
+            "size": 81073,
             "columns": 8,
             "rows": 3,
             "cellPixels": 256
@@ -2199,11 +2199,11 @@
             "name": "TV VCR Combo",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display crt tube retro vintage video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-combo-1992-1.0.0.unitypackage",
-            "sha256": "1f44c9834342a8a5f7f87e30960bf00abeaa79b21e4bf4b12e6a7490aea26e9a",
-            "size": 185308,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-combo-1992-1.1.0.unitypackage",
+            "sha256": "1a945f486e9dcd66e475e85968fa5ff36b210a1a211d6c7227b10be347443a05",
+            "size": 996127,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-combo-1992",
             "prefab": "f9cdc16d7558bce4e84b9e4a4eb419dd",
             "manifest": "dedd28e713a93b040bc9d43289ee5c4f",
@@ -2231,7 +2231,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-combo-1992/Models",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-combo-1992/tv-combo-1992.prefab"
             ],
-            "content": "6a382fa539212f584d32cbdb6b1bd189faccea7e82f98f9cebd1ab35a0a507bd",
+            "content": "fda88cb15d5f752259f10cb1c3ef91d2e9cb13916c87f9b517471142e677b7e1",
             "parts": [
                 "Mask",
                 "Body",
@@ -2248,11 +2248,11 @@
             "name": "Console TV",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display crt tube retro vintage video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-console-1950-1.0.0.unitypackage",
-            "sha256": "732656b780187314dd14d7b21f085702061b878da2d03c0bc06fb2e60e19e719",
-            "size": 207191,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-console-1950-1.1.0.unitypackage",
+            "sha256": "a76c24c4f123b66f7e07d4382521e7bd6098122f052ba379d9870491efabfafe",
+            "size": 3822770,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-console-1950",
             "prefab": "601320cba9650e9499c8da6e5d622838",
             "manifest": "cdc26f6d25433524fbf62af364880dd1",
@@ -2284,7 +2284,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-console-1950/Materials/Legs.mat",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-console-1950/Materials/Knobs.mat"
             ],
-            "content": "d0d680a8883e990b98fe98fcfb2a060fc12f2cc334fe5981945d74b6b65d1a35",
+            "content": "6fc20ba05680d0c398c53a11ab4b36030778dbee7095673a3825a15b6d63d9e3",
             "parts": [
                 "Mask",
                 "Trim",
@@ -2303,11 +2303,11 @@
             "name": "Color TV",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display crt tube retro vintage video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-crt-1985-1.0.0.unitypackage",
-            "sha256": "bb703eea6ca12e38f6f584a668ee0e7a331d2713cd79cab51e44a2795a974031",
-            "size": 201626,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-crt-1985-1.1.0.unitypackage",
+            "sha256": "9e877b7d2fce0cd3179d729b2a01e5e28a13db445e2a13b8631ef710dd970efa",
+            "size": 1418341,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-crt-1985",
             "prefab": "cb3ceb3f8431a9e41a0774de3e874014",
             "manifest": "1ee93f2db42254d428118b1e3dcd51a8",
@@ -2337,7 +2337,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-crt-1985/Materials/Fix_Screen.mat",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-crt-1985/Materials/Fix_Mask.mat"
             ],
-            "content": "6506cabef07135fa92418760243cedd79095cda063b5a6fc7463b2de47ca2323",
+            "content": "6698feff75dec59913a95bba5cd0be0d9ade6b9e397eed908c0bfff547c26b37",
             "parts": [
                 "Mask",
                 "Body",
@@ -2355,11 +2355,11 @@
             "name": "Big Screen CRT",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display crt tube retro vintage video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-crt-1996-1.0.0.unitypackage",
-            "sha256": "1fc0f8e4d0fb83b456df286220ea93a1ecd5020b324937f07b8e6ec610607ace",
-            "size": 206965,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-crt-1996-1.1.0.unitypackage",
+            "sha256": "19d191b3469f2de25832ea0f00548c821380f01e9703da92400ea6624966028d",
+            "size": 1221536,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-crt-1996",
             "prefab": "b98bb97c0c1c7b14a9cceee90528ffe1",
             "manifest": "b2c9532121dc33e4ea04ba850840fcd6",
@@ -2389,7 +2389,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-crt-1996/Materials/Body.mat",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-crt-1996"
             ],
-            "content": "37df9b8e5c5853cf60b7ac8c08fb4f097c06ce36956d49d81648571c01dc7771",
+            "content": "c662a439a1ce2cf5c0bd2a37b657dba482cd7f9f31b655aab3cdf038598681d9",
             "parts": [
                 "Mask",
                 "Body",
@@ -2407,11 +2407,11 @@
             "name": "Curved TV",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display flat panel modern video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-curved-2015-1.0.0.unitypackage",
-            "sha256": "e93bdaf4076dcaadb1a4b8c9ede861a81d6856ef8c2069c5ba5ba1525107cd05",
-            "size": 196619,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-curved-2015-1.1.0.unitypackage",
+            "sha256": "97d3360fd01a8aebc07937f34746d6659d8151a3e8e0372f47c3a52bab1dbb5c",
+            "size": 1412610,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-curved-2015",
             "prefab": "88ac37215b3b8334cb9b8bcab3e3d14d",
             "manifest": "d162ce46ac1d8fb429359014726d94d9",
@@ -2441,7 +2441,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-curved-2015/Materials/Fix_Screen.mat",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-curved-2015/Materials/Fix_Lamp.mat"
             ],
-            "content": "d7fd66da048ee3eb12e52101ba9b0a059bad36ff5cffc3c2cab545110734fe31",
+            "content": "53745a2fd740ad719522a0d4ce775fce8e9d1d64bee2f20070186f25f66c1845",
             "parts": [
                 "Frame",
                 "Back",
@@ -2459,11 +2459,11 @@
             "name": "Flat Tube TV",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display crt tube retro vintage video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-flat-crt-2002-1.0.0.unitypackage",
-            "sha256": "8f4376632e585e974d0c205e1f3d220ef420a450155fbab8320d44dce79719b9",
-            "size": 227319,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-flat-crt-2002-1.1.0.unitypackage",
+            "sha256": "ba215c7af330a83e1bbcc169bf40879efc4a54f37739c7255ef54378673bfd80",
+            "size": 1660205,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-flat-crt-2002",
             "prefab": "412ca0454ebdde64c9eda8e0f6af22e8",
             "manifest": "890ba5e702a5b6a4da28c628b099009f",
@@ -2495,7 +2495,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-flat-crt-2002/Materials/Fix_Screen.mat",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-flat-crt-2002/Materials/Fix_Lamp.mat"
             ],
-            "content": "6f0ec6cefc713579ca0a2a148f9cd32fca16065382e3c2a5fdab440cc97351e5",
+            "content": "e08a28ec3142a702dff2be3d18cda0131f0ee6e96d6ddc47beccd71a92070987",
             "parts": [
                 "Mask",
                 "Body",
@@ -2514,11 +2514,11 @@
             "name": "LCD TV",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display flat panel modern video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-lcd-2012-1.0.0.unitypackage",
-            "sha256": "706781838f6a45fd87b7520f8cdd2bade5afe5ac5d7d67485d9342cf48fda9be",
-            "size": 179824,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-lcd-2012-1.1.0.unitypackage",
+            "sha256": "f7a52b10c7bbe884dfa86ccd5126b4e6816b9d124d7434f4f870fe8f388f32b0",
+            "size": 1607552,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-lcd-2012",
             "prefab": "3cf498e6950fb494785106d4f1ac6a1c",
             "manifest": "67427771fa59291499404eac770394dc",
@@ -2550,7 +2550,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-lcd-2012/Materials",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-lcd-2012/Materials/Fix_Mask.mat"
             ],
-            "content": "f0ed6012149daacb06d46d4080e2917f696483fa3168e8eee937a73b0f92e28c",
+            "content": "0438b201baf4c42d1f8b3f52096436bee21479896976af1ce93e3df8db751d2b",
             "parts": [
                 "Frame",
                 "Back",
@@ -2569,11 +2569,11 @@
             "name": "LED TV",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display flat panel modern video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-led-2018-1.0.0.unitypackage",
-            "sha256": "0712c146667ae8614992d4999ce7551ef9553e18dceabc31b9019c65b02b42c2",
-            "size": 167743,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-led-2018-1.1.0.unitypackage",
+            "sha256": "e85f3edbdfe45f6cba62d3431041c2f3b7b56faf590732ad77659dcd52d256bc",
+            "size": 1374927,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-led-2018",
             "prefab": "300c3e5037fc7e24f84e059d8598eb9c",
             "manifest": "3053381af070e6e42aa5f4c6f11f521f",
@@ -2603,7 +2603,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-led-2018/Materials/Fix_Mask.mat",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-led-2018/Materials/Fix_Screen.mat"
             ],
-            "content": "e6f9ae246dc1c0eb24d8f7d0b0d71dc0d1f7eb318fe7db97c46743f562097d3d",
+            "content": "efeafe2a2ef51c305af3c37b293ae17c727b8b462693fecb38910907e1841848",
             "parts": [
                 "Frame",
                 "Back",
@@ -2621,11 +2621,11 @@
             "name": "OLED TV",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display flat panel modern video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-oled-2023-1.0.0.unitypackage",
-            "sha256": "131ee9fd3248df7438a56ba9d9402627d3934323138090e82ff313773b585318",
-            "size": 155939,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-oled-2023-1.1.0.unitypackage",
+            "sha256": "87a25daffeaa65274017087eef26d4a4700a4fabd08907cf0b52473a411a4339",
+            "size": 1361825,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-oled-2023",
             "prefab": "470c109fac4209349bf429703fa002eb",
             "manifest": "d45981c8405131e43881e30e1e1855ec",
@@ -2653,7 +2653,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-oled-2023/Materials/Fix_Mask.mat",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-oled-2023/Models"
             ],
-            "content": "d69bfee12fbb2c5a2a1406d60049f6ca9d4887330e65bcae956f4310a3a12c69",
+            "content": "8dfd9aa1a7def603d7fe8c910dd69586d26dc88d2f18f2b3eee8ae14d2678732",
             "parts": [
                 "Frame",
                 "Back",
@@ -2670,11 +2670,11 @@
             "name": "Plasma TV",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display flat panel modern video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-plasma-2005-1.0.0.unitypackage",
-            "sha256": "27da9f9c2637420a8443cb625eea187ec15f2c99ecd43b341dd4c6ee951ec3ee",
-            "size": 214695,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-plasma-2005-1.1.0.unitypackage",
+            "sha256": "dc147e13f6882ef1b3faca3bdeefc61bfec762fd4c95147d2fee6acf430609d7",
+            "size": 1629302,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-plasma-2005",
             "prefab": "c2dc70a720a6b45438e8de9c5194932e",
             "manifest": "c2e5ddc41e06114439ffee0200d2f1c7",
@@ -2706,7 +2706,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-plasma-2005/Materials",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-plasma-2005/Models"
             ],
-            "content": "c40037048774077e6cb749948f60bf4c747a10d7ed0b2e246ad370242f425ca6",
+            "content": "1d3437b02c367821c638712ac9af069825b4d664792a650e8e6218feb3e6dd28",
             "parts": [
                 "Mask",
                 "Frame",
@@ -2725,11 +2725,11 @@
             "name": "Portable TV",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display crt tube retro vintage video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-portable-1978-1.0.0.unitypackage",
-            "sha256": "4d5057fdcc62c67e9665864067de6f9f6240b62f7410a19fe4a53bed503fb06e",
-            "size": 188015,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-portable-1978-1.1.0.unitypackage",
+            "sha256": "ffc9fe4c7d668cb4e86c50b99592b26dd2b333078233ced6f138b7c0605f1670",
+            "size": 1617793,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-portable-1978",
             "prefab": "faebefa3d39c00c4b85b5eaafb0e001e",
             "manifest": "094558765c632e64cb260e58816d8138",
@@ -2759,7 +2759,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-portable-1978/tv-portable-1978.prefab",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-portable-1978/Materials/Fix_Screen.mat"
             ],
-            "content": "3526a55ce8e888b09ed67e17ed5c65a352b6acfdf4b313f043ba1d1bab447c56",
+            "content": "cb2760e29b345b774441409f9532cadc11e3b183f23c8b9407e92df7da46e80e",
             "parts": [
                 "Mask",
                 "Body",
@@ -2777,11 +2777,11 @@
             "name": "Portrait TV",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display flat panel modern video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-portrait-2020-1.0.0.unitypackage",
-            "sha256": "c44244fb229fb1fd92c58609737b368bbd6fee0874091328a786e7d9e8ea8280",
-            "size": 175636,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-portrait-2020-1.1.0.unitypackage",
+            "sha256": "2b39924054064e2f07ce344c20447ab7578cb15e10775ad28677cb56151e999b",
+            "size": 1384644,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-portrait-2020",
             "prefab": "ba0f29292c5bf06469aa59ffd50d5b69",
             "manifest": "1e29ee05cdea4564c9e123d2c31651b0",
@@ -2813,7 +2813,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-portrait-2020/Materials/Trim.mat",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-portrait-2020/Models/tv-portrait-2020.fbx"
             ],
-            "content": "7655baf863caa05b4a236b11460046a27fe1e5580a745fcc831807c1be915a16",
+            "content": "37469dd7408e699b8f35ec6814ed7da60e951758f2e6d585dbf2e7a1cf28cebd",
             "parts": [
                 "Frame",
                 "Back",
@@ -2832,11 +2832,11 @@
             "name": "Broadcast Monitor",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display crt tube retro vintage video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-pro-monitor-1.0.0.unitypackage",
-            "sha256": "66af112c7fbad3ee33439e1bb16d80ff3a6eb0a4b6b41089e891f99af2cccad3",
-            "size": 214651,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-pro-monitor-1.1.0.unitypackage",
+            "sha256": "46bcb9dd4fbbcaf537f134e7e16d026238bdae629a6cc16b6985903d4fc53c51",
+            "size": 1038678,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-pro-monitor",
             "prefab": "e719bd1a6624d84469a1a5af819bf20b",
             "manifest": "cbd79fba1554fe14b85dd114244075f2",
@@ -2868,7 +2868,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-pro-monitor/Materials/Buttons.mat",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-pro-monitor/Materials/Panel.mat"
             ],
-            "content": "86b728c96aad6929ffb7670a66f76348f7b3f348d5374da98527596e4d76470f",
+            "content": "a1d040154573c36941a7d59dd5ade72bed2911a2c3f1bf392cac4c8c8bd84dd0",
             "parts": [
                 "Mask",
                 "Body",
@@ -2887,11 +2887,11 @@
             "name": "Projection TV",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display crt tube retro vintage video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-projection-2000-1.0.0.unitypackage",
-            "sha256": "16ed838fb5dce80951005d87b75fdc3c84d1b04cbb695521f62f93e19b75a557",
-            "size": 179773,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-projection-2000-1.1.0.unitypackage",
+            "sha256": "8ec1e22d7aa1b31eecef20376260e17a5286dce183f98fbcc39cfc287b95e502",
+            "size": 2007593,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-projection-2000",
             "prefab": "9835c18b4e1eaad4887b3357b0b7f9c7",
             "manifest": "85c22738c4f5dce44a8274f5dec91bab",
@@ -2921,7 +2921,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-projection-2000/Materials",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-projection-2000/Models/tv-projection-2000.fbx"
             ],
-            "content": "d19fb0ea17b235bc7e31252ddae51cfe8a007b243ef028d137d09c3b3767dcdc",
+            "content": "c0bcd915284755f32e7d6e41ccf01a2ec7727377f6866c80a9ea981f34b59cbd",
             "parts": [
                 "Mask",
                 "Body",
@@ -2939,11 +2939,11 @@
             "name": "Rolling Stand TV",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display flat panel modern video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-rolling-2022-1.0.0.unitypackage",
-            "sha256": "dde65209d9e7d94e8b6a135bab7a177605408d69cb2695bf2ee3c57802ff055e",
-            "size": 182638,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-rolling-2022-1.1.0.unitypackage",
+            "sha256": "cca849453a094819ec288a2448dc07942885cd51d0cd5bff2b70c26823e1bd4e",
+            "size": 1001450,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-rolling-2022",
             "prefab": "f6ce3923dee04a54d926a04fa09fdbae",
             "manifest": "b37938c1a3505744ca446cc5806ae518",
@@ -2975,7 +2975,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-rolling-2022/Materials/Fix_Screen.mat",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-rolling-2022/tv-rolling-2022.prefab"
             ],
-            "content": "f6cf0cee4a664e459d05d32850518bdbbe2ee4fb2bd9a99e7907104e0138f647",
+            "content": "f81caf9dd5322d889bebc35a3d74fafd6ef0f329583951e9b76d597ce0fd9c64",
             "parts": [
                 "Frame",
                 "Back",
@@ -2994,11 +2994,11 @@
             "name": "Big Screen TV with Soundbar",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display flat panel modern video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-soundbar-2024-1.0.0.unitypackage",
-            "sha256": "70a10b3249d3e612c23a30d0c10ee6f0ab1cf9c4696a1b9b91884e0a01e793b6",
-            "size": 193616,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-soundbar-2024-1.1.0.unitypackage",
+            "sha256": "905acb56a5c234c33ef5a13f29c66d3aa5a7d82f1410b0626f94c25bc6bfa75d",
+            "size": 2019702,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-soundbar-2024",
             "prefab": "4cf3e97ef49e7f145b5daeec48fbb244",
             "manifest": "afb73aead8304924c856e2b994a3ad84",
@@ -3032,7 +3032,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-soundbar-2024/Materials",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-soundbar-2024/Models"
             ],
-            "content": "f164fd573191f5911c50167a9e0ffb135e8b92cc218eb003307349e433bfe485",
+            "content": "c71121988804129adf14c8853cb1fba27dbbe2714353afca1d305c6d1819ae5e",
             "parts": [
                 "Frame",
                 "Back",
@@ -3052,11 +3052,11 @@
             "name": "Tabletop TV",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display crt tube retro vintage video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-tabletop-1960-1.0.0.unitypackage",
-            "sha256": "0e214827056afcabd487cbf3113af99c620856be15967b4e4b0dbb6648a4da8c",
-            "size": 194283,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-tabletop-1960-1.1.0.unitypackage",
+            "sha256": "330ac34a44ad2130eb62cc0f01eac104b86bfa0373a91b5c424612018d36422d",
+            "size": 2275531,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-tabletop-1960",
             "prefab": "a854b494c86a87745990f458b3196678",
             "manifest": "029a977cfb81111409bf549eb28dd9ca",
@@ -3086,7 +3086,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-tabletop-1960/Models/tv-tabletop-1960.fbx",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-tabletop-1960/Materials/Panel.mat"
             ],
-            "content": "45045d683a299e5a89c169544c84120e76c0b5e511aa36ca28063cf11c2e1fb6",
+            "content": "26071f373ef8b88ea411ff186eef3334f39bd1655f3dd2e7ee0172be8552527f",
             "parts": [
                 "Mask",
                 "Panel",
@@ -3104,11 +3104,11 @@
             "name": "Tripod Stand TV",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display flat panel modern video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-tripod-2021-1.0.0.unitypackage",
-            "sha256": "629f15175ffe949d6589f279205110b02f0797582ddc4f2d9c0458b29ffc8701",
-            "size": 183386,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-tripod-2021-1.1.0.unitypackage",
+            "sha256": "a1a0e81e09eccceff6c6f75c45b73744bc45593c5d8620c91017b0e766fefda7",
+            "size": 2310895,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-tripod-2021",
             "prefab": "e53531dabf9954749bcd071b4e4dbbb2",
             "manifest": "edfe9e0c51f0f5d428458ab2224729a2",
@@ -3140,7 +3140,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-tripod-2021/Models/tv-tripod-2021.fbx",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-tripod-2021/Models"
             ],
-            "content": "c2eb784e5781cbc3b7707dd8a7c16c62064a51ea2c6452bb6bcc247b296783c5",
+            "content": "b0ae26e16719d68c019af4e5c67745a60379c723d1933461aa7ef0bc774b17f1",
             "parts": [
                 "Frame",
                 "Back",
@@ -3159,11 +3159,11 @@
             "name": "Wood Cabinet TV",
             "category": "Electronics & Appliances/Audio & Video",
             "tags": "tv television screen monitor display crt tube retro vintage video",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-124017/tv-woodgrain-1975-1.0.0.unitypackage",
-            "sha256": "0ed590a13fe9422b8e98da4fb1f3ba0f7d6a4da4434accb4602dc34f115e81ed",
-            "size": 195736,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-184904/tv-woodgrain-1975-1.1.0.unitypackage",
+            "sha256": "fdf117e1c113c4dfdb6b94ba801801ef6a05ad8cfc7f15340a1fcab9d18aca50",
+            "size": 2061316,
             "folder": "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-woodgrain-1975",
             "prefab": "c460e34542e3ea74e9b513993b2f9fd1",
             "manifest": "dd0928163a7eadc4fa32fc6d951cb11b",
@@ -3193,7 +3193,7 @@
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-woodgrain-1975/tv-woodgrain-1975.prefab",
                 "Assets/BUNnnNY_Tool/Props/Electronics & Appliances/Audio & Video/tv-woodgrain-1975/Models"
             ],
-            "content": "f0acbe754e18da297288088f8f88c2e64dc82d5d71d437a9690a287449e4f7a2",
+            "content": "7bfe8d50be443789f1596e492d130c070b99df80978d5ca9a06467adcec106e3",
             "parts": [
                 "Mask",
                 "Trim",
@@ -8098,6 +8098,81 @@
             "guid": "1401b3a59bb98b54babf85d394487bc6",
             "path": "Assets/BUNnnNY_Tool/Props/Shared/surfaces/Surf_Silk_Normal.png",
             "hash": "ba01d9c8286d956c5c5c71c6843b37d76623fab5a7079124b61fdc6abe452d45"
+        },
+        {
+            "guid": "c104e2ddaa12f6e408753f72b6f4f185",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/tv_surfaces",
+            "hash": "4d91e455925beda123fcb01bf248313a81fdb7f813eac177564417c4ca2158ef"
+        },
+        {
+            "guid": "a2487345ed7c571d0ee0a64c5523b231",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/tv_surfaces/TV_Plastic_Color.jpg",
+            "hash": "7502a32a37fcc1cb697c6c1003dc248b4a1b9b79453c9ae2214c1f34e4ebf5e1"
+        },
+        {
+            "guid": "fa7b35514dbd676a8254a3bec186385c",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/tv_surfaces/TV_Plastic_Normal.jpg",
+            "hash": "55bff22b59472a9d3f6d0c0b5d8ae2d1bd302eb1c4a166f79a085175bdc55a55"
+        },
+        {
+            "guid": "96d1b465b1281fadeb59c745ef1ef1ef",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/tv_surfaces/TV_Brushed_Color.jpg",
+            "hash": "f48f38e9ea845c0c8a4b7ccdb5fd920aa23125082497e82452bdb33eaafddd0a"
+        },
+        {
+            "guid": "c21d2504d6ba9d1b25012499c54454cd",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/tv_surfaces/TV_Brushed_Normal.jpg",
+            "hash": "128403b124d2b2be8a94854db2389c09129e223c5f2e83b4ce290a4fcdd092e9"
+        },
+        {
+            "guid": "3afef3a56264da6b0d23321cc100dd9a",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/tv_surfaces/TV_Cloth_Color.jpg",
+            "hash": "b7a227098712d2420181fbddb3f5f7d3708212c690e1c38eafe0e1085a75e58d"
+        },
+        {
+            "guid": "87266a42e3a702582d3daa42f4c48a4b",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/tv_surfaces/TV_Cloth_Normal.jpg",
+            "hash": "493b909766260a8dfeb0389815d8dda85010cf9f2f37de192383949f4b406634"
+        },
+        {
+            "guid": "b41e654b23f4c03abf7bd059d99b525a",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/tv_surfaces/TV_Gloss_Color.jpg",
+            "hash": "a02d45d9a1dfbdd2d651e85b22089baa907c3c7c4e73a0330c5a82370f416eaf"
+        },
+        {
+            "guid": "5d94aa3a41a98057b455d4abdc775df5",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/tv_surfaces/TV_Gloss_Normal.jpg",
+            "hash": "c4259eea132ab1abec15b51812ba68d6784d727afd3f6798cefd0fde23a4c1a8"
+        },
+        {
+            "guid": "a22308cf616afbbb8b4e74da544a5097",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/tv_surfaces/TV_Veneer_Color.jpg",
+            "hash": "fe68d8a9bc6b0d43b4a3e29b53ce9ead1abb391951663797ecd99f01b085ae8c"
+        },
+        {
+            "guid": "88da000fde3eb6905eb68f29c57d6f35",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/tv_surfaces/TV_Veneer_Normal.jpg",
+            "hash": "456f248b4e85abbac5d4422ee7a12e77634d2c128b55fec99c98f80db213cbdf"
+        },
+        {
+            "guid": "6903cef7c025a9eb73c96ac951a7ff79",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/tv_surfaces/TV_Wood_Color.jpg",
+            "hash": "36807830642beedff4a02c023927f01397ea6a7618466f22a7823e990ceb623d"
+        },
+        {
+            "guid": "918f2cf0af0c7635ddfc1af42ea54974",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/tv_surfaces/TV_Wood_Normal.jpg",
+            "hash": "d06fb0efb2d54150df3de9182a5aeb224506300b3b6198ddc4490a112bb43f70"
+        },
+        {
+            "guid": "9de214dedf1d646384a3bf54b1e36d62",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/tv_surfaces/TV_Perforated_Color.jpg",
+            "hash": "584cfeae00c5829efdb290c5e86df51d0a7d8cde0b5f0aa155240ca14867ce9c"
+        },
+        {
+            "guid": "ec7d4c1eb1bdc3d492f7eeb572baac29",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/tv_surfaces/TV_Perforated_Normal.jpg",
+            "hash": "759044d529c14ad68dd7efefb8d327f2c84ad106326adf138e95f5d3d516e97e"
         }
     ]
 }
