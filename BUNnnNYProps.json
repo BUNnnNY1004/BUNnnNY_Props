@@ -8,6 +8,7 @@
         "Food & Kitchen/Drinks",
         "Food & Kitchen/Tableware",
         "Food & Kitchen/Utensils",
+        "Furniture/Tables",
         "Industrial & Infrastructure/Gears",
         "Lighting/Bulbs & Fittings",
         "Lighting/Ceiling",
@@ -87,6 +88,15 @@
             "size": 191103,
             "columns": 8,
             "rows": 7,
+            "cellPixels": 256
+        },
+        {
+            "id": "furniture-tables-01",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/furniture-tables-01-17ddfb7d.jpg",
+            "sha256": "17ddfb7d1c3a4ab0868a498aa8dff4c6e5e003bd6a3b127c02f48aeb4b1c818b",
+            "size": 190659,
+            "columns": 8,
+            "rows": 5,
             "cellPixels": 256
         },
         {
@@ -13619,6 +13629,1499 @@
             "hidden": false
         },
         {
+            "id": "desk-basic",
+            "name": "Basic Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-basic-1.0.0.unitypackage",
+            "sha256": "a86c319083ef4869fc9537d48689c2717fe49b00aca42b3b21643526f3f9c4d9",
+            "size": 1573767,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-basic",
+            "prefab": "a52c1e07f8ee0604e8d105a79cb9fb1c",
+            "manifest": "6aa84d904bb75a74b9d24c394707c97d",
+            "guids": [
+                "20535641b9e10684d9ae28b68966e174",
+                "47bbd3d4ecd95e44581e1664c0208180",
+                "a52c1e07f8ee0604e8d105a79cb9fb1c",
+                "f16192f78c5b73e45ad7eafdb584e56c",
+                "f7e7cd980bf6bad4cb42163e8799924c",
+                "feaf40b9c985cc7438f944530d4f3bad"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-basic",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-basic/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-basic/desk-basic.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-basic/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-basic/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-basic/Models/desk-basic.fbx"
+            ],
+            "content": "4a091586d682ff92a5f9b0281418b9a36ef46f5762fa676e7da83e7fc3a32873",
+            "parts": [
+                "Wood"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 0,
+            "hidden": false
+        },
+        {
+            "id": "desk-bed-tray",
+            "name": "Bed Tray Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-bed-tray-1.0.0.unitypackage",
+            "sha256": "3e6f3d349f157242e458359c073ed9f4f36e00b64d683bc25d63f5e4ee5f54e9",
+            "size": 854094,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bed-tray",
+            "prefab": "9aa781c5932467b4eb6dc3bd412c6536",
+            "manifest": "d2b182b7c2779a549b020e831237f1a9",
+            "guids": [
+                "4aaca77394246e8498f6913d1942e463",
+                "833ec6e45e0fb8f4ea8e5bd7d84c2450",
+                "9aa781c5932467b4eb6dc3bd412c6536",
+                "a99fd7e244a82c34299d710f8e397f4d",
+                "e00bcce1b0738fb4fb810e458416b3d9",
+                "e8b4b4f9a9e61e1439f2af48b12f797d",
+                "fb39cb0afb2f191448cb9ce188b87e59"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bed-tray/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bed-tray/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bed-tray/desk-bed-tray.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bed-tray/Models/desk-bed-tray.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bed-tray",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bed-tray/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bed-tray/Materials/Metal.mat"
+            ],
+            "content": "002e0d168f152afcdcd02d01608f3757aeb31bd41b056e34de86567809b0570d",
+            "parts": [
+                "Wood",
+                "Metal"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 1,
+            "hidden": false
+        },
+        {
+            "id": "desk-bureau-plat",
+            "name": "French Writing Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-bureau-plat-1.0.0.unitypackage",
+            "sha256": "07a69d3d536a88561df75abdd29951f71df660e209374b631f386d9d751eb1ac",
+            "size": 2803718,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bureau-plat",
+            "prefab": "d86796a15dd632e41b753e2c5d0c1b5c",
+            "manifest": "f42969072f5989d4aa524c21f1228a81",
+            "guids": [
+                "3815dabab2b4e864c98d3611cffd2829",
+                "4c060075f0961834ea1b68e10ab2d875",
+                "50145ea506bb8384499295fca4027402",
+                "55b6089f9e4db704baabc52305a067c6",
+                "71536ba24a136d846926b62dfc32e37d",
+                "8d7c5299123828146bb403ecc2900ae1",
+                "d86796a15dd632e41b753e2c5d0c1b5c",
+                "e53b84b2c87c43041a10737eb15f4f1b"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bureau-plat/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bureau-plat/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bureau-plat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bureau-plat/Materials/Leather.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bureau-plat/Materials/Gilt.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bureau-plat/Models/desk-bureau-plat.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bureau-plat/desk-bureau-plat.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-bureau-plat/Materials/Wood.mat"
+            ],
+            "content": "da17aa8c22e537eeee82f0e991861fef7fd3d5835316c08e5d542ac548115e5d",
+            "parts": [
+                "Wood",
+                "Gilt",
+                "Leather"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 2,
+            "hidden": false
+        },
+        {
+            "id": "desk-c-side",
+            "name": "C Side Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-c-side-1.0.0.unitypackage",
+            "sha256": "f7ff4122cb507c08f234995ee0b183e6f7149ccee71a9406e27950be84c8d7b8",
+            "size": 2379806,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-c-side",
+            "prefab": "23c49530257da45488b73040cb93664b",
+            "manifest": "77530f92ad5b0514086f09572280b64e",
+            "guids": [
+                "23c49530257da45488b73040cb93664b",
+                "4a0994ee6a8b01e43bf0f172c770b56d",
+                "5e4adbc7e0885d947af1d00ea127cb3d",
+                "7493343f8a6d5bd408dbe00a6879bcec",
+                "99e7cc3e4bf3fde46b18e3739efdc489",
+                "a82e283f0854c2547ba057f9c73293e5",
+                "b2ce851702d988940b03f526909126e1",
+                "fc66711870a589d4e90ab2b76af0f874"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-c-side/desk-c-side.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-c-side/Models/desk-c-side.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-c-side/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-c-side/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-c-side/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-c-side/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-c-side/Materials/Wheels.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-c-side"
+            ],
+            "content": "61d01af464b40e6b0a9a8fdfc3801ce6ccf5f5f4f96048a7e7f45e8789734f5f",
+            "parts": [
+                "Wood",
+                "Metal",
+                "Wheels"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 3,
+            "hidden": false
+        },
+        {
+            "id": "desk-campaign",
+            "name": "Campaign Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-campaign-1.0.0.unitypackage",
+            "sha256": "d442b256c43438b90274a2484791d7649e9f6a0834ad5b7768da681731b296f9",
+            "size": 2674233,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-campaign",
+            "prefab": "f3f1dc1ca985a0642ac9b02c4ccd21d8",
+            "manifest": "b3a384a39e1d0c6478ec09431f967bbd",
+            "guids": [
+                "1841e2ec64c3d1344b7864b176750ed2",
+                "4f192b3a1f90b9b4791bdc5bcbcfcfcb",
+                "5975a060ee703e443975ee929ab55818",
+                "83fd144a620fa0548a33e20e3a4395a9",
+                "a9b2f9ed046284f44905a5ad4dbe1e33",
+                "ae09de6f009ddd840b5c3c5b4a5ac4fd",
+                "b62096a17b86c3446ab9f89dc2a9d87c",
+                "f3f1dc1ca985a0642ac9b02c4ccd21d8"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-campaign/Models/desk-campaign.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-campaign/Materials/Leather.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-campaign",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-campaign/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-campaign/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-campaign/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-campaign/Materials/Brass.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-campaign/desk-campaign.prefab"
+            ],
+            "content": "847d282b379156e8c56a5f15cb3c78600f1ff3545e4cad09c74436f4c3ed9128",
+            "parts": [
+                "Wood",
+                "Leather",
+                "Brass"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 4,
+            "hidden": false
+        },
+        {
+            "id": "desk-computer-90s",
+            "name": "Nineties Computer Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-computer-90s-1.0.0.unitypackage",
+            "sha256": "7d514901f35e79b4097c28bf2870a9378190ea5b62b645d940a76a50840fa422",
+            "size": 2456326,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-computer-90s",
+            "prefab": "33361f81191d9e54b9d64973d17ba2de",
+            "manifest": "0549b1a00c3857249adb95c247f309b5",
+            "guids": [
+                "190f109caebb990498ba735d161b6370",
+                "33361f81191d9e54b9d64973d17ba2de",
+                "41d7944744c4dd84eb515b097e2fe146",
+                "4a0f0bc3b4e3d084f8e0beac11dfc1a8",
+                "812f32b2c60f5f045a8a3084d1ca96df",
+                "99780062b1eea764a952121f8c30d509",
+                "a8747e47f55f7ae4282fd0f613a6dbe5",
+                "dd03357e5e0ea644788de341141b5825"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-computer-90s/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-computer-90s/desk-computer-90s.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-computer-90s",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-computer-90s/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-computer-90s/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-computer-90s/Models/desk-computer-90s.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-computer-90s/Materials/Wheels.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-computer-90s/Materials"
+            ],
+            "content": "4f2f3b40281f6fa10a1981eb91fcc63bd63df81faef6c9606507cd582b689ca0",
+            "parts": [
+                "Wood",
+                "Metal",
+                "Wheels"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 5,
+            "hidden": false
+        },
+        {
+            "id": "desk-corner",
+            "name": "Corner Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-corner-1.0.0.unitypackage",
+            "sha256": "017973d4eafc2e6575d95411fa8576bf57770dcc100f3ae33551998fe9d51975",
+            "size": 1802313,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-corner",
+            "prefab": "4ed3f1c2b9191ab4a86407246569c061",
+            "manifest": "fb5333541eb83a1419f51c3abd11b764",
+            "guids": [
+                "079262f5cf5d00c4881cc2c0bcfd9507",
+                "243ab9dc530b94747acc6468ea7a70fb",
+                "25d34fd7d39e6b749b6c537d7229ce98",
+                "2dbe644fdd8ba7d4583ae3572e7bec57",
+                "4ed3f1c2b9191ab4a86407246569c061",
+                "7367605a1862ad048abb6323e41628e1",
+                "ae7a59c54849d6f409fe2e3c1b900515"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-corner/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-corner/Materials/Top.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-corner/Models/desk-corner.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-corner",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-corner/desk-corner.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-corner/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-corner/Models"
+            ],
+            "content": "379febc70f4c752249abde7f024b5afec4991ba92e8fa8db11b6d8d17cf3f4f8",
+            "parts": [
+                "Top",
+                "Wood"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 6,
+            "hidden": false
+        },
+        {
+            "id": "desk-drafting",
+            "name": "Drafting Table",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-drafting-1.0.0.unitypackage",
+            "sha256": "96306a4f18a3955180adb2ea1e127db4f98e601fd15ac5d73a486587c5675e46",
+            "size": 2613306,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-drafting",
+            "prefab": "8b66d4a79b5f6034a92149489cb0cf45",
+            "manifest": "320ddd6b42d29f04687cc7d4132514c1",
+            "guids": [
+                "085641c231a6d074abf8f917d42c3f4d",
+                "3bb00cb0b75d40c45bd3de2e9fc5278f",
+                "4923e8078ef53e541820f24a4efb1a2d",
+                "633eec1545b96bb4ab7697c25664d705",
+                "78e4a328e0c07b34a875302890664ac3",
+                "8b66d4a79b5f6034a92149489cb0cf45",
+                "cda7f215fe5bff84c8f75b4747abae9f",
+                "d4149f7bbcac19b43b3c43213c2a92da"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-drafting/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-drafting/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-drafting/Models/desk-drafting.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-drafting",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-drafting/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-drafting/desk-drafting.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-drafting/Materials/Board.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-drafting/Models"
+            ],
+            "content": "124186bf046890b7bac6e2d3e9b59e871f3b39fec44ae13e56062e2622a56faa",
+            "parts": [
+                "Board",
+                "Wood",
+                "Metal"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 7,
+            "hidden": false
+        },
+        {
+            "id": "desk-executive",
+            "name": "Executive Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-executive-1.0.0.unitypackage",
+            "sha256": "7b96ce642e226e219b23072b83428dee684ca6b6c645c91c987aac07d4d3c2be",
+            "size": 2956057,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-executive",
+            "prefab": "40591412685bbbe45bcbae648c412892",
+            "manifest": "28b77d896f74d5c46abe0b27099f46ae",
+            "guids": [
+                "37c16ed3c1dae6a449662a2acc67ab8b",
+                "40591412685bbbe45bcbae648c412892",
+                "68fe863e044867e449077b3b0ed3a603",
+                "a50f088681767cd47a58a49d3d9e62ed",
+                "a9dae84a6c6c145459ea8174cf6e89a3",
+                "cddea81573dcb5b4abb2ee54636fd342",
+                "fbe620a7545356a4281e1bfeba2812c4",
+                "fc196704082342f4c81c3192369e7d66"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-executive/Models/desk-executive.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-executive/desk-executive.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-executive/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-executive/Materials/Brass.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-executive/Materials/Leather.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-executive/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-executive",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-executive/Materials"
+            ],
+            "content": "3e2840a838b2bc6a6e263b8d0c4a45e76ccd76d76b66bf6329b189cf99b246d9",
+            "parts": [
+                "Wood",
+                "Leather",
+                "Brass"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 8,
+            "hidden": false
+        },
+        {
+            "id": "desk-floor-folding",
+            "name": "Folding Floor Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-floor-folding-1.0.0.unitypackage",
+            "sha256": "a39860cd0844c7b25066ae9a3c9c2bfe77d0436ee4f26056446cc4d1c172f2eb",
+            "size": 2378601,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-floor-folding",
+            "prefab": "9f6304d2b19e03246aaf4b69b26d7fd5",
+            "manifest": "e44b24511dc51964687cd86d98152f98",
+            "guids": [
+                "0d32fcee54acb7845b39a1346f6331e0",
+                "0e91a08cb2d74a14089af58d1ff84527",
+                "1aeba169e2c41694bbaf9110c6e3d552",
+                "4d60cb3286a3bbc49b5491c1522c4a78",
+                "9f6304d2b19e03246aaf4b69b26d7fd5",
+                "aa70c4bf3b06f5e40aa57fc5832b7e6b",
+                "ae0e7f7455024704ab1d589d9ac168c5",
+                "c5adfa83f5950b34dbbfc0ac31cd283e"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-floor-folding",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-floor-folding/Materials/Rubber.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-floor-folding/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-floor-folding/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-floor-folding/desk-floor-folding.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-floor-folding/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-floor-folding/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-floor-folding/Models/desk-floor-folding.fbx"
+            ],
+            "content": "7733f38889d969bf0660b705335e2a6b93d35383eb4fafd02d27aa02aafc72e7",
+            "parts": [
+                "Wood",
+                "Metal",
+                "Rubber"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 9,
+            "hidden": false
+        },
+        {
+            "id": "desk-folding",
+            "name": "Folding Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-folding-1.0.0.unitypackage",
+            "sha256": "6ed0400572c2d5e2cee091a1f2fbb28fd3438fd82365e1dc9664e06bf5e42cf0",
+            "size": 1526413,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-folding",
+            "prefab": "0ebe055c16969884bb0544fc3975d310",
+            "manifest": "a428a4fbb16265541b1e2ec77c026770",
+            "guids": [
+                "0ebe055c16969884bb0544fc3975d310",
+                "40884ee85a2af4f4bb4577e24032ab92",
+                "5ce95d20a4d0db544bc88fdfa190383e",
+                "5f2530e8e293bee4d83933b71b522b8e",
+                "a71c9f78185cf8e418e88df783e2955b",
+                "ba772f591342fd4419f6abf96a384afe",
+                "bcaf7a54079291f429335230101f08b8",
+                "e7110372895d7e2428958c8f5b6f22af"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-folding/desk-folding.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-folding/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-folding/Materials/Rubber.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-folding/Models/desk-folding.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-folding/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-folding/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-folding/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-folding"
+            ],
+            "content": "b1363e0f2f47d4fa77b94df066bf21d3d2e2a4abbba30de8a64eb963de10b1f3",
+            "parts": [
+                "Wood",
+                "Metal",
+                "Rubber"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 10,
+            "hidden": false
+        },
+        {
+            "id": "desk-gaming",
+            "name": "Gaming Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-gaming-1.0.0.unitypackage",
+            "sha256": "773364adfd5e7b8d3fc24905d0b892c17f2abb63ac872e9919a39e47e165bd7c",
+            "size": 1141444,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-gaming",
+            "prefab": "b784aa961ec9d5d47b2e9b491e13d69f",
+            "manifest": "ac38c490e7d44cf439d10c7fcd29ccc6",
+            "guids": [
+                "166230c89764b134eaf2819c1e83ce99",
+                "232c3be2cd0e2d149a290ecfc40317d8",
+                "40299fa68187c3b4b94aa9a4c0459b63",
+                "530e1586143db9043b7780a31e98376a",
+                "57d8632c76fac7443b8af2031172123c",
+                "6b8b89d38ff0a8641abc9b08eaf6de7a",
+                "6d8f32cc31b22114bb274c8dcdd1d3b1",
+                "92e11dafec6d88e4695bfacd2b1e0386",
+                "b784aa961ec9d5d47b2e9b491e13d69f"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-gaming/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-gaming/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-gaming/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-gaming/Materials/Red.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-gaming",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-gaming/Materials/Top.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-gaming/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-gaming/Models/desk-gaming.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-gaming/desk-gaming.prefab"
+            ],
+            "content": "91676680f25252a8033a8505daed0641d005a368d849336abb9e78eade58a804",
+            "parts": [
+                "Top",
+                "Metal",
+                "Red",
+                "Print"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 11,
+            "hidden": false
+        },
+        {
+            "id": "desk-glass",
+            "name": "Glass Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-glass-1.0.0.unitypackage",
+            "sha256": "92a8af01907818c744f14e3876ebbac7bb9f0d599c2cf235a93ccf2f8025e404",
+            "size": 1156968,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-glass",
+            "prefab": "bb10eec6800e13e4aa595d3152eedbe9",
+            "manifest": "a574b4101dafe104a95c34f9c958ce49",
+            "guids": [
+                "2a41dfe237446df4b8b84c73b5640a3b",
+                "2c862d5e92d7b2e49b6dcc2c8d9334d0",
+                "3c6ae9f365a558b41ae05f3a3802ddb6",
+                "7f5c0791c2a865545aab2655c7323871",
+                "8989c5b1f2d8db34f85d616153b8468c",
+                "9b9698945ef5f3547920d484ac444723",
+                "bb10eec6800e13e4aa595d3152eedbe9",
+                "bc23ad9ef92957942befcb0c70de14f2"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-glass/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-glass/Materials/Rubber.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-glass",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-glass/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-glass/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-glass/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-glass/desk-glass.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-glass/Models/desk-glass.fbx"
+            ],
+            "content": "1551b730755930ee92a10da6b76ddb9a687e85358ac8f4674cc00aef6e345d1e",
+            "parts": [
+                "Glass",
+                "Metal",
+                "Rubber"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 12,
+            "hidden": false
+        },
+        {
+            "id": "desk-hairpin",
+            "name": "Hairpin Leg Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-hairpin-1.0.0.unitypackage",
+            "sha256": "52c5f62952eba6898732525ce920bf86eefd8d361a1e134dad8d5e6e02adf6ae",
+            "size": 2377112,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-hairpin",
+            "prefab": "70307dca56b3a4348b7e723470d9a9b9",
+            "manifest": "b0186702a183f0f41a713a4cb2c3f442",
+            "guids": [
+                "1d662c5cd0faa4a4581d5dfb34702731",
+                "37c8be1efb28b034d97d250d6f3dc8f9",
+                "6f1225f398b976d4589a87e6bc6ec4a7",
+                "70307dca56b3a4348b7e723470d9a9b9",
+                "739e54f4b3d7a7a478fb061dbd977285",
+                "b3e310e36a22fc24daf202e651487d04",
+                "e6d18ad014c0fc14689d6f20dfe610f4"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-hairpin",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-hairpin/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-hairpin/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-hairpin/desk-hairpin.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-hairpin/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-hairpin/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-hairpin/Models/desk-hairpin.fbx"
+            ],
+            "content": "d5821b131f9fb530982b2861a9e2eadb358d1cd76efdea9645692cdf1f35ed55",
+            "parts": [
+                "Wood",
+                "Metal"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 13,
+            "hidden": false
+        },
+        {
+            "id": "desk-kids",
+            "name": "Kids Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-kids-1.0.0.unitypackage",
+            "sha256": "064c61a8e7320ff25549b3f071dcfe88c6f2f11e2d389456671d4c95abd16867",
+            "size": 1505377,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-kids",
+            "prefab": "ecea3f458be01784b9f32c3dc1681aa8",
+            "manifest": "322cdf7a1345b064491a484cf9c7e53a",
+            "guids": [
+                "002faf27480c70844a335611a0f47c7b",
+                "27b5f74b88960254382a5561c04eaf17",
+                "2aa15601ce1456241ae278c66af1dabe",
+                "50bee89e4830e0a43ab8b7132599e259",
+                "532acb50b052d564fbcbaafcdb6e2505",
+                "a4eb2c13fbafbb546a087c6f6f1255a9",
+                "ecea3f458be01784b9f32c3dc1681aa8",
+                "f0d4b8a1197ffa045b6c8d10b420900a"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-kids",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-kids/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-kids/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-kids/Models/desk-kids.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-kids/Materials/Colour.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-kids/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-kids/desk-kids.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-kids/Materials/White.mat"
+            ],
+            "content": "421341fb107aa292e011329d732588da1530b422299c22e6a69cae14cbb73f03",
+            "parts": [
+                "Colour",
+                "White",
+                "Wood"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 14,
+            "hidden": false
+        },
+        {
+            "id": "desk-korean-seoan",
+            "name": "Korean Reading Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-korean-seoan-1.0.0.unitypackage",
+            "sha256": "8a09410f21d8528a3716a843070196586e562bda8783651d4be78506b0e833dd",
+            "size": 1983094,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-korean-seoan",
+            "prefab": "995e9339db8eb0449b819c35510fa955",
+            "manifest": "e88c080214a3bd64987500ee23766bc1",
+            "guids": [
+                "1c78be473bcd22a4db147314ef0ae3f3",
+                "5691dd0c3cc8982418f1468de905d10d",
+                "6e219e9f167bff944a81275db70f5c64",
+                "80994c7c65fd438489c68f424937d156",
+                "995e9339db8eb0449b819c35510fa955",
+                "b451f65a4bca5594991dcbf9bbf02972",
+                "d36d7872d782e97439dbf30815765f60"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-korean-seoan/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-korean-seoan/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-korean-seoan/Materials/Brass.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-korean-seoan/Models/desk-korean-seoan.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-korean-seoan/desk-korean-seoan.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-korean-seoan",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-korean-seoan/Materials/Wood.mat"
+            ],
+            "content": "714101495d7fefe7cc22ba44e2cf7e3c776c677a49ad3db7dedb50e30862e571",
+            "parts": [
+                "Wood",
+                "Brass"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 15,
+            "hidden": false
+        },
+        {
+            "id": "desk-l-shape",
+            "name": "L Shaped Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-l-shape-1.0.0.unitypackage",
+            "sha256": "028ecc7b67612c90397ce0d5cc50e053471e9adc9b9abd2310f28f04f6e4e11a",
+            "size": 2605985,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-l-shape",
+            "prefab": "e174148a34c806349ada14aff1c587de",
+            "manifest": "887f8864cd5e0b34f8e9ddac303344ea",
+            "guids": [
+                "2ae86c821a82727458188992d6b552d4",
+                "2d171a94c5e4c3045aaf4a31f79c2411",
+                "31cc5c4fecc418c418855ddbcf80340e",
+                "4582a430cd11efa4481a8ebc7ca1c1eb",
+                "4a3b19eb8ee53e94aa3aabfb4798c114",
+                "8e57bfb2f326e8b42aa1112687510d45",
+                "e174148a34c806349ada14aff1c587de",
+                "e7452ae4f644d6c47850f9b1de561be3"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-l-shape",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-l-shape/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-l-shape/Materials/Front.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-l-shape/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-l-shape/Models/desk-l-shape.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-l-shape/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-l-shape/desk-l-shape.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-l-shape/Materials"
+            ],
+            "content": "1cb9580228a89c8a19bb3e6bcbe7f66e1d8c70255eccded55943cb5886b652b1",
+            "parts": [
+                "Wood",
+                "Metal",
+                "Front"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 16,
+            "hidden": false
+        },
+        {
+            "id": "desk-leaning-ladder",
+            "name": "Leaning Ladder Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-leaning-ladder-1.0.0.unitypackage",
+            "sha256": "de243793a19c69b54e0d4d0445f03fc83995a7e10efd06e204a15156524cbe90",
+            "size": 2344451,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-leaning-ladder",
+            "prefab": "25288181e5a82284cb84c7a2decddfcc",
+            "manifest": "f43b1d136e0f96443ab5ada0a9ca6047",
+            "guids": [
+                "1114f76f1298ef5459ad72d240d3afbf",
+                "25288181e5a82284cb84c7a2decddfcc",
+                "40f814cc516ee0445bf1cd94e230659d",
+                "42861033543804c47bc9047d9c801ce8",
+                "4ed352fd4eb18a44fa8b4bbe605f1c39",
+                "5abd3f617fffd034eb22054f72d0ff25",
+                "6f230f6ed9ce63a4786550e2559873ea"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-leaning-ladder/Models/desk-leaning-ladder.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-leaning-ladder/desk-leaning-ladder.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-leaning-ladder/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-leaning-ladder/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-leaning-ladder/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-leaning-ladder/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-leaning-ladder"
+            ],
+            "content": "818aa9ce51f49b81314a2c10ad5cfa044cf91043d98de9e203a52987ab1a30df",
+            "parts": [
+                "Metal",
+                "Wood"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 17,
+            "hidden": false
+        },
+        {
+            "id": "desk-mid-century",
+            "name": "Mid Century Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-mid-century-1.0.0.unitypackage",
+            "sha256": "3ad020fcb3bc55ca1165fd3edf346d8b3a7197fcccf023477343e0b1de4507b5",
+            "size": 1820433,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-mid-century",
+            "prefab": "4a780e968c7d63e4a8f0a3e182ab6ab3",
+            "manifest": "b354cf674381e4643a8a27fbe8f6a761",
+            "guids": [
+                "0ac58ecd1614397439506ad26485082d",
+                "38ff95b21a1f12943b4116ba0f11e0c9",
+                "4a780e968c7d63e4a8f0a3e182ab6ab3",
+                "9c10b5649239b23409b9044788cfb98b",
+                "a553408c90ef2c84fb69c36cefbbf08c",
+                "b966c7eb8eea5564989549868b35664c",
+                "ce5854e375c72e14093565a6cc95a618",
+                "e8306a45ca2777e4fade40c5b4e7b818"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-mid-century/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-mid-century/Models/desk-mid-century.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-mid-century/desk-mid-century.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-mid-century/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-mid-century/Materials/White.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-mid-century",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-mid-century/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-mid-century/Materials/Brass.mat"
+            ],
+            "content": "72ac21bdc75da5a7392bbedf703d4c6436b004d7ae19fe8fab645dd4fe37b33a",
+            "parts": [
+                "Wood",
+                "Brass",
+                "White"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 18,
+            "hidden": false
+        },
+        {
+            "id": "desk-partners",
+            "name": "Partners Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-partners-1.0.0.unitypackage",
+            "sha256": "fcf3e41892f739f9840bf81da94e5a05cbb1851eaef5f6956ed5c6dfb7349a3d",
+            "size": 3029279,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-partners",
+            "prefab": "9951d6892965a184d8ab2469eacaf966",
+            "manifest": "b801d3519b09caa47bfbe6e059028d26",
+            "guids": [
+                "0023767e429a7ff478079139b047085a",
+                "0a8b3fa50d14c6e41a3a079fdf2d2df3",
+                "5fcb086696c4c6d45b91b099b7d5f4aa",
+                "8b9476071d059414ebdb3f15b3d662fc",
+                "9951d6892965a184d8ab2469eacaf966",
+                "c99fc3d0441defa44a05066a3a9dca7f",
+                "d213c0608b4566f48a0f7cf2a7eb12ec",
+                "de16b5e7e837cdc41998cdf0302fafed"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-partners/Materials/Leather.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-partners/Models/desk-partners.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-partners",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-partners/Materials/Brass.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-partners/desk-partners.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-partners/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-partners/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-partners/Models"
+            ],
+            "content": "32bb1814991ce360ac43d7be75810b50f82f18a94114ed77f28ca86b84b7ea95",
+            "parts": [
+                "Wood",
+                "Brass",
+                "Leather"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 19,
+            "hidden": false
+        },
+        {
+            "id": "desk-pipe",
+            "name": "Industrial Pipe Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-pipe-1.0.0.unitypackage",
+            "sha256": "e0d1b0445c9b3e1b0133ad610d3688de7909e91a90a0ed7cc21d2bc023126fc4",
+            "size": 2491543,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-pipe",
+            "prefab": "5545b948f5c671841b4e717f4daf4d6a",
+            "manifest": "1460c7c4d9d7104458fdb1b052061ce5",
+            "guids": [
+                "3ca188601fbd2df4e87b3be5cc7fd081",
+                "3fafea320ff4c1043b3bdc3a04fbd2db",
+                "5545b948f5c671841b4e717f4daf4d6a",
+                "9b6a7e2324c952d438ae58dd46be04b2",
+                "bf9a472b6d5f72741b777446aae3a1b0",
+                "c17f19f830f9fb943991b164e0be79fc",
+                "e265855b4c719174cbec3d23669b4b10"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-pipe",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-pipe/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-pipe/desk-pipe.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-pipe/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-pipe/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-pipe/Materials/Pipe.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-pipe/Models/desk-pipe.fbx"
+            ],
+            "content": "4eeac6ff197c7693fa1b1db228d3ade85a81c3c5438e7547c096d100391a5e24",
+            "parts": [
+                "Wood",
+                "Pipe"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 20,
+            "hidden": false
+        },
+        {
+            "id": "desk-rattan",
+            "name": "Rattan Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-rattan-1.0.0.unitypackage",
+            "sha256": "95e3a84ca7f36728f884e13e43b926e3eb6ce6265c8f41099fc4cb057f69283c",
+            "size": 1036717,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-rattan",
+            "prefab": "79f8637595393c34686efe849de471dd",
+            "manifest": "5e0556dcee80bbb40a5e0c1d46c2c1bc",
+            "guids": [
+                "344a6a5f8c9f8494d84df4ce2d790a5e",
+                "5864bcb093a3c81408983df1557ebf81",
+                "60f19f9a844b808478ec5adaf623232a",
+                "79f8637595393c34686efe849de471dd",
+                "91921b5f5b5820d46a0ccd561c4c0341",
+                "d9d6cdb6061051a40af33e6e6c4ca626",
+                "e6e91ab5a9fefe64885e54f13a600e63",
+                "ef41fdb5fba47d24992c5b43727b5c4f"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-rattan/Models/desk-rattan.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-rattan/Materials/Glass.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-rattan/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-rattan/desk-rattan.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-rattan/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-rattan",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-rattan/Materials/Cane.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-rattan/Materials/Rattan.mat"
+            ],
+            "content": "04e847c5213f55156983b9a596e237fc97e688e770b137631b91dec13e639218",
+            "parts": [
+                "Rattan",
+                "Cane",
+                "Glass"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 21,
+            "hidden": false
+        },
+        {
+            "id": "desk-roll-top",
+            "name": "Roll Top Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-roll-top-1.0.0.unitypackage",
+            "sha256": "4e83d8b075086b10c1bd6612eec808c773a66b96398ffe973ec0a9b4c4f32061",
+            "size": 2153576,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-roll-top",
+            "prefab": "671419c56325cf14c97c0deef82bd5f3",
+            "manifest": "3960c8565c3a3b44fade800f358545b4",
+            "guids": [
+                "0e8b378ec69e91440bf1f723e294559f",
+                "493682dd19bcafd45ab9d3177dfc1856",
+                "6197972a896a8514c88c3e8028308331",
+                "64bd7a54916556247a5e2a2902751d57",
+                "671419c56325cf14c97c0deef82bd5f3",
+                "6d7d60c81bbeee24cacf2c88ba083076",
+                "cfea76aa7f03a214b863863e65b3a6d7"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-roll-top/Models/desk-roll-top.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-roll-top/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-roll-top/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-roll-top/Materials/Brass.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-roll-top/desk-roll-top.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-roll-top",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-roll-top/Materials/Wood.mat"
+            ],
+            "content": "e06b31ed579a22db48390df0369b83f3fec07de5ab17208a958859b73a6355ea",
+            "parts": [
+                "Wood",
+                "Brass"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 22,
+            "hidden": false
+        },
+        {
+            "id": "desk-school",
+            "name": "School Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-school-1.0.0.unitypackage",
+            "sha256": "21f0e8230f6c84bce1b4b47457cd725beefd8fb232d34aaa79b853e2472b3076",
+            "size": 2299790,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school",
+            "prefab": "e63c26cf3b94e7943a588c1d7177541c",
+            "manifest": "7a54e3528f09fae4b802ee6abb6e68aa",
+            "guids": [
+                "0f943471512a13a4cbc0d018a8e31b28",
+                "116466f6ec2178242a9204915c33fb53",
+                "12ed306dfc0d3834fa968278e3cad32f",
+                "4e408873f821f204799d4ea7549127b3",
+                "8946ef32681a4024284c2c760034092c",
+                "96150e35517ca5c4fb099b995ee93b16",
+                "a5c94b888e664f149a10364f6a1460d1",
+                "e63c26cf3b94e7943a588c1d7177541c"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school/Models/desk-school.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school/Materials/Rubber.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school/desk-school.prefab"
+            ],
+            "content": "799109d24fdeeb7af9692c206e9ad164efcd552d5c968ec013a65eb8fd2ae457",
+            "parts": [
+                "Wood",
+                "Metal",
+                "Rubber"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 23,
+            "hidden": false
+        },
+        {
+            "id": "desk-school-antique",
+            "name": "Antique School Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-school-antique-1.0.0.unitypackage",
+            "sha256": "8d774be89e6ddd746f509ee4c1ff4bc9ceac7b0ee0bce82bb5c9facc06cdd8ec",
+            "size": 2888399,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school-antique",
+            "prefab": "9a85165176f711e4781f4e669cc03b32",
+            "manifest": "fce6ed134a278814786cb473e67cc038",
+            "guids": [
+                "0aed5abb318006a4296d28f87c24e456",
+                "0c0647ffadd55f64caf6a403ffea8f96",
+                "34fe40f1956baa84b93954b68626169c",
+                "3c0542636cf972243b2ee755446b66ea",
+                "84edca985eaa0aa4186c045792d05d62",
+                "9a85165176f711e4781f4e669cc03b32",
+                "bf51934cb3bf2b04dab377c25df04966",
+                "bfb45fe5ab2b64743b14ac026b5e0429",
+                "edd58eab03fb8c942a9c5b813ccc2e19"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school-antique/Models/desk-school-antique.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school-antique/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school-antique/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school-antique",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school-antique/Materials/Ink.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school-antique/desk-school-antique.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school-antique/Materials/Brass.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school-antique/Materials/Iron.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-school-antique/Materials/Wood.mat"
+            ],
+            "content": "cda42bbccc2f52964b889ef284bf70c02ee90c96443c684ace92c23c523154a2",
+            "parts": [
+                "Iron",
+                "Wood",
+                "Brass",
+                "Ink"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 24,
+            "hidden": false
+        },
+        {
+            "id": "desk-secretary",
+            "name": "Drop Front Secretary",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-secretary-1.0.0.unitypackage",
+            "sha256": "dbe0b11836fa34a2933d34b1168239020152b8e1bdc96c5254ad5f69143c9e4d",
+            "size": 3030808,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-secretary",
+            "prefab": "d771695718f8ec64bbebcb9887af1ceb",
+            "manifest": "50e855608ba84ba4d876767ba1a640c9",
+            "guids": [
+                "1e09f4538c92291458d87504a4a0554b",
+                "2afe33e4cf848b54b90ef8c21a7cf733",
+                "367f2b8d03d22724c8de881b0d4f70cc",
+                "4c39177db349a3044ad2c8bd77a56377",
+                "4d392c0af4bcb814f93b795d1bdd787e",
+                "d771695718f8ec64bbebcb9887af1ceb",
+                "dede2b16bd6530d408f78ebf5b712794",
+                "f6607e87466208343981b237fdc0213a"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-secretary/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-secretary/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-secretary/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-secretary/Materials/Leather.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-secretary/Models/desk-secretary.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-secretary/desk-secretary.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-secretary",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-secretary/Materials/Brass.mat"
+            ],
+            "content": "9316b1c5e20611d34abd7977f8432188f19a86146a04e2e40d032602d19556e7",
+            "parts": [
+                "Wood",
+                "Brass",
+                "Leather"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 25,
+            "hidden": false
+        },
+        {
+            "id": "desk-standing",
+            "name": "Standing Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-standing-1.0.0.unitypackage",
+            "sha256": "e26a56693f6b937d2cae2076ca4b3e74c350ce40ae0c6aa0a68e16906e1f3714",
+            "size": 3075947,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-standing",
+            "prefab": "56468a566bace95469f4adad5a8ab96a",
+            "manifest": "fe0ca09f25822224b995ed5898ab263c",
+            "guids": [
+                "1196f9565d5cf6d4ba3e04e74db2136f",
+                "13b5ada15f869054b9fc2432c2d2feb7",
+                "56468a566bace95469f4adad5a8ab96a",
+                "5844ee97cbb4be948947c3044d001c28",
+                "65cce8c42bf0e894a9d4be8b6f33091d",
+                "ad219ea9f92ece1478c1fb6072a56d0c",
+                "b41a89ee4c7b76249bdfbc54fa3a38dd",
+                "cd8f269c6933ddd429e229706cb2896e",
+                "da7ff6a4b15920749ac1ae830fa8d56f",
+                "ece9c9640545921499da9340b989b2e4"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-standing/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-standing/Materials/Dark.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-standing/desk-standing.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-standing",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-standing/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-standing/Materials/Inner.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-standing/Materials/Rubber.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-standing/Models/desk-standing.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-standing/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-standing/Materials/Wood.mat"
+            ],
+            "content": "eed0cd1941e22869257792c1c9a12c14e9ca0e7dd4b2a1f63f10153a14c8f056",
+            "parts": [
+                "Metal",
+                "Rubber",
+                "Inner",
+                "Wood",
+                "Dark"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 26,
+            "hidden": false
+        },
+        {
+            "id": "desk-steel-tanker",
+            "name": "Steel Tanker Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-steel-tanker-1.0.0.unitypackage",
+            "sha256": "7cd2e1a37e6b6d88a5434cb8cdae057a7564e96f53c4fdc2116f5ae8179f1fbc",
+            "size": 1697004,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-steel-tanker",
+            "prefab": "b1a0248aab02e8d4f98cbd73c643430e",
+            "manifest": "6b292e4f803740c40a8fc30306e08731",
+            "guids": [
+                "10dd7320b49bb5345a39f08935f147ca",
+                "133fb969724424548a3e2cfae22adf43",
+                "143be40fa77f74248b460117a98991db",
+                "3a47acc4bd2c59d4d84889e11577edfb",
+                "69e7b948fd4d7f94b8634b7b7f2ce0f3",
+                "b1a0248aab02e8d4f98cbd73c643430e",
+                "d7f04ee2ac324444a98033a456283813",
+                "eb4d0a5c0133750499d65786878a2884",
+                "f6178147b694d344db9256733fd3f2ad"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-steel-tanker/Materials/Rubber.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-steel-tanker/Materials/Top.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-steel-tanker",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-steel-tanker/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-steel-tanker/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-steel-tanker/desk-steel-tanker.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-steel-tanker/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-steel-tanker/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-steel-tanker/Models/desk-steel-tanker.fbx"
+            ],
+            "content": "acfcdff06be035dc051fdde29aee4f84a214d8e7520732903443aff435f580bd",
+            "parts": [
+                "Metal",
+                "Top",
+                "Steel",
+                "Rubber"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 27,
+            "hidden": false
+        },
+        {
+            "id": "desk-student",
+            "name": "Student Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-student-1.0.0.unitypackage",
+            "sha256": "7efc0cc10658e6d013f9493340cd4213ef1d05ffb9c0decff26041cd693d4c0f",
+            "size": 1914263,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-student",
+            "prefab": "0bdaf468916563c4e9dd9323a83ab1c7",
+            "manifest": "6ebdfe195489df045870149e082f931a",
+            "guids": [
+                "0bdaf468916563c4e9dd9323a83ab1c7",
+                "3a0832c7a783fb241a8ebc85fac95c72",
+                "851a0db4453c2db42812b74b0376bc24",
+                "9bf6d313a2d347c48b495cfadccade51",
+                "cb4935313eb3c1c458957266603c3792",
+                "d1648feea0eb67f4b9dc1d22b1b4d8b3",
+                "e92c60abeb3740c4a97c4197d6de4696",
+                "f0cb3c64169c2474484bd719704b288f"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-student/desk-student.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-student",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-student/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-student/Models/desk-student.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-student/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-student/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-student/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-student/Materials/Front.mat"
+            ],
+            "content": "6c7404fbfe0de6c55123a4d56259d6105d19c1734f285547059cba810dddcc94",
+            "parts": [
+                "Wood",
+                "Front",
+                "Metal"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 28,
+            "hidden": false
+        },
+        {
+            "id": "desk-study-carrel",
+            "name": "Study Carrel",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-study-carrel-1.0.0.unitypackage",
+            "sha256": "b893490b9a80da01728bcc172aab0dfedf563bd9017b234b658926af0738d44c",
+            "size": 2630954,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-study-carrel",
+            "prefab": "a470aac996f15cf48874db7d235691e0",
+            "manifest": "235b059efca1ceb4da88c55b86fe7f5d",
+            "guids": [
+                "0256a75892bc6a64ca9a3f149cb65e6f",
+                "1649b5cefbc0db642a94fd8d80e7da5f",
+                "1ce7033b57dc183408514d97d4a4be1e",
+                "330b809d9456c11479bebb319afa9ca7",
+                "85a66c070023db14a89dfc503a32c3b5",
+                "8ad6adf3142313749bb64df20f8a238d",
+                "8d12f819abb926442b3a532126086ec6",
+                "9106aa70ae87b9f4ab1d42987c6c9b3a",
+                "a470aac996f15cf48874db7d235691e0",
+                "c7bc3ea848f7a4545890786d342eeb61"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-study-carrel/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-study-carrel/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-study-carrel/Materials/Panel.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-study-carrel/Materials/Fix_Light.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-study-carrel",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-study-carrel/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-study-carrel/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-study-carrel/Models/desk-study-carrel.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-study-carrel/desk-study-carrel.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-study-carrel/Materials/Lamp.mat"
+            ],
+            "content": "5c3c5f67c860be1e5c3b2a81d99747ed18f4cee705da7ea2c3af3a66d5fac9c8",
+            "parts": [
+                "Wood",
+                "Panel",
+                "Lamp",
+                "Light",
+                "Metal"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 29,
+            "hidden": false
+        },
+        {
+            "id": "desk-trestle",
+            "name": "Trestle Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-trestle-1.0.0.unitypackage",
+            "sha256": "6e487686c72c0b54155df872eba5514034283f601b2b3be40216e60c5a18b35f",
+            "size": 1486276,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-trestle",
+            "prefab": "6877ae0ebf61260409d9f23ec651d18a",
+            "manifest": "d73b0654bd1dd4043b89ed52f4df6d00",
+            "guids": [
+                "0940c222e3c75494a81bfbf65e60135c",
+                "22cd6cb2c5da2964e9b386822a00a0b4",
+                "3c39896036033c147837dafe6ca83e7c",
+                "5db476ad4be5f7640ab1d6433a73461b",
+                "6877ae0ebf61260409d9f23ec651d18a",
+                "8c0e249500b9c2c4f9b9b073471ac5ad",
+                "f38f7d995a412014494b87c9280a4abc"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-trestle",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-trestle/Models/desk-trestle.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-trestle/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-trestle/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-trestle/desk-trestle.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-trestle/Materials/Top.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-trestle/Models"
+            ],
+            "content": "e785b46ecd5e3edf0a80a6d084198d160f63de2ee5f9bc3fe84b485b4267d25a",
+            "parts": [
+                "Top",
+                "Wood"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 30,
+            "hidden": false
+        },
+        {
+            "id": "desk-two-person",
+            "name": "Two Person Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-two-person-1.0.0.unitypackage",
+            "sha256": "772919acf0175174897fff47ea31c3a6744e3108acf4eb478e26c468c04c7916",
+            "size": 2607687,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-two-person",
+            "prefab": "72a0da1a0221f06458c6d8c460563c9e",
+            "manifest": "892adbfcf49c5e6429c0f26c7e9021cd",
+            "guids": [
+                "2040c605924bd8647964a5b4956d6912",
+                "21c96e223ebc36c4d8557a8d3c0d85c0",
+                "5052dbf42938fb9488162a699d8026df",
+                "529b3f441f9b5784cb210a1c7e6f1166",
+                "72a0da1a0221f06458c6d8c460563c9e",
+                "b281e594b4e9f8a46a7f539c2e078bb0",
+                "b63a4cda6e2976d4cb5f08bb91eb9d18",
+                "bdba5aae383f9f742907ffaefdd869e5"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-two-person/Materials/White.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-two-person/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-two-person",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-two-person/Models/desk-two-person.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-two-person/desk-two-person.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-two-person/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-two-person/Materials/Metal.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-two-person/Materials"
+            ],
+            "content": "e90406f5d9f20c50e3f72b71debb402c7cc5db5ae301390c530b47cfe1e11a7c",
+            "parts": [
+                "Wood",
+                "White",
+                "Metal"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 31,
+            "hidden": false
+        },
+        {
+            "id": "desk-vanity",
+            "name": "Vanity Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-vanity-1.0.0.unitypackage",
+            "sha256": "f4f89be608adbd24692df0aa242db2ef19555a0e1243c2922a9b9db153965578",
+            "size": 411506,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-vanity",
+            "prefab": "85d96fb776ed0a343a861e370cd1ccc5",
+            "manifest": "23a9b2b8980f22f44b79006ad87dbe6b",
+            "guids": [
+                "2c1381ee8bed5244c9b9681422704d7d",
+                "3b590606d1238b54aafdba416f7e953a",
+                "5d37e92b5c644664197e19f4a06456bf",
+                "85d96fb776ed0a343a861e370cd1ccc5",
+                "97135624d9e88244aab731e25e3313f1",
+                "acefb70c2e50b354f9b121413f40d2ff",
+                "d66557770942beb448a23b0296e7cd7f",
+                "e65ef514b859098419fe10c652f3eed9"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-vanity",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-vanity/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-vanity/Materials/Brass.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-vanity/desk-vanity.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-vanity/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-vanity/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-vanity/Materials/Mirror.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-vanity/Models/desk-vanity.fbx"
+            ],
+            "content": "068d51a70f3ac0075bd0d0a57a21e81a0dbe56c0d7529aaef0523c7e4a0cd9c7",
+            "parts": [
+                "Wood",
+                "Brass",
+                "Mirror"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 32,
+            "hidden": false
+        },
+        {
+            "id": "desk-wall-floating",
+            "name": "Floating Wall Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-wall-floating-1.0.0.unitypackage",
+            "sha256": "abb8e02c6a40a8e158a5836b338419e28c72b4367f3c0c8e81f78aa543c0269e",
+            "size": 2600392,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-wall-floating",
+            "prefab": "6ff301e3e5210e64a9f0e87214d311ed",
+            "manifest": "2ee7f0b45df4af544b19ade630a63e07",
+            "guids": [
+                "32e7145d69d98994d883b924de164dc1",
+                "5ffbd651ed4772243b72d6baf8bd6081",
+                "6a7ca74f748addd40a655c9842934b2c",
+                "6ff301e3e5210e64a9f0e87214d311ed",
+                "7898fe7be558efa45aa4ae5d3c432c26",
+                "b314307d0ae44aa419503c90f520ce07",
+                "d1fc4f3a266ddd44697179bfa91bb7bf",
+                "e9f4db5b609b49f4fab0b6f8aa29e058"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-wall-floating/Materials/Inside.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-wall-floating",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-wall-floating/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-wall-floating/desk-wall-floating.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-wall-floating/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-wall-floating/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-wall-floating/Models/desk-wall-floating.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-wall-floating/Materials/Metal.mat"
+            ],
+            "content": "9b2a96a6639ddb2a1aca17acce0e151250b69a78d61e20515daf12cfeccfc275",
+            "parts": [
+                "Wood",
+                "Inside",
+                "Metal"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 33,
+            "hidden": false
+        },
+        {
+            "id": "desk-waterfall",
+            "name": "Waterfall Desk",
+            "category": "Furniture/Tables",
+            "tags": "furniture, interior, desk, table",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030302/desk-waterfall-1.0.0.unitypackage",
+            "sha256": "e36de67d05442dae3d0b65a6ac5c647617ff8402dcdfa78bb24a567a32e927d4",
+            "size": 1792033,
+            "folder": "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-waterfall",
+            "prefab": "b68f8e0525c692647a8818b60d51da2e",
+            "manifest": "8018eece66c221041bea1e03efa7c099",
+            "guids": [
+                "323cd1c6ba7c5ea48b7fde9a5d7600be",
+                "4c6b7228d19bccd44b34ada9a9bca454",
+                "892b4faee3708874da0d319a826500d2",
+                "90e623dc61cddad4bb82e8b06e9cd0c7",
+                "aaa46d75e4a0dfa428139aeb068babc4",
+                "b68f8e0525c692647a8818b60d51da2e",
+                "ebd8111098c8e0049aef72338299eb04"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-waterfall/Models/desk-waterfall.fbx",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-waterfall/Materials",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-waterfall/Materials/White.mat",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-waterfall",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-waterfall/Models",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-waterfall/desk-waterfall.prefab",
+                "Assets/BUNnnNY_Tool/Props/Furniture/Tables/desk-waterfall/Materials/Wood.mat"
+            ],
+            "content": "43dff748456a85a48089f52395a041f2d4876e156f9f902eed1b29b69d469d49",
+            "parts": [
+                "Wood",
+                "White"
+            ],
+            "sheet": "furniture-tables-01",
+            "cell": 34,
+            "hidden": false
+        },
+        {
             "id": "gear-block-ring",
             "name": "Block Tooth Bearing Gear",
             "category": "Industrial & Infrastructure/Gears",
@@ -24130,6 +25633,71 @@
             "guid": "84572957f0f30574b80053a1cdfe7b02",
             "path": "Assets/BUNnnNY_Tool/Props/Shared/light_surfaces/Light_Prism_Normal.jpg",
             "hash": "6f5cf8113ad86b2befae67a5e5fff4ac6c0eb585802619391ac2a9e665ee3298"
+        },
+        {
+            "guid": "528d060dfb93bfe4a933e5c1ab6358ea",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces",
+            "hash": "18803dda318ea9bbccc7b8cf75d04034c0c9fe09ff6338f19dbe52cef88ace24"
+        },
+        {
+            "guid": "e89ff7e19ea26a14985738f2c6c683ed",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Oak_2048_Color.jpg",
+            "hash": "268bce9511d1c6ccde0d81724e944d88ad66f7d28befe7887b944fb333d8cb0e"
+        },
+        {
+            "guid": "640e7f393c8ee3849ad9d4230d65ce20",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Oak_Normal.jpg",
+            "hash": "9fd11e9e54ffe79332123736af710681b599299265822307e88bf07589c67ac5"
+        },
+        {
+            "guid": "6d1fe9ddcb0efd94bb5e51dd31c0335d",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Leather_Color.jpg",
+            "hash": "697db5c9d7b27e9ba82f761c9130c1a649123053b28b8d474a51482481d90b4f"
+        },
+        {
+            "guid": "52b3a0fe8a3043344aecfea5ae83d53b",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Leather_Normal.jpg",
+            "hash": "e5a69020aba0508462bb91a51493dc2d5745a062abb620423ded40f320f344d3"
+        },
+        {
+            "guid": "a818d9cf14892b847b3a2760f8e6aaa0",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Mahogany_2048_Color.jpg",
+            "hash": "8e3a69b3b311f119615c9a3f54520ca81e6a2361e8ad2a13722fda8f2e601f2d"
+        },
+        {
+            "guid": "a160a682b0f2f044d93f9ef42c8dfa0a",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Mahogany_Normal.jpg",
+            "hash": "6bd1ea9f7b45d291492d7770c9b69bcff81a74bf1130144d6b4a2788f66cee48"
+        },
+        {
+            "guid": "0ff8e6cfa612cb94bb7f1bccb8ae1f8f",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Walnut_2048_Color.jpg",
+            "hash": "27431a7dbcfeda88ab65935f389a1368146de1b215c9c8e793a722fb9af75bc6"
+        },
+        {
+            "guid": "36e9d1b5694651c44ba320ed52f72b7e",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Walnut_Normal.jpg",
+            "hash": "f5476069caf8d6e9d19f80e0be15a31378900ffcf69c74ac3f5fda0115b17b01"
+        },
+        {
+            "guid": "4dcb8c5168d27de40b6cafd2813e601e",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Maple_2048_Color.jpg",
+            "hash": "76a634e144f93ad3d4625bc2e10f5125b211cc70f423d044a2d3bebeed5bbafc"
+        },
+        {
+            "guid": "3dca5a35d2b32224c9ce78632f2648e4",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Maple_Normal.jpg",
+            "hash": "233813b89f93c2a0d72672ab9d86e450ce9d345a0c71f0db709d112f798fbbeb"
+        },
+        {
+            "guid": "22ba99b9232b7a34aa0892d2b80b8834",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Cane_Color.jpg",
+            "hash": "ecd355a823c4eb6eedff7aeab1f9616760fbe93fe985440ed0acc82414964ae0"
+        },
+        {
+            "guid": "b07dd41916bc1e046b41256817250b22",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Cane_Normal.jpg",
+            "hash": "35abf0e8cb3719828d7785f7b344cad111b2a28b0b4f71a7421ac7b0a63c5a56"
         }
     ]
 }
