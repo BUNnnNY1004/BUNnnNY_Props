@@ -15,7 +15,8 @@
         "Lighting/Floor & Desk",
         "Lighting/Portable",
         "Lighting/Street & Outdoor",
-        "Lighting/Wall"
+        "Lighting/Wall",
+        "Office & Stationery/Books & Documents"
     ],
     "sheets": [
         {
@@ -160,6 +161,15 @@
             "size": 59250,
             "columns": 8,
             "rows": 2,
+            "cellPixels": 256
+        },
+        {
+            "id": "office-stationery-books-documents-01",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/office-stationery-books-documents-01-8cf32f7a.jpg",
+            "sha256": "8cf32f7a0d592f7d6317bdc468aa9075e7dcbec7e8ce02c43ff21c96a46f1c39",
+            "size": 443717,
+            "columns": 8,
+            "rows": 6,
             "cellPixels": 256
         }
     ],
@@ -24991,6 +25001,2173 @@
             "sheet": "lighting-wall-01",
             "cell": 10,
             "hidden": false
+        },
+        {
+            "id": "book-adventures-of-sherlock-holmes",
+            "name": "The Adventures of Sherlock Holmes",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-adventures-of-sherlock-holmes-1.0.0.unitypackage",
+            "sha256": "3c1a5f535ea3a7d86b6af71a7941b34e1da98ebf585c2031e03e91d689b51c0d",
+            "size": 2248792,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-adventures-of-sherlock-holmes",
+            "prefab": "f1275008489c9134fb01cc66ae5d878b",
+            "manifest": "0faab4e573a1bf147aee50225a66394c",
+            "guids": [
+                "0cfc8d209a9bd0444858e569ccb0ad2d",
+                "1fc9119b8e73617479cf902e795a4f29",
+                "5170d3295800e164c847d88ab609e153",
+                "62d68c3c54086a440878c14b39711cd5",
+                "690825e5bac12b24fbaf67ac6715bc1a",
+                "72eadd4c75f7f524e9d442f8aa0c2c0c",
+                "858763892e4859845996d6ca72f3ff57",
+                "eb99f0459af615243b58c7f4bbe95135",
+                "f1275008489c9134fb01cc66ae5d878b"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-adventures-of-sherlock-holmes",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-adventures-of-sherlock-holmes/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-adventures-of-sherlock-holmes/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-adventures-of-sherlock-holmes/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-adventures-of-sherlock-holmes/Models/book-adventures-of-sherlock-holmes.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-adventures-of-sherlock-holmes/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-adventures-of-sherlock-holmes/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-adventures-of-sherlock-holmes/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-adventures-of-sherlock-holmes/book-adventures-of-sherlock-holmes.prefab"
+            ],
+            "content": "c05e88170ff4ade1505eecdc5df19648ad1070c46afe3a6faedb1724c32c7b68",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 0,
+            "hidden": false
+        },
+        {
+            "id": "book-age-of-innocence",
+            "name": "The Age of Innocence",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-age-of-innocence-1.0.0.unitypackage",
+            "sha256": "8081f1ceea75a8fd95734c24ccb585f1cd973a073203c97d6b1ca1aff30f2daa",
+            "size": 2369741,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-age-of-innocence",
+            "prefab": "36f7f7e7ff5024544bf08b6a8e8fd1f5",
+            "manifest": "907c36f75c34c7f42b8055d3bdf9d11f",
+            "guids": [
+                "10d99b2d56236ab4094ba4d14bd07dff",
+                "36f7f7e7ff5024544bf08b6a8e8fd1f5",
+                "38c2cd152026ef64595a47c8fe68e31c",
+                "662c045ee36f56d4e862eb6a7497d60d",
+                "ab1aeb8fbcc930c4389cb94b09ffc001",
+                "de4535e409142e348a79e0430f32205a",
+                "ebeb7e2faa39aaa44b7d4b01784d49c9",
+                "ed5f5a7b7a12cbd45a0d8a4df9ec0168",
+                "ee5b35374b5a266448a2fbc216a86e47"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-age-of-innocence/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-age-of-innocence/book-age-of-innocence.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-age-of-innocence/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-age-of-innocence/Models/book-age-of-innocence.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-age-of-innocence/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-age-of-innocence/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-age-of-innocence/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-age-of-innocence",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-age-of-innocence/Materials"
+            ],
+            "content": "9ca4867f025d90ff0304d93ca940e5caf9e777ff939875f161edaa49a0a7443a",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 1,
+            "hidden": false
+        },
+        {
+            "id": "book-anne-of-green-gables",
+            "name": "Anne of Green Gables",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-anne-of-green-gables-1.0.0.unitypackage",
+            "sha256": "d6f5b500c2a62189a691f01d6fe9dce00d03f10aeebbd127fb39cdc218474667",
+            "size": 3548949,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-anne-of-green-gables",
+            "prefab": "4801faa604e68134f9bedf64e8b81acf",
+            "manifest": "cd756005f3c68a04eb5339cf641472fc",
+            "guids": [
+                "1e854a3e26446d4498029ce0018f131b",
+                "4801faa604e68134f9bedf64e8b81acf",
+                "5aeb26e66e6665444b1780d7889466b5",
+                "858c8f26bbb7bb94c827ad4c664eb042",
+                "91f2acc18779dd641bdd37cbb65a768b",
+                "aad9af5d0bab5164680878e9e082c8d0",
+                "c0b96d1c1b0a2ef409874dc908f09c9e",
+                "dcc1228f3902b5f4cac913ea5b5bf4fa",
+                "e6e2ecaca72967b4c8cf5e9e29dc3b47",
+                "f936cc0fc216d1b4f83866948ee906a9"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-anne-of-green-gables",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-anne-of-green-gables/book-anne-of-green-gables.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-anne-of-green-gables/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-anne-of-green-gables/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-anne-of-green-gables/Materials/Ribbon.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-anne-of-green-gables/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-anne-of-green-gables/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-anne-of-green-gables/Models/book-anne-of-green-gables.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-anne-of-green-gables/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-anne-of-green-gables/Materials/Band.mat"
+            ],
+            "content": "fae4f3409644f3f4cf66851aebc3593aa74f6aeae0dcec555dda67193c831a7f",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band",
+                "Ribbon"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 2,
+            "hidden": false
+        },
+        {
+            "id": "book-around-the-world-in-80-days",
+            "name": "Around the World in Eighty Days",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-around-the-world-in-80-days-1.0.0.unitypackage",
+            "sha256": "965ec01ef75c68946df4489a415bdf2149145fcd4e3ef65a5a68ba65b1d546b9",
+            "size": 2433182,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-around-the-world-in-80-days",
+            "prefab": "26e20e9e7006fc54cb46690405276d34",
+            "manifest": "371dedb5318a34c42aee4ab778f9c1a9",
+            "guids": [
+                "016dbbb8f5fd0a247bc3d54d4ade135a",
+                "26e20e9e7006fc54cb46690405276d34",
+                "4a2aa03c41cca4543a53cafe1d00331e",
+                "58fd6d398770f274e8f0a1510b180f2d",
+                "679311cede3e49247abf95d73d388f3c",
+                "a750e2d51d2ba734784fcfe39ec0bf3a",
+                "e740b9d5975d0414c9b116d208f5d9dc",
+                "edd058b1f962b9d4bbecd6ec39217eb3",
+                "fd3440c51f3bdeb4890696b6c7e6889e"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-around-the-world-in-80-days/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-around-the-world-in-80-days/book-around-the-world-in-80-days.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-around-the-world-in-80-days",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-around-the-world-in-80-days/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-around-the-world-in-80-days/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-around-the-world-in-80-days/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-around-the-world-in-80-days/Models/book-around-the-world-in-80-days.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-around-the-world-in-80-days/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-around-the-world-in-80-days/Materials/Paper.mat"
+            ],
+            "content": "cab2ad8fe81564eee6968f523400dbccdb1d7bafd5df7576e29a4f0fcd4ddfb5",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 3,
+            "hidden": false
+        },
+        {
+            "id": "book-arsene-lupin",
+            "name": "Arsène Lupin",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-arsene-lupin-1.0.0.unitypackage",
+            "sha256": "606219e8422e540545d94cd2b40b61cf5ba1ffe25706b92d6af7ea5df74621de",
+            "size": 2277987,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-arsene-lupin",
+            "prefab": "1b6618c3d707e374d8b43b9bc20ab352",
+            "manifest": "199161617fe48234dabb1b7a12c70712",
+            "guids": [
+                "000d5868b5156c144a54eab7b7094dd4",
+                "024107b3232599b43806e73cb1c9b5d5",
+                "1b6618c3d707e374d8b43b9bc20ab352",
+                "388298e46c945ca4dac7c14ad8ce79e8",
+                "6b0ed202c09f88b49a8f2993d63671ef",
+                "97bb61b847a0d9743a7891b7ea09bc05",
+                "bf625396960fdb64aa97f69b2dcf7f77",
+                "c4039546fe4ec104493063af2e920265",
+                "db473c59a05886d4daeaf9f539d356cc"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-arsene-lupin/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-arsene-lupin/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-arsene-lupin/book-arsene-lupin.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-arsene-lupin/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-arsene-lupin/Models/book-arsene-lupin.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-arsene-lupin/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-arsene-lupin/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-arsene-lupin/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-arsene-lupin"
+            ],
+            "content": "3c4ccdaf3d91815609d91c9bd0cde423100dfaa9431c897d4236df7263f1215e",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 4,
+            "hidden": false
+        },
+        {
+            "id": "book-azaleas",
+            "name": "Azaleas (Jindallaekkot)",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-azaleas-1.0.0.unitypackage",
+            "sha256": "1e6cf0cc1f6b30003f11ebdb6aa3a3b43c5009d1c5cc76691392bf4ce12b8c59",
+            "size": 233095,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-azaleas",
+            "prefab": "68952ad72c78e1a46827dc43f7f12357",
+            "manifest": "dba2df387b222bb4eae09dc25e40e9e8",
+            "guids": [
+                "2403f98bf98fd3747a2c825e96c2b4c6",
+                "677a20f16e98cd0498000aebd39f05b7",
+                "68952ad72c78e1a46827dc43f7f12357",
+                "9e023beb57f16634b8c3fdc4a611468a",
+                "d398ef1db8307f546891cb8f8b848231",
+                "e54532d01d9235e4496ad70d2906f47b",
+                "f69964ec16014b84ab9a2e79756b8fcd"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-azaleas/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-azaleas",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-azaleas/book-azaleas.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-azaleas/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-azaleas/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-azaleas/Models/book-azaleas.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-azaleas/Materials/Pages.mat"
+            ],
+            "content": "13fac0fee21fc3b5c66b170a887c11f628107a76e556d3e324e18741f6ae8879",
+            "parts": [
+                "Cover",
+                "Pages"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 5,
+            "hidden": false
+        },
+        {
+            "id": "book-beautiful-and-damned",
+            "name": "The Beautiful and Damned",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-beautiful-and-damned-1.0.0.unitypackage",
+            "sha256": "87bc8d591c21a76ee72c559d358eac523afcd919b1060971476ed0a5a1a8ad70",
+            "size": 2424222,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-beautiful-and-damned",
+            "prefab": "af431cc3855102640b29cfc4ece0a155",
+            "manifest": "61dccd785b655ba45b2bc1f07de9f7b7",
+            "guids": [
+                "0dcbfa464c5b08e449ca5066d76b5372",
+                "1740e826908bff149ac5fd4b8304814d",
+                "514b9b1470a511148bf54229cad95d33",
+                "651787adfc4588043a4356570e5b9483",
+                "6ba8f89ac069f814889605211df998ca",
+                "af431cc3855102640b29cfc4ece0a155",
+                "d235876fdfa35fe439fdd3b65919ab8a",
+                "d3440929cf342654888bf7f573c5c0df",
+                "fed9792bb7284634faa931f590f1273d"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-beautiful-and-damned/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-beautiful-and-damned/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-beautiful-and-damned/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-beautiful-and-damned/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-beautiful-and-damned/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-beautiful-and-damned/book-beautiful-and-damned.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-beautiful-and-damned/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-beautiful-and-damned",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-beautiful-and-damned/Models/book-beautiful-and-damned.fbx"
+            ],
+            "content": "8c56aff43de12e90f9e53f6b296ab9ffc144935a8122cfa3ca646bedd0bedbf0",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 6,
+            "hidden": false
+        },
+        {
+            "id": "book-black-beauty",
+            "name": "Black Beauty",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-black-beauty-1.0.0.unitypackage",
+            "sha256": "be54c8a3e6de499915881c10bb5a27a1a0ad3925dda65592f059a6e6e8e17bd1",
+            "size": 2399683,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-black-beauty",
+            "prefab": "3ff2c7852bb309d4a90dc5bb23df8eab",
+            "manifest": "0dd6b6f94d214ad4bb44fb3a5e5c490f",
+            "guids": [
+                "02df99ef8fa662148a3c9b2e0ab50dbc",
+                "2fe052a0120e04d4e9ead9005d589f79",
+                "3ff2c7852bb309d4a90dc5bb23df8eab",
+                "44451da8cad423f4aa0afcb8fc263626",
+                "5539b9a2e3cb0604894c665d62994c11",
+                "61cafbb5e8cad124d9cd183998e34a82",
+                "6f45a3004cd7a3544a1b280131e81d4b",
+                "cb498acf1392de04b94b539a4c0e2efd",
+                "f4148eb670ab772419d059ba3eb07e83"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-black-beauty/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-black-beauty/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-black-beauty/book-black-beauty.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-black-beauty/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-black-beauty",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-black-beauty/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-black-beauty/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-black-beauty/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-black-beauty/Models/book-black-beauty.fbx"
+            ],
+            "content": "bd09171792d808f8bee9dfdfab48bb67b7493f835cc1a5ba326f29845932acc0",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 7,
+            "hidden": false
+        },
+        {
+            "id": "book-cabbages-and-kings",
+            "name": "Cabbages and Kings",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-cabbages-and-kings-1.0.0.unitypackage",
+            "sha256": "7fa63136076d9c159e672bb7ce05d18111a6158afd062af7548af400f9a1831e",
+            "size": 2207927,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-cabbages-and-kings",
+            "prefab": "65eca2ab2b7f2a64ab369ed1eca78269",
+            "manifest": "ca3fa6205a2f19748b520bc573bc9408",
+            "guids": [
+                "61ae27008998c1d438b7ad115b199395",
+                "65eca2ab2b7f2a64ab369ed1eca78269",
+                "7c42f850dc0979740bd011a24d8491ff",
+                "82ec9631dedc0914e81e7d47c78e3498",
+                "974f02e11eb152e4e8b65112b1521c02",
+                "aeba9c6647fe01e4b8937514b7c76244",
+                "db7b97139322ded47a90950df69d295c",
+                "e2bdf3d47c955804ab5eef45bb851a26",
+                "e3c11db69b82a1946a97095a8d1ff5ed"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-cabbages-and-kings/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-cabbages-and-kings/book-cabbages-and-kings.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-cabbages-and-kings/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-cabbages-and-kings/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-cabbages-and-kings",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-cabbages-and-kings/Models/book-cabbages-and-kings.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-cabbages-and-kings/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-cabbages-and-kings/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-cabbages-and-kings/Materials/Band.mat"
+            ],
+            "content": "b37483a9ca8036767fdde415a1d837621a71555a82666864c3d3749dfc5a49ba",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 8,
+            "hidden": false
+        },
+        {
+            "id": "book-call-of-the-wild",
+            "name": "The Call of the Wild",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-call-of-the-wild-1.0.0.unitypackage",
+            "sha256": "3635e6039cd9673652f79a426b6b803220de509597e277c2e2d04b01d1e7c2f9",
+            "size": 2245793,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-call-of-the-wild",
+            "prefab": "080a7ea6fdf44124eafe97f962ca4931",
+            "manifest": "96b423cbe8a2f704cb26dbeeb4894819",
+            "guids": [
+                "080a7ea6fdf44124eafe97f962ca4931",
+                "156e08af7d65a124f860b2d46f82bdc2",
+                "2af199ea47ee5a34e923bf75adbdf294",
+                "2d9b877abd8b3744eaa920542b79e15a",
+                "678ebd9bf6f95884ebe05c0662d57cac",
+                "67a6ddd47e92d2b4484a2dd0948c13b4",
+                "70df74471b893304a867c47c2934c059",
+                "ac33b825eeab7694d838e5516b16fd57",
+                "f6409cf040e614e4c93cd13e3ce59632"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-call-of-the-wild/book-call-of-the-wild.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-call-of-the-wild/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-call-of-the-wild/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-call-of-the-wild/Models/book-call-of-the-wild.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-call-of-the-wild/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-call-of-the-wild/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-call-of-the-wild/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-call-of-the-wild",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-call-of-the-wild/Materials/Fix_Cover.mat"
+            ],
+            "content": "76ccea3fb9ede1e4e602fb59aa9571cc5f324ae2aadb05ece9e7b2f2074bd772",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 9,
+            "hidden": false
+        },
+        {
+            "id": "book-christmas-carol",
+            "name": "A Christmas Carol",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-christmas-carol-1.0.0.unitypackage",
+            "sha256": "d1f60b4e756ab9a629ad95b569b1b5facdea5c0a99a13bce34a9e0d9761a85f7",
+            "size": 2418047,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-christmas-carol",
+            "prefab": "13b93b9a5c1adfc4cb886b91bf1f6271",
+            "manifest": "025a4b6ed1228ef4cb0d32be64d3d23e",
+            "guids": [
+                "02146649d2912534183f4960b3f08c14",
+                "13b93b9a5c1adfc4cb886b91bf1f6271",
+                "2445bd858e43d5a4f9d943ad63cf5f9f",
+                "35d502d5c11c90d488e0b66d0dd275b8",
+                "6d47914c8f79c33499985501d7121cb4",
+                "b663ac9af036792489b5145cd8b0d809",
+                "c1f01901236452c488fd0143f2cbcc94",
+                "d55b668a5e1058e449c9a6abd2a6a1e0",
+                "fd8b777addbd2f34abbd3a10999d2e44"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-christmas-carol/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-christmas-carol/book-christmas-carol.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-christmas-carol/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-christmas-carol/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-christmas-carol/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-christmas-carol",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-christmas-carol/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-christmas-carol/Models/book-christmas-carol.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-christmas-carol/Models"
+            ],
+            "content": "e0fd227d136a2374b4606fe669e868bc5d4dd41ab0698910880814c40251d3c2",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 10,
+            "hidden": false
+        },
+        {
+            "id": "book-connecticut-yankee",
+            "name": "A Connecticut Yankee in King Arthur's Court",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-connecticut-yankee-1.0.0.unitypackage",
+            "sha256": "c12f5f78e7cb570d68ad817987d686e4926d740d104098f9c669572569783bee",
+            "size": 2473236,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-connecticut-yankee",
+            "prefab": "a2d94cccc8873a84ba73770558b1979b",
+            "manifest": "7599a53f1222f5c4b919670dcc7cedb0",
+            "guids": [
+                "12f14e14a6860984ba6e9fd9df0a90e3",
+                "1660872ca291bb84cb2439c916b0f2cd",
+                "2541d857e65d497438db6750645d6bdb",
+                "3ceb92e1ac5f6c940aa3704409293dae",
+                "624a720b5efa7364c8b5c31bc3296ff0",
+                "a2d94cccc8873a84ba73770558b1979b",
+                "d19647a1e6bb8b449a3cc2aa91df509d",
+                "d345bd3c25ddab64c95fdb6fbfb84430",
+                "ed2e876ad0237cb46ab837ceed156bbf"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-connecticut-yankee/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-connecticut-yankee/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-connecticut-yankee/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-connecticut-yankee",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-connecticut-yankee/Models/book-connecticut-yankee.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-connecticut-yankee/book-connecticut-yankee.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-connecticut-yankee/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-connecticut-yankee/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-connecticut-yankee/Materials/Paper.mat"
+            ],
+            "content": "792ca9262a3d5efc27b87a8b985d105964bc1bce32c41a8740e1158cb463ccc6",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 11,
+            "hidden": false
+        },
+        {
+            "id": "book-dracula",
+            "name": "Dracula",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-dracula-1.0.0.unitypackage",
+            "sha256": "e53edd50aa565304ead5c257d63edc8994fdbf0bb90e9384d6a1d1016467227b",
+            "size": 2493764,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dracula",
+            "prefab": "045fe9a0c9b0ba44e904d05cef1538a6",
+            "manifest": "f1c1db2450ee914469b04d1f70fb17b2",
+            "guids": [
+                "045fe9a0c9b0ba44e904d05cef1538a6",
+                "069ca08c800a2b743ac1b385dbd70290",
+                "2e3d54a326ff16c4a8cb8fc7da73f56d",
+                "3f92b5c6cbda13d42ae520c05b10f969",
+                "624c98a59924da441a245534be8a1a90",
+                "6b05f1d07e253534b9b0e0ed2ffb640e",
+                "a3296a5d771bea244bb68570a55d2d3f",
+                "b1652a4d4e908014e859cf0c4b6319bf",
+                "c4ce0e3c1b8f8c94cb947c4abb5bdad0"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dracula/book-dracula.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dracula",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dracula/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dracula/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dracula/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dracula/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dracula/Models/book-dracula.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dracula/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dracula/Materials/Pages.mat"
+            ],
+            "content": "fd7c5f19eb0d05ad82cd490d5f7fa56f68f62abde49906c9716cc5e7742da341",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 12,
+            "hidden": false
+        },
+        {
+            "id": "book-dreams-of-the-rarebit-fiend",
+            "name": "Dreams of the Rarebit Fiend",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-dreams-of-the-rarebit-fiend-1.0.0.unitypackage",
+            "sha256": "52fee1a7bd6c51f80c34bcb40beec3c998c03b248473d024051908bb139da243",
+            "size": 2545813,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dreams-of-the-rarebit-fiend",
+            "prefab": "405cbb846f26afb479bdecb90d84e82f",
+            "manifest": "76aa198c70df16c438e9d6e719857128",
+            "guids": [
+                "17af71cc2a19c8249bd534e886f725a3",
+                "27f22ec84be9f1f44a04233556431249",
+                "405cbb846f26afb479bdecb90d84e82f",
+                "42e1da2668927394580b4f5ee16d209a",
+                "45d66ee8bca5f6b4c92e494f30e425b4",
+                "538ee060b657c92418367648819a845e",
+                "54aee1c0c596ab74087d9233c49b6104",
+                "6747f8c7eafee4142817c55e2a09f915",
+                "b66985bd5705f154e8c1e40e7d74b950"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dreams-of-the-rarebit-fiend/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dreams-of-the-rarebit-fiend/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dreams-of-the-rarebit-fiend/book-dreams-of-the-rarebit-fiend.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dreams-of-the-rarebit-fiend/Models/book-dreams-of-the-rarebit-fiend.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dreams-of-the-rarebit-fiend/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dreams-of-the-rarebit-fiend/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dreams-of-the-rarebit-fiend/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dreams-of-the-rarebit-fiend",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-dreams-of-the-rarebit-fiend/Materials/Band.mat"
+            ],
+            "content": "2e910a368de52319a2efbb2e063193f3ce5695c5f36423b302c208c0fd54aff7",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 13,
+            "hidden": false
+        },
+        {
+            "id": "book-ethan-frome",
+            "name": "Ethan Frome",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-ethan-frome-1.0.0.unitypackage",
+            "sha256": "459d77bff473c777ffebf0febf675f4ae5094cc31bb1833a78070100664c7484",
+            "size": 2180472,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ethan-frome",
+            "prefab": "3dc9d14789504c84082163c552f16ee9",
+            "manifest": "6f3b20abda6bb264999fd9e4a4288dfd",
+            "guids": [
+                "0309dd19f7e84c748b94b778c84465bf",
+                "0618d73a76933e44fb989b9492d75d22",
+                "119d776d781301d4983a65a1c2930334",
+                "2a6c29efe81edb240be6e81c407eadf4",
+                "3dc9d14789504c84082163c552f16ee9",
+                "594caa61051f6904bbfceda3dc669804",
+                "a7038ed15e4067245b11c0cbfcfd69c6",
+                "add514f49215cda4fb746be6b15ce4d8",
+                "c1a370296afc55143b99d4d7635f3934"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ethan-frome/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ethan-frome/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ethan-frome/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ethan-frome/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ethan-frome/book-ethan-frome.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ethan-frome/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ethan-frome",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ethan-frome/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ethan-frome/Models/book-ethan-frome.fbx"
+            ],
+            "content": "33b71efb255e81d3d153f6011c3bff672ee594af2e3dc9549a114a9600dc6cb8",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 14,
+            "hidden": false
+        },
+        {
+            "id": "book-great-gatsby",
+            "name": "The Great Gatsby",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-great-gatsby-1.0.0.unitypackage",
+            "sha256": "66fd9de8ab9d59ec8f0307f3a3e7ea49c66280980e154d0cfd5c6af9a8602e37",
+            "size": 3507705,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-great-gatsby",
+            "prefab": "c588e226e271679429825686b0b77779",
+            "manifest": "6802d2e8412a7f14bbe86d52f20818b3",
+            "guids": [
+                "3240b73afab6c674e94045098a500035",
+                "3de05b54d48f39a46bc185c59221c632",
+                "435f97e71d77cd34cbbe6f59ece5c340",
+                "64cbf92d8e2f1dc45b8f4769602a0b6c",
+                "6ce923185bc7f044385b6d04745b04ac",
+                "783b72dec8173fb4b8aa6109ad05982d",
+                "875fb75c89a1f8642856c3d9d7b2bd40",
+                "98b238c89ac1def46a9af0c53229053e",
+                "c588e226e271679429825686b0b77779",
+                "fce7669335e940447b09128877e6607c"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-great-gatsby/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-great-gatsby/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-great-gatsby/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-great-gatsby",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-great-gatsby/Materials/Ribbon.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-great-gatsby/Models/book-great-gatsby.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-great-gatsby/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-great-gatsby/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-great-gatsby/book-great-gatsby.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-great-gatsby/Materials/Fix_Cover.mat"
+            ],
+            "content": "f643db3cc676133d8f717d64d996ab4cf0b9e5a39072153e613950adbf586c4d",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band",
+                "Ribbon"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 15,
+            "hidden": false
+        },
+        {
+            "id": "book-hong-gildong",
+            "name": "The Tale of Hong Gildong",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-hong-gildong-1.0.0.unitypackage",
+            "sha256": "89319206bb6a433c5615d7d5dedcb11447da9dd3ebcef2bd2d8a42debe5e7788",
+            "size": 1927900,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hong-gildong",
+            "prefab": "d7a5c4037b7413b4887379bdc1689276",
+            "manifest": "b9300b42eecd81948bc50ebedd06fc34",
+            "guids": [
+                "05076ada109334749b6b632671f201ba",
+                "199b4159774d06a4aa04a71878b4d4d6",
+                "29644590376eb4d4cb67a8e880a3a68b",
+                "58e4085b5bedb7141a9d9b977f23c865",
+                "aed4cd25a2261a649ba6a11aa80f4c5c",
+                "d60ec710294ec8e469ac4bf59fc26d2c",
+                "d7a5c4037b7413b4887379bdc1689276",
+                "e18ba163c7ee11946ac5897db3af370c"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hong-gildong/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hong-gildong/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hong-gildong/Models/book-hong-gildong.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hong-gildong/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hong-gildong",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hong-gildong/Materials/Thread.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hong-gildong/book-hong-gildong.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hong-gildong/Materials"
+            ],
+            "content": "f8e2c8963c4e8d8034afabeda0c5fd9e18bb6551e6d4d79fe332a45338708870",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Thread"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 16,
+            "hidden": false
+        },
+        {
+            "id": "book-hound-of-the-baskervilles",
+            "name": "The Hound of the Baskervilles",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-hound-of-the-baskervilles-1.0.0.unitypackage",
+            "sha256": "1b7354e0f75335ac83fe231ef462ba8022f5a13f7a1d8351f06cf4d859f638e0",
+            "size": 2467826,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hound-of-the-baskervilles",
+            "prefab": "0a6e812cbd2ba21419f306368b2cd7d5",
+            "manifest": "78869f78e1212e54eb9daec4085c53a1",
+            "guids": [
+                "0661adeb372ea8f448e54ee14856ed0e",
+                "0a6e812cbd2ba21419f306368b2cd7d5",
+                "16549cdd5fb5df546873c5332e008d91",
+                "19026346bb35ef44a9780e04cb916d78",
+                "2cbe76221e0029647894704100eead99",
+                "390862dc0263c314bb5a4794b092e3bc",
+                "47ab2e1a842412a4590a20bd33bd0c3f",
+                "5dd8819160e22ba45b2e2b70c5419a8f",
+                "c58b9c5329aa22c43ae1a0896c13a390"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hound-of-the-baskervilles/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hound-of-the-baskervilles/book-hound-of-the-baskervilles.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hound-of-the-baskervilles/Models/book-hound-of-the-baskervilles.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hound-of-the-baskervilles/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hound-of-the-baskervilles/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hound-of-the-baskervilles/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hound-of-the-baskervilles",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hound-of-the-baskervilles/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hound-of-the-baskervilles/Materials/Pages.mat"
+            ],
+            "content": "bf572648b9b4fab7647c889f12eaad677df6d7a72c90604c489a0b7245173d78",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 17,
+            "hidden": false
+        },
+        {
+            "id": "book-huckleberry-finn",
+            "name": "Adventures of Huckleberry Finn",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-huckleberry-finn-1.0.0.unitypackage",
+            "sha256": "14310beb50e980b60b3da99558ecdfaf8767ea1db5ae7501cf4ab97902612373",
+            "size": 2391389,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-huckleberry-finn",
+            "prefab": "effeab8d7ddcbc047b8d6c1d951138f0",
+            "manifest": "f0a92594ac7af4d4aa9baf17fd4bdf91",
+            "guids": [
+                "181679deff25f98489cdfe3e6b249fa8",
+                "1dfbe13977b5ce74986eac43d42f803f",
+                "6ddf72957abdc16409f3408fc458d7da",
+                "7bb96f9baaa309b4ca1eda75383c5628",
+                "7becf079d2e81674fa7d7ea7042c8a9d",
+                "a4d8e3795646989479ad2d6bf43b4432",
+                "bfb780fbad379be4a88feae429b6719e",
+                "dba34aaeb2474e9468de818ab94addb0",
+                "effeab8d7ddcbc047b8d6c1d951138f0"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-huckleberry-finn/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-huckleberry-finn/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-huckleberry-finn/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-huckleberry-finn/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-huckleberry-finn",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-huckleberry-finn/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-huckleberry-finn/Models/book-huckleberry-finn.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-huckleberry-finn/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-huckleberry-finn/book-huckleberry-finn.prefab"
+            ],
+            "content": "f26b8079772af98e86cf06cbdf7e22ca71ab1ce84a4aa5098006653a1251c2a6",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 18,
+            "hidden": false
+        },
+        {
+            "id": "book-hunminjeongeum-haerye",
+            "name": "Hunminjeongeum Haeryebon",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-hunminjeongeum-haerye-1.0.0.unitypackage",
+            "sha256": "381e1f05922e90748dfcbbb8bf7553b83240dfb609d24d85532e06f547698b65",
+            "size": 2019339,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hunminjeongeum-haerye",
+            "prefab": "a55b4881947556e4f97e16009a369ea9",
+            "manifest": "18cebebdfa009854c9d8c080ff72c9b8",
+            "guids": [
+                "138cd60f03dd2d14290b9695a4c16b83",
+                "53065e012dfc205459a410318239c98d",
+                "699343a087482cf4fb38a72b710c54b0",
+                "952c3b22c4ede0e4fa5313b3576139e4",
+                "a55b4881947556e4f97e16009a369ea9",
+                "c8896ac74301edd4f943801b7d6a4985",
+                "cafd65a9fd12b814e8de64aca514873a",
+                "ed4f0850a19876d4d8b565d04371573b"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hunminjeongeum-haerye/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hunminjeongeum-haerye/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hunminjeongeum-haerye/Models/book-hunminjeongeum-haerye.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hunminjeongeum-haerye/Materials/Thread.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hunminjeongeum-haerye/book-hunminjeongeum-haerye.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hunminjeongeum-haerye/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hunminjeongeum-haerye",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-hunminjeongeum-haerye/Materials"
+            ],
+            "content": "a5d64f244af66a5d607895d66867288ce92ea1532593f737fa808bead6c4f758",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Thread"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 19,
+            "hidden": false
+        },
+        {
+            "id": "book-invisible-man",
+            "name": "The Invisible Man",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-invisible-man-1.0.0.unitypackage",
+            "sha256": "cbdc51be10a6040534b67b8719711da84a763acb8b9be8fd305c30684d581608",
+            "size": 2273740,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-invisible-man",
+            "prefab": "a818e5386f7dfab40bbf3921bec7ae96",
+            "manifest": "46a14759e37d1814ca255c37440da399",
+            "guids": [
+                "178943885165c124aae96bb3cb9cddd1",
+                "237cee36bbba79149b151270788b2cb8",
+                "316c917401da03042bac0ae72264868f",
+                "5474294f6b5acad4d8a618789360cba9",
+                "78ee393164747ba47a9dc110c573eebd",
+                "a818e5386f7dfab40bbf3921bec7ae96",
+                "a907c9c205465154ebb58a94de2c67be",
+                "b6aa2c3c675007943858178e231bd627",
+                "bdf78401de096da4da5247442cf73ba4"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-invisible-man/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-invisible-man/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-invisible-man/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-invisible-man/Models/book-invisible-man.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-invisible-man/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-invisible-man/book-invisible-man.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-invisible-man/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-invisible-man/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-invisible-man"
+            ],
+            "content": "a14a39d7f57edcf494fe6649aff342476f4ac73a3cced97afef57b140f1d9dca",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 20,
+            "hidden": false
+        },
+        {
+            "id": "book-jungle-book",
+            "name": "The Jungle Book",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-jungle-book-1.0.0.unitypackage",
+            "sha256": "9d058b4eb215b25bedbd8b51108272ecc24f85afb53a90d2f3730dd5ffefdf78",
+            "size": 3389306,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-jungle-book",
+            "prefab": "ae56199ecfa7c004f9f47ef55eee29b6",
+            "manifest": "3fd66972bac542044a15d1d5549eaabd",
+            "guids": [
+                "076d72f0117490e419f2433b6362249b",
+                "187dcfd6075799a48b5052cbbc23b781",
+                "816ed295aeac0d444bb5ed3454dc1990",
+                "8b8cdc9fea9035d4fbad92dae1eb37d3",
+                "9c85b803a78902d45ac7916245934ff9",
+                "a17676fdbb84a3c48b7dd2c08a7e4313",
+                "ae56199ecfa7c004f9f47ef55eee29b6",
+                "b245c122eb5014047b9dc531dea82e2f",
+                "b7c38b94a9a44064fbcf4e0a39f87774",
+                "bb0d5f726456cbb4ca3f9d824b2ebb38"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-jungle-book/Models/book-jungle-book.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-jungle-book/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-jungle-book",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-jungle-book/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-jungle-book/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-jungle-book/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-jungle-book/book-jungle-book.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-jungle-book/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-jungle-book/Materials/Ribbon.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-jungle-book/Materials/Fix_Cover.mat"
+            ],
+            "content": "8a35dee292c89e909f9a7298d7d2190ef842a841883a33527ede50ded085d084",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band",
+                "Ribbon"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 21,
+            "hidden": false
+        },
+        {
+            "id": "book-just-so-stories",
+            "name": "Just So Stories",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-just-so-stories-1.0.0.unitypackage",
+            "sha256": "143d95e240a4c006c7720ef3d66217672c9eeb90d107fc792f16632985e3aee1",
+            "size": 2420287,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-just-so-stories",
+            "prefab": "eb5428d070bb02e4ba5e3cb42c1327af",
+            "manifest": "ec3e4d54d35dcc847b96b21fc13cf8d5",
+            "guids": [
+                "1d3d734a92485a84da60aa1db24aabc0",
+                "677713c62f0441c4e99c1808c2c33f61",
+                "7656a42f68a4d744fafb881d6ed63358",
+                "7c92e7798082fb64c9e6467d22a841d2",
+                "83fcb7cc15e3a2a4db8f509478df1a8f",
+                "da9537ed5f73d2346a44eadc472777b0",
+                "e359abe18dca6604e8cc14cd95871426",
+                "eb5428d070bb02e4ba5e3cb42c1327af",
+                "fd4091b44ba7b6e40b7db7e2b882d687"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-just-so-stories",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-just-so-stories/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-just-so-stories/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-just-so-stories/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-just-so-stories/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-just-so-stories/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-just-so-stories/Models/book-just-so-stories.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-just-so-stories/book-just-so-stories.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-just-so-stories/Materials/Pages.mat"
+            ],
+            "content": "728a08024ba28ccad1387c9cd13d77a93887ecd1c02ca501e8dde5d66234fd21",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 22,
+            "hidden": false
+        },
+        {
+            "id": "book-little-women",
+            "name": "Little Women",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-little-women-1.0.0.unitypackage",
+            "sha256": "737210211178ce2af207730a60158d9d9be47f126787d1e3d07e57e466aa6fe9",
+            "size": 3387558,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-little-women",
+            "prefab": "4faff7e5c8456084b9ef08b772080723",
+            "manifest": "10d5c70ac0c368f4eaca17c96f72c740",
+            "guids": [
+                "1754f698769c98d449a5789faaaf1efc",
+                "2ca64135c7d9f314fb1ec621617c5fa9",
+                "37e434de8690f9840a350d899818b7f9",
+                "4faff7e5c8456084b9ef08b772080723",
+                "661decd84b5a29f4aa6c3a2006d12921",
+                "9b442748077a3da49bd69f8d35c7a929",
+                "a2f36c26fab87234b9e5d72140146572",
+                "b88483ff4d3904d43a3e552ba0ffb752",
+                "beacb30a5ea3855489d5415ee73b6ab3",
+                "da675358a41889741a22863b6cfefd10"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-little-women/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-little-women",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-little-women/Models/book-little-women.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-little-women/book-little-women.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-little-women/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-little-women/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-little-women/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-little-women/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-little-women/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-little-women/Materials/Ribbon.mat"
+            ],
+            "content": "31b19b93e5625a64756cb5ef14773360e248ab7cde2f6aef159fef5db2015d3b",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band",
+                "Ribbon"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 23,
+            "hidden": false
+        },
+        {
+            "id": "book-moby-dick",
+            "name": "Moby-Dick",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-moby-dick-1.0.0.unitypackage",
+            "sha256": "fadc024ebd1901418f00340e2a75bb5bae2d5cce0fcf575cdeec4f8a923ee874",
+            "size": 3309690,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-moby-dick",
+            "prefab": "add36a6b881a3434a81cb8c1a9c77437",
+            "manifest": "a3a918a7e69ec784d8a12cf50c65771a",
+            "guids": [
+                "08d8ecb7ac9fb30489c958d47c463cf6",
+                "2542eeb265a74d34d8be080e6efcad0f",
+                "305e9a62239c499439ae0b47ec201a17",
+                "add36a6b881a3434a81cb8c1a9c77437",
+                "b2e344ce5d3676142ad01e3dca4041fd",
+                "ce9692d28f2430845bf2702ba1dafb0d",
+                "d0ad670ef13149a4aa06b3a672fa9eb4",
+                "db3155d7ae974b3448ac0b703ada98fd",
+                "debb826d64ca6c344b9782c94865301b",
+                "e2756977b90cd4645a021ed49c7adf0d"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-moby-dick/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-moby-dick/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-moby-dick",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-moby-dick/book-moby-dick.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-moby-dick/Materials/Ribbon.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-moby-dick/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-moby-dick/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-moby-dick/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-moby-dick/Models/book-moby-dick.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-moby-dick/Materials/Pages.mat"
+            ],
+            "content": "d2e84ea10fa71341f5445365931770be658397459247ffd8b86a1d0e9baf5299",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band",
+                "Ribbon"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 24,
+            "hidden": false
+        },
+        {
+            "id": "book-open-moby-dick",
+            "name": "Open Book (Moby-Dick)",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-open-moby-dick-1.0.0.unitypackage",
+            "sha256": "00ec0a25b7abbace75944168cc149f2ee1baf885f639cff6eac7cba04fa1bea6",
+            "size": 2346158,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-open-moby-dick",
+            "prefab": "965ff94df86dafd47ba8763b3ccc7a1f",
+            "manifest": "baa5df0cdcc211b48b1c169bbfa8c99f",
+            "guids": [
+                "1df7e01b0c754a04c9ef18d661d56648",
+                "35ce382601f15d544833017cf0bc9af8",
+                "3abaf0c962b7d8d49a56e86d0f560ff0",
+                "3e7252383837e9548b69f30bed887805",
+                "511f4641fd4ae704eb7a7f4fb96a8758",
+                "578b8240a20e24a4399abd755550ddb2",
+                "5ace8cb6aa175594da7cc191a9040300",
+                "70fa53432379f104f8422bd7afbe4849",
+                "965ff94df86dafd47ba8763b3ccc7a1f"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-open-moby-dick/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-open-moby-dick/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-open-moby-dick",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-open-moby-dick/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-open-moby-dick/Materials/Fix_Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-open-moby-dick/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-open-moby-dick/Models/book-open-moby-dick.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-open-moby-dick/Materials/Ribbon.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-open-moby-dick/book-open-moby-dick.prefab"
+            ],
+            "content": "912ee057b8a6adc8bb620316f14783bdee5b64fa59f25cb3eb28bc82445b7041",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Ribbon"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 25,
+            "hidden": false
+        },
+        {
+            "id": "book-origin-of-species",
+            "name": "On the Origin of Species",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-origin-of-species-1.0.0.unitypackage",
+            "sha256": "a880cd1f901765f45071a2ad98a95692cc8fe71fdd7f5a4347090c47bae42b70",
+            "size": 3314825,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-origin-of-species",
+            "prefab": "0ec291ad710e3e6469f24c2128a19842",
+            "manifest": "d4133df443a990342bb7b7b6e9dce400",
+            "guids": [
+                "09ec3813c43404143aac60b0ca99d7cd",
+                "0ec291ad710e3e6469f24c2128a19842",
+                "1391d7c271651f14f9ab5bda6201bcf1",
+                "30ae299b06a57fe4180457b4fcd341ec",
+                "4500dcd3ee3ced14fa68c96b2bd7e183",
+                "587bc9c7d4462d84cb3a6b058afcbce3",
+                "b7df59bfa66a3724683a02dd9e10b7f6",
+                "bf7469a9a43ce9147b71c1111308aa60",
+                "de0a6ad2daa202f4395bea85b7ea22b8",
+                "ef419af7a654ffd4f915dc8f874cf343"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-origin-of-species/Models/book-origin-of-species.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-origin-of-species/book-origin-of-species.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-origin-of-species",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-origin-of-species/Materials/Ribbon.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-origin-of-species/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-origin-of-species/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-origin-of-species/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-origin-of-species/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-origin-of-species/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-origin-of-species/Materials"
+            ],
+            "content": "dea457bbf8a976983e9acead045797c247baa8628115e9075f70fe81775c9d6f",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band",
+                "Ribbon"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 26,
+            "hidden": false
+        },
+        {
+            "id": "book-ozma-of-oz",
+            "name": "Ozma of Oz",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-ozma-of-oz-1.0.0.unitypackage",
+            "sha256": "e40353d3d25627b631b84f82d7e02cfa49c580d7aba9a7a435ac1c28b6144355",
+            "size": 2570217,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ozma-of-oz",
+            "prefab": "9cbf8719b78736e47a61a1200c93fa3a",
+            "manifest": "8ff76a94232aa4540b7fc65557fe4138",
+            "guids": [
+                "221543ebe220191428da27e762867d32",
+                "5b1ddb3e317343445b3073d64c7faf4e",
+                "68068cea6f6213548b6ace5f08c8235b",
+                "6efe018b80e2a8e499c62fd3a549ec60",
+                "9cbf8719b78736e47a61a1200c93fa3a",
+                "bf914b42cf1553f458095e5997acfaec",
+                "d491096cad222154298bbfef2b488772",
+                "ea5aa412f63881a439536a0445f62c9f",
+                "f434007257c600043a83adaee0d5182d"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ozma-of-oz/Models/book-ozma-of-oz.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ozma-of-oz/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ozma-of-oz/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ozma-of-oz",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ozma-of-oz/book-ozma-of-oz.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ozma-of-oz/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ozma-of-oz/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ozma-of-oz/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ozma-of-oz/Materials/Band.mat"
+            ],
+            "content": "4c7ebfd78213d3f9bd5362f47333564f25c96255af16bd2f0de6a8a812acee14",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 27,
+            "hidden": false
+        },
+        {
+            "id": "book-peter-pan-and-wendy",
+            "name": "Peter Pan and Wendy",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-peter-pan-and-wendy-1.0.0.unitypackage",
+            "sha256": "baee2f140de4b906b0f2d1c3a0def8bb0fdd623639cdfb266061463df9d3211a",
+            "size": 2367796,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-peter-pan-and-wendy",
+            "prefab": "914651afa700fec4eb63cffbbab23e94",
+            "manifest": "8f2853def67494f42a8e8a48b1bf88b5",
+            "guids": [
+                "0aebb9ec43a52bc4ea7b6850fc041fdc",
+                "0ed2c896a0b76c54193e49fa378d1a18",
+                "5b0d0c1668c23ec4c80abeaf7daae87f",
+                "66bc38a77655cc545a0d94e181cde486",
+                "71bf0db040971b040b1a653f88d549f2",
+                "914651afa700fec4eb63cffbbab23e94",
+                "c3aea17dbb384db4e8254e6322d7d03e",
+                "e18a0572072bb914ca924bed165b5219",
+                "e9392afdb91a02e4a943982c00a5c7c7"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-peter-pan-and-wendy/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-peter-pan-and-wendy/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-peter-pan-and-wendy/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-peter-pan-and-wendy/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-peter-pan-and-wendy",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-peter-pan-and-wendy/book-peter-pan-and-wendy.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-peter-pan-and-wendy/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-peter-pan-and-wendy/Models/book-peter-pan-and-wendy.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-peter-pan-and-wendy/Materials/Band.mat"
+            ],
+            "content": "91820713a41e632d271520b83766c6521881fda7bd48d837672ec944223d8bad",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 28,
+            "hidden": false
+        },
+        {
+            "id": "book-picture-of-dorian-gray",
+            "name": "The Picture of Dorian Gray",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-picture-of-dorian-gray-1.0.0.unitypackage",
+            "sha256": "4ea478edd10cb86a89b9b58c6c6527bb7230be9b38b511f58d31432528723aa5",
+            "size": 2412515,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-picture-of-dorian-gray",
+            "prefab": "73f89610a2aff264c8484a4c5944ff55",
+            "manifest": "bcf6fe0c7c6287740ab0b24583a131d5",
+            "guids": [
+                "3be6555661a1de44fae0c5371a65dc24",
+                "529449405b6099d4f9a6717829b4e5c8",
+                "73f89610a2aff264c8484a4c5944ff55",
+                "9773b851a8c65694f91a5ab0f64a8766",
+                "9a9212cfa04878c46b446415d2a4ab17",
+                "9bb25667ba639eb418ff6e888d5ccab1",
+                "9c0a4bb8c45f15946a84a24afcbc9569",
+                "ad135f451e94d5343900e3152daa09f6",
+                "fe18196f26d51b94c990fe920cf23efa"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-picture-of-dorian-gray/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-picture-of-dorian-gray/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-picture-of-dorian-gray/book-picture-of-dorian-gray.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-picture-of-dorian-gray/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-picture-of-dorian-gray/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-picture-of-dorian-gray/Models/book-picture-of-dorian-gray.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-picture-of-dorian-gray/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-picture-of-dorian-gray/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-picture-of-dorian-gray"
+            ],
+            "content": "27136bfb90314c9f1de8c1c692ad1929cc9f0f1db84a502c7eb4b9857855e092",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 29,
+            "hidden": false
+        },
+        {
+            "id": "book-pinocchio",
+            "name": "The Adventures of Pinocchio",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-pinocchio-1.0.0.unitypackage",
+            "sha256": "bca7abb2c14ab93b82070b74767b9a4981bbe08a0a6b3517c7f4521d363082c3",
+            "size": 2314692,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-pinocchio",
+            "prefab": "822a3ba5b0ad7fb46839b1c6d6cc8b6a",
+            "manifest": "a13e27cc0afeec44ab5bccd0078bf76c",
+            "guids": [
+                "09c90ae46d1aad04eaea101a26b38d26",
+                "1196f66fde12cb34e8a931bcb539ae06",
+                "22ceeeafef8c1a844a4eba86cabd091b",
+                "822a3ba5b0ad7fb46839b1c6d6cc8b6a",
+                "973cff7526992a44988af8f52b2970dd",
+                "af7a22487ce3be54fa5454d4415448f6",
+                "d58031647337aad4b87c847299df0d85",
+                "e71ae428511751e41b88a564db977461",
+                "e8baac53949df3941a8da95c75bef45e"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-pinocchio/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-pinocchio/Models/book-pinocchio.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-pinocchio/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-pinocchio/book-pinocchio.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-pinocchio",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-pinocchio/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-pinocchio/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-pinocchio/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-pinocchio/Materials"
+            ],
+            "content": "ede92aa8588a17df6de113cb06433d9d16e18076cc077c654b6f32faa4c48ec9",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 30,
+            "hidden": false
+        },
+        {
+            "id": "book-red-badge-of-courage",
+            "name": "The Red Badge of Courage",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-red-badge-of-courage-1.0.0.unitypackage",
+            "sha256": "ce557c1453a98b101c50b86f0cba98126f31698496ea2133861cb639085a47fc",
+            "size": 2394835,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-red-badge-of-courage",
+            "prefab": "62d61c47d555cb745b29ff1dcc76c9a2",
+            "manifest": "1c4622fcc6b0a614da91bd622ad9faa0",
+            "guids": [
+                "24b7cdd2766b75544a6b06c9bc9b26d5",
+                "24cd37115e590dc49a49be92e303d55f",
+                "499b628058df6b343b71b5416779a473",
+                "62d61c47d555cb745b29ff1dcc76c9a2",
+                "a9fc079cc5476134ab8d0de5fed93c5f",
+                "b28ad6ef125ae7a4c884f22a2aa0effe",
+                "ba082174b00975649a47da1d4d2852ea",
+                "d16586b69ee56494690d19eb9e311888",
+                "df98c030eb09f6a41b496b383c088928"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-red-badge-of-courage/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-red-badge-of-courage/Models/book-red-badge-of-courage.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-red-badge-of-courage/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-red-badge-of-courage/book-red-badge-of-courage.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-red-badge-of-courage/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-red-badge-of-courage/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-red-badge-of-courage/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-red-badge-of-courage/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-red-badge-of-courage"
+            ],
+            "content": "a84f08f6792eae89d9d56580b96b0aa82c0c3b93074cd8f3fe9b09b95fa0383d",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 31,
+            "hidden": false
+        },
+        {
+            "id": "book-return-of-sherlock-holmes",
+            "name": "The Return of Sherlock Holmes",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-return-of-sherlock-holmes-1.0.0.unitypackage",
+            "sha256": "4e4fbda7be407fb474b144aa05e970c946d30e2c6d77c913248bb033181856fa",
+            "size": 2255704,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-return-of-sherlock-holmes",
+            "prefab": "4e5440a195560ab49a6e3489678d1210",
+            "manifest": "174963b292c60634f815e90df6a06aa2",
+            "guids": [
+                "0971307f675ff8648945c62014ba0c71",
+                "1cfb260eb97a9b64686e3cde54f80b05",
+                "3c7ab861130e9764a9da90d4df79510d",
+                "4e5440a195560ab49a6e3489678d1210",
+                "51e6356b49449804f97f8a72a21d11e4",
+                "5cfe870c6dde18046ab868bc9f3c2fdf",
+                "66e2ba382f8eff14eaa6740d27cdea08",
+                "9f6dd688653f8184ead8e89d13f129df",
+                "f570e08b254b94c4487fedd8d2a48c26"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-return-of-sherlock-holmes/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-return-of-sherlock-holmes/Models/book-return-of-sherlock-holmes.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-return-of-sherlock-holmes",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-return-of-sherlock-holmes/book-return-of-sherlock-holmes.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-return-of-sherlock-holmes/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-return-of-sherlock-holmes/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-return-of-sherlock-holmes/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-return-of-sherlock-holmes/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-return-of-sherlock-holmes/Materials"
+            ],
+            "content": "709a522cce971457c2cce7c7acb0ed696898aa3a32e47e7e6a84d492598be67a",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 32,
+            "hidden": false
+        },
+        {
+            "id": "book-robinson-crusoe",
+            "name": "Robinson Crusoe",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-robinson-crusoe-1.0.0.unitypackage",
+            "sha256": "9aa396808d76e6a376f122a10629ebe5b7fe8bdeab53f89477ff819312838e59",
+            "size": 404649,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-robinson-crusoe",
+            "prefab": "b6a031dcb02c4734f9037a057aa7508c",
+            "manifest": "bc457c40ee3193146a7200f795d364fd",
+            "guids": [
+                "3a168122378d9a14aa26da6feae68ad7",
+                "51acc7e3790d2d748b8da7dda0225491",
+                "75f91cba5ec1d804590869e57e1afaa8",
+                "828ebc52194d856488946ccce3c19b3d",
+                "b6a031dcb02c4734f9037a057aa7508c",
+                "ef3c2328de9fcd94bbaaa41400750183",
+                "f3a39cdd35393fb43af568bb18ca15ce"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-robinson-crusoe/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-robinson-crusoe/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-robinson-crusoe",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-robinson-crusoe/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-robinson-crusoe/book-robinson-crusoe.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-robinson-crusoe/Models/book-robinson-crusoe.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-robinson-crusoe/Materials"
+            ],
+            "content": "7a5316b6d96d6991fcd00e6a90d54e85d0dc573f28efd09cf0d1a9c7397fde8e",
+            "parts": [
+                "Cover",
+                "Pages"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 33,
+            "hidden": false
+        },
+        {
+            "id": "book-row",
+            "name": "Row of Classics",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-row-1.0.0.unitypackage",
+            "sha256": "e717bd68aa11d768e08b6faad1d153e21887b5879ba01cb2b94e7f469b2e8fee",
+            "size": 2109491,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-row",
+            "prefab": "7d80d78b8428f9e4fa5a89f4217942c9",
+            "manifest": "22b013fc850ab5d4d9e63385497e3176",
+            "guids": [
+                "04f2f168a0b729c458c4c214abe074fc",
+                "1fd2cbfd5f6a09a4487aa8d7a3710edd",
+                "40280efd2f598b84caa8470491ab6c53",
+                "431c6d9d31ade3247a0893856286dbc7",
+                "4c4af887e103533479cde86ec87536f6",
+                "5d0dd49d1d3e1e7409adc3b602c7f71e",
+                "74b4495717f339941abd7a31692a3c25",
+                "7d80d78b8428f9e4fa5a89f4217942c9",
+                "8994261824f9300418c4d472e857e49a",
+                "b9653017f32ced14f8ce9dc3eb508fff",
+                "df170b7b8a404504ba2ad12181aeb41d",
+                "e1feb4ec546ab5646a8e5ed52aa0e6c6"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-row/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-row/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-row/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-row/Materials/Fix_Cover4.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-row/Models/book-row.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-row",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-row/Materials/Fix_Cover5.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-row/book-row.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-row/Materials/Fix_Cover3.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-row/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-row/Materials/Fix_Cover2.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-row/Materials/Fix_Cover1.mat"
+            ],
+            "content": "1489784db0136495f57b7bcedecd6b824c41fe1324400a16774f3b69cc5931fe",
+            "parts": [
+                "Cover1",
+                "Paper",
+                "Pages",
+                "Cover2",
+                "Cover3",
+                "Cover4",
+                "Cover5"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 34,
+            "hidden": false
+        },
+        {
+            "id": "book-secret-garden",
+            "name": "The Secret Garden",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-secret-garden-1.0.0.unitypackage",
+            "sha256": "dd2479fe311d3a687c526884e3bc4e18deed72e2fc2a76a3ea9dd78209b0642f",
+            "size": 3514028,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-secret-garden",
+            "prefab": "c5003f8da0daa5c448d33f581950ffca",
+            "manifest": "170f1a9fe1a1d8942b76ca2153b342ea",
+            "guids": [
+                "0060eb2b77f8fad4fb0884c0e4c29950",
+                "213509f411078a64e994968a4ce3be6c",
+                "82613a97ef3b7f8458818b71c5982b3d",
+                "984f888a9f17d2540b9f6858b48f78d0",
+                "9f9d95e184cce8f47b04842077c7f35c",
+                "ba456678df62c984e827d23d3f7adf2a",
+                "c5003f8da0daa5c448d33f581950ffca",
+                "e366e84ea565e7543b344e0deca69c63",
+                "ff465120ce9cd614c91b57d1653bd8bd",
+                "ff6ddc64850d0284f9053a7862ff6124"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-secret-garden/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-secret-garden/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-secret-garden/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-secret-garden/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-secret-garden",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-secret-garden/Models/book-secret-garden.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-secret-garden/book-secret-garden.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-secret-garden/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-secret-garden/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-secret-garden/Materials/Ribbon.mat"
+            ],
+            "content": "283f0804ade0a129b3fdab99e32572d7fe893fbaebb64673d220963e8ef6b7a8",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band",
+                "Ribbon"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 35,
+            "hidden": false
+        },
+        {
+            "id": "book-sky-wind-stars-poetry",
+            "name": "Sky, Wind, Stars and Poetry",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-sky-wind-stars-poetry-1.0.0.unitypackage",
+            "sha256": "d312927d68dafcd100ba0cdd895e47e426014f0e2403e7e08702358c54bfd6bd",
+            "size": 234612,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-sky-wind-stars-poetry",
+            "prefab": "cb65b0f11c3064347a37268fe813f5b7",
+            "manifest": "9e5d8dbefdecf9240951557ed995d390",
+            "guids": [
+                "2a530f7a9a02322459d3f3fedc708ca1",
+                "42325d8c86c6c8d4c9e33af780e0f2fb",
+                "444f63ab9c1a8eb4081345e1cf74b178",
+                "7f5df3f4b79b82e42932701ce992018c",
+                "b5da9c18dec3aff4fbf2c7d3c4256a41",
+                "ca6953acb631a0e43ad1810bece4cb5e",
+                "cb65b0f11c3064347a37268fe813f5b7"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-sky-wind-stars-poetry/Models/book-sky-wind-stars-poetry.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-sky-wind-stars-poetry/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-sky-wind-stars-poetry/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-sky-wind-stars-poetry",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-sky-wind-stars-poetry/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-sky-wind-stars-poetry/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-sky-wind-stars-poetry/book-sky-wind-stars-poetry.prefab"
+            ],
+            "content": "ddfd9b63e951015d551eece3515d21e68c4a42e98548b11c5dcc7bfff313a081",
+            "parts": [
+                "Cover",
+                "Pages"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 36,
+            "hidden": false
+        },
+        {
+            "id": "book-stack",
+            "name": "Stack of Classics",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-stack-1.0.0.unitypackage",
+            "sha256": "568c1cb527cdc90d877fcd006c47e22588dd2d7baa299844411b520a02acccbc",
+            "size": 1874990,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-stack",
+            "prefab": "ee673e81dcc88ea4b8aa5027ab9e2db9",
+            "manifest": "354747dff58b8954eafee463eee4e1ec",
+            "guids": [
+                "0083c8b331064264ba8f4a09a6229de8",
+                "030be9893e80dee4ab9d47a0a6c29578",
+                "07983eb0b2407444abf2b548e0927508",
+                "43964ee2bbf33bc44b772018b34a5ceb",
+                "4df8a5c4c6a3fa847bf21ecde96a0d3c",
+                "683a46ca5f0acb442874bd760da7d649",
+                "a62d2d7e4d4da5542b9d3d0de237ae2c",
+                "a99396a2fcab4e646bd19c13779d3c03",
+                "ae7a147d8ec687145a0521dba9cbb7b0",
+                "ccb4a63692192e94891f76bac960b995",
+                "ee673e81dcc88ea4b8aa5027ab9e2db9",
+                "f0cbc8749fa422d4ab673de2e4b836d6"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-stack/Models/book-stack.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-stack/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-stack/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-stack/Materials/Fix_Cover1.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-stack/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-stack/Materials/Fix_Cover4.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-stack/Materials/Fix_Cover5.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-stack/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-stack",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-stack/Materials/Fix_Cover2.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-stack/book-stack.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-stack/Materials/Fix_Cover3.mat"
+            ],
+            "content": "c364a6bcf8db5a342422e657c05a423d19eace57e94a83d437ea36c8b4abb142",
+            "parts": [
+                "Cover1",
+                "Paper",
+                "Pages",
+                "Cover2",
+                "Cover3",
+                "Cover4",
+                "Cover5"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 37,
+            "hidden": false
+        },
+        {
+            "id": "book-tale-of-peter-rabbit",
+            "name": "The Tale of Peter Rabbit",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-tale-of-peter-rabbit-1.0.0.unitypackage",
+            "sha256": "91c756a063ca157782edb744c611b4c6c800a804b628f1db59acdcf7258b8f53",
+            "size": 2291311,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tale-of-peter-rabbit",
+            "prefab": "969746ba41e66b5498af5ef9647f5712",
+            "manifest": "5dd84c60915280a40907b3976d2a678c",
+            "guids": [
+                "386eccd43c060e44b9498cf61557fb13",
+                "3c64841a8eb5c344b90a6884cd1226a6",
+                "6c01a9130bcd1964ab228b0b982f4906",
+                "969746ba41e66b5498af5ef9647f5712",
+                "b71a996fdbff1554f91ef27cb7ab686d",
+                "d2b84f64f2adb5643877cb717610f7ea",
+                "e0560b96f13db844bbbecdf22c6fdf5f",
+                "e2a13b3bfe8b5d24188d37bd641a57dc",
+                "f9c73bfe8f4e09b47a87c7a497f4aed2"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tale-of-peter-rabbit/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tale-of-peter-rabbit/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tale-of-peter-rabbit/Models/book-tale-of-peter-rabbit.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tale-of-peter-rabbit/book-tale-of-peter-rabbit.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tale-of-peter-rabbit/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tale-of-peter-rabbit/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tale-of-peter-rabbit/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tale-of-peter-rabbit/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tale-of-peter-rabbit"
+            ],
+            "content": "4701b70606f42a57944d1e5966b6bf8c3e5c85c6c9f7d549e22bc5999075bba2",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 38,
+            "hidden": false
+        },
+        {
+            "id": "book-tales-from-shakespeare",
+            "name": "Tales from Shakespeare",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-tales-from-shakespeare-1.0.0.unitypackage",
+            "sha256": "2eea8af5ead272fc3dd4ddd0664a713f2530c93fca327a3c3e548e56863f2721",
+            "size": 3543909,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tales-from-shakespeare",
+            "prefab": "cc627ffbc4344aa4597555688464ae51",
+            "manifest": "ed55f9bf44d3bf548a6558ab3301fe43",
+            "guids": [
+                "0c68b8d9681fb964c83706a9aa2d18fc",
+                "31132d8439e807a428af767ff3d63fc4",
+                "a47efcedc8c1ae5408915cc019889c90",
+                "ad568b3844f20fd488050940fda19212",
+                "b0d09491a59c2da45b433408cdb73466",
+                "b4c9690946f0ea34ab4a393c749d2de9",
+                "baaff01671acc04449ba1d42a3b414f4",
+                "cc627ffbc4344aa4597555688464ae51",
+                "db26b9c4ddcf28243bb49f16618721d7",
+                "e5e562f1e6aa1e5489cf1917cdd96a20"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tales-from-shakespeare/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tales-from-shakespeare/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tales-from-shakespeare/Models/book-tales-from-shakespeare.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tales-from-shakespeare/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tales-from-shakespeare",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tales-from-shakespeare/Materials/Ribbon.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tales-from-shakespeare/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tales-from-shakespeare/book-tales-from-shakespeare.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tales-from-shakespeare/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-tales-from-shakespeare/Materials/Fix_Cover.mat"
+            ],
+            "content": "5f0a61b55d2bc653356c0f362c5ff95d4a07b016eaf7611bb6c6bbed9a029e30",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band",
+                "Ribbon"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 39,
+            "hidden": false
+        },
+        {
+            "id": "book-time-machine",
+            "name": "The Time Machine",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-time-machine-1.0.0.unitypackage",
+            "sha256": "aabce195ac3c2447cd7724dd9dd623a7dc2c6848e139cb027f452f128c76b84a",
+            "size": 2472582,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-time-machine",
+            "prefab": "94481afe27e52254d8be64d131f63d3e",
+            "manifest": "bd6f393a48ed43941b06734105f68ef5",
+            "guids": [
+                "0a03d9a9190d41d42973f6dffac699e1",
+                "4c42d6b951dc96e488ec5dad6dc76474",
+                "72a2a205f30e01a429be5d52df07b3ce",
+                "74c4d05f2952df24489ccdf2b9a4cdff",
+                "8d9b9fb78b2dbef40a1db835cc78de15",
+                "8e433fd265eea6546952297abc59b113",
+                "94481afe27e52254d8be64d131f63d3e",
+                "e4a2588efcc02344eabf31ed7aad1156",
+                "f0cbfbc78cd3f3646853b058b3ead762"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-time-machine/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-time-machine/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-time-machine/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-time-machine/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-time-machine",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-time-machine/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-time-machine/book-time-machine.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-time-machine/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-time-machine/Models/book-time-machine.fbx"
+            ],
+            "content": "d98d27ac6a7755e8b6fbc7eed259eb338d9df33b33dab440412181dbf98ddf01",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 40,
+            "hidden": false
+        },
+        {
+            "id": "book-ulysses",
+            "name": "Ulysses",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-ulysses-1.0.0.unitypackage",
+            "sha256": "2191f5a2039b568d611cb62f1fee2df36d083f98a1eba46259bc390c6830f943",
+            "size": 405127,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ulysses",
+            "prefab": "70c1dc248ea86684199a0892b67f5650",
+            "manifest": "43b439c3a738e1246af06fdea2fdb9ee",
+            "guids": [
+                "1e870c7dbb5c31a43b82c6eb4a6dab6a",
+                "2ccf2ea4e57d7bd4b9e4e20d8cb0f25d",
+                "70c1dc248ea86684199a0892b67f5650",
+                "ad05f80780428a74c90dab0a2dfe6e0a",
+                "c599462fe8b34084f878749478872a38",
+                "d59b28d020e93934f898aebe89497990",
+                "fc91975bc38a6fa4a852444cf1fe4420"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ulysses",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ulysses/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ulysses/book-ulysses.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ulysses/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ulysses/Models/book-ulysses.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ulysses/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-ulysses/Models"
+            ],
+            "content": "e0603e7267075cb2c618886188204181ae69dc20371e30f6071d906efc6ded93",
+            "parts": [
+                "Cover",
+                "Pages"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 41,
+            "hidden": false
+        },
+        {
+            "id": "book-walden",
+            "name": "Walden",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-walden-1.0.0.unitypackage",
+            "sha256": "570b26c4ba4633e49c2a757f31fe8ba151d6b174cfe72000b6b9b125dde1614f",
+            "size": 376072,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-walden",
+            "prefab": "248e150529f1b7247b2c183806d4a3b7",
+            "manifest": "fc38098c783de9b41a94251ac7bdd791",
+            "guids": [
+                "12fd7b719d0837a4db6ea6490da77809",
+                "1a5dd59a5770bdb4cb97c7dd25f25ac6",
+                "1db1e7c3c24f7af48aa9b058722bf9ea",
+                "248e150529f1b7247b2c183806d4a3b7",
+                "737967b5f4576264eb0af804f96d6b62",
+                "b7093f48f81110c48aa192791ab6cb83",
+                "f666e51874846914a9ebcd633ff4b75d"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-walden/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-walden/Models/book-walden.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-walden/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-walden/book-walden.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-walden/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-walden/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-walden"
+            ],
+            "content": "4d2300e91160285ab88e0755d4e5f529572280647ad9c2259a083c80329d34dd",
+            "parts": [
+                "Cover",
+                "Pages"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 42,
+            "hidden": false
+        },
+        {
+            "id": "book-war-of-the-worlds",
+            "name": "The War of the Worlds",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-war-of-the-worlds-1.0.0.unitypackage",
+            "sha256": "8dec9a1964e59a854296906c3829253f9e59729ccff741543ad1539bd870f00d",
+            "size": 2320772,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-war-of-the-worlds",
+            "prefab": "ee70d3c6b63aa4848b922ead90d4cae6",
+            "manifest": "4ca620860466d5a4ca9c601d7bde9f6d",
+            "guids": [
+                "04a927c7bee0f2a499b9f21e981690a1",
+                "061380a6aec2e354d912b52fc744a3f5",
+                "0c4ad4719f897d245b84bea8fab21829",
+                "28fa47f239b3bb74baf7b584fde2f58a",
+                "50127b7ddf6ccb742996d4f19efacc05",
+                "553863e88b40c394f9d9d272d7a4f418",
+                "a73912db66a85964d8f4c04159d1015e",
+                "e459111eef4248c4a8ff5ad403128b12",
+                "ee70d3c6b63aa4848b922ead90d4cae6"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-war-of-the-worlds/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-war-of-the-worlds",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-war-of-the-worlds/Models/book-war-of-the-worlds.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-war-of-the-worlds/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-war-of-the-worlds/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-war-of-the-worlds/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-war-of-the-worlds/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-war-of-the-worlds/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-war-of-the-worlds/book-war-of-the-worlds.prefab"
+            ],
+            "content": "25c55cb8fa20845c4031ad96980347f569ce31bc89b09cff46202e15373899ae",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 43,
+            "hidden": false
+        },
+        {
+            "id": "book-water-babies",
+            "name": "The Water-Babies",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-water-babies-1.0.0.unitypackage",
+            "sha256": "870e69c56aa5c1611dd23dfb3f42cb76ce949c3512a2507c3ae0335f024cd65a",
+            "size": 2446360,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-water-babies",
+            "prefab": "8ae9602a2f9cae543b214558be104140",
+            "manifest": "467aacd7ff2f0da418b414ca002c9d65",
+            "guids": [
+                "1c9af6cc483329249b377003e339a1ff",
+                "592d3db9263bebb478fc8a84e9733c60",
+                "8a8b455683cdcab4c9b63a51f4900d2a",
+                "8ae9602a2f9cae543b214558be104140",
+                "9990a5bcca0487945ba1b485f7578d5a",
+                "b167f0ca249d8f94d9ea3264cbf1df05",
+                "bfd946487188e5441802eb645ecc14f1",
+                "c956124287e00de4d87fcb4d6a278431",
+                "f7e8d205013cbca4eab6085bf1bde7e3"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-water-babies/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-water-babies/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-water-babies/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-water-babies/book-water-babies.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-water-babies/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-water-babies/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-water-babies",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-water-babies/Models/book-water-babies.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-water-babies/Materials"
+            ],
+            "content": "6a2cc0605f980cde4cb53a15c6b828961e2c71f65747ff60be40adbbf02cb038",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 44,
+            "hidden": false
+        },
+        {
+            "id": "book-wind-in-the-willows",
+            "name": "The Wind in the Willows",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-wind-in-the-willows-1.0.0.unitypackage",
+            "sha256": "f8039facc3a56a7943444154fd8e42eabcc3e460dafdc6ca4408f757b8345515",
+            "size": 2377684,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wind-in-the-willows",
+            "prefab": "1e9503c45aca0c6409fe01b392c12d2a",
+            "manifest": "c804b464f1cf4154880f6c406ac0931a",
+            "guids": [
+                "15b54e46c4a744347a829d5c3e04a142",
+                "1e9503c45aca0c6409fe01b392c12d2a",
+                "1ee230b3ac26fcd409aec38ddbf97196",
+                "22c6cc45b60222643b4fed888a4d85ba",
+                "32fb1d425fb99034aa8fe80d663683e5",
+                "45974c2ddf4ab9342b070963392d882c",
+                "5c216af696ae06b4f8b720d507662df5",
+                "793d6d7948274d742b769136d02de18f",
+                "b3d613bf6cdd0a74d9282a05e5ab101e"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wind-in-the-willows/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wind-in-the-willows/book-wind-in-the-willows.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wind-in-the-willows/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wind-in-the-willows/Materials/Band.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wind-in-the-willows/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wind-in-the-willows/Models/book-wind-in-the-willows.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wind-in-the-willows",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wind-in-the-willows/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wind-in-the-willows/Models"
+            ],
+            "content": "33a5c196c92e23fca75f7099a3d8dbf3cd06024ac94a2d9933d7ec08d2c3bdb6",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 45,
+            "hidden": false
+        },
+        {
+            "id": "book-wizard-of-oz",
+            "name": "The Wonderful Wizard of Oz",
+            "category": "Office & Stationery/Books & Documents",
+            "tags": "book, novel, reading",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261224-030453/book-wizard-of-oz-1.0.0.unitypackage",
+            "sha256": "0681e5decc7262da96b34dbe206d9f58bca8febbf931e386ad1133571346730e",
+            "size": 2399102,
+            "folder": "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wizard-of-oz",
+            "prefab": "a5a54ae0df9124140a642dd4d2461f91",
+            "manifest": "a45de5c6708bf144082826d980f76a31",
+            "guids": [
+                "37b71624fbdc8f64f86c672600dc7cec",
+                "416d7892d97472744aa14037879d33f4",
+                "5ef1758ebeef3824f83a204c967f3caf",
+                "89e5698563726b7438452997890a3960",
+                "9df039efd92def646b98919e8d1ea044",
+                "a559678e1cf5a9f44b06a5e8afe81b88",
+                "a5a54ae0df9124140a642dd4d2461f91",
+                "be436758164936941beedb39918591f1",
+                "e7edef35d3dfb934cb313fdd6b5b142f"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wizard-of-oz",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wizard-of-oz/Materials",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wizard-of-oz/Materials/Paper.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wizard-of-oz/Models",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wizard-of-oz/Models/book-wizard-of-oz.fbx",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wizard-of-oz/Materials/Pages.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wizard-of-oz/book-wizard-of-oz.prefab",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wizard-of-oz/Materials/Fix_Cover.mat",
+                "Assets/BUNnnNY_Tool/Props/Office & Stationery/Books & Documents/book-wizard-of-oz/Materials/Band.mat"
+            ],
+            "content": "b69fe8a0156579af5ac972e87c8ae0dd1d961849dfdffbc8c1445b865154942e",
+            "parts": [
+                "Cover",
+                "Pages",
+                "Paper",
+                "Band"
+            ],
+            "sheet": "office-stationery-books-documents-01",
+            "cell": 46,
+            "hidden": false
         }
     ],
     "shared": [
@@ -25698,6 +27875,266 @@
             "guid": "b07dd41916bc1e046b41256817250b22",
             "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Cane_Normal.jpg",
             "hash": "35abf0e8cb3719828d7785f7b344cad111b2a28b0b4f71a7421ac7b0a63c5a56"
+        },
+        {
+            "guid": "37498f4ae9460cd4089591ce4ed896ee",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers",
+            "hash": "d9cdc75c9b498fb632c829f2c7632d6227dfd793cbf9b3f85a79c22879e2515f"
+        },
+        {
+            "guid": "ba404605f6e56204f808b5b71a19c7df",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_AdventuresOfSherlockHolmes_2048.jpg",
+            "hash": "53f8c0751ed338f28c9a0dfc39a7e2a676328990cdfe621f95c7f5c17a457015"
+        },
+        {
+            "guid": "0d3a4b09fa9ecb148af94cc4c12d761b",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Linen_Color.jpg",
+            "hash": "9164d6ec92d25b1a04ca2a2c70b31cb66593b5c330841ce8b3d9173edd896728"
+        },
+        {
+            "guid": "d5e539206e0d8594a9f4e254655f6898",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Linen_Normal.jpg",
+            "hash": "461ebdc4f0d313a86749e28a3070b916a482f9827fe530455db822a833e1e1bb"
+        },
+        {
+            "guid": "fa4df01d0f0b11c4c9c51323d9255a59",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Pages_Color.jpg",
+            "hash": "feef9e115ef558e4084afadfe4dc9086fa450632de6d41e0a621865d6e1ac1d6"
+        },
+        {
+            "guid": "ddb82770e96bc7c41ae9e9a79a49ab1b",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Pages_Normal.jpg",
+            "hash": "b1cff6e885e0dd53a830cec2e35a769a88bb1e593c8b1cf6fc1a6dc306d9846a"
+        },
+        {
+            "guid": "b1dab03ffc477ec4d94ff70ce76362e5",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_AgeOfInnocence_2048.jpg",
+            "hash": "889a41e43ca544596e6050bc046aec6578d553e7287408eb19d4cec842f275e4"
+        },
+        {
+            "guid": "91da61bfc407bd04b89a3ec230065b8d",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_AnneOfGreenGables_2048.jpg",
+            "hash": "490df874fb84b38ff017fea758fa219cd994ba42b8d47c0f036c31dbccfa9242"
+        },
+        {
+            "guid": "5b6daa608c1152047961465e11ab455e",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Velvet_Color.jpg",
+            "hash": "00f7e369b52711633eec970a8229e732e1273e7620b1f7fce203eb0c2145d3c4"
+        },
+        {
+            "guid": "36f075841d3b3aa469ee2ae180d6ba62",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/room_surfaces/Room_Velvet_Normal.jpg",
+            "hash": "a2d90dcc99fc163f5d5d9621d230de4bcb23e49842de628677f58e22968f315c"
+        },
+        {
+            "guid": "3d6dbfc469b6f07409310e75e51fac6e",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_AroundTheWorldIn80Days_2048.jpg",
+            "hash": "b3631cc7b60ff3e2863a46dc0129825155e77fbfb7fbadeb99bda146cb441cef"
+        },
+        {
+            "guid": "6d977db5273b39544a117f3375d74c17",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_ArseneLupin_2048.jpg",
+            "hash": "330e0ae3479f4cf463d72040388fe7516019868b3d7c50481841495f3434f78b"
+        },
+        {
+            "guid": "107dee4cd4532284fb4ed36387e1a3a5",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_Azaleas_2048.jpg",
+            "hash": "0ea337367cc12eec933d1a80aeb7deddfbe1a802aba700094fc30a2ba7bd367a"
+        },
+        {
+            "guid": "e9d196d958b92dd4f9cc00762a1755ef",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_BeautifulAndDamned_2048.jpg",
+            "hash": "56b49d84ca3429483e0f209f93cbe3246f9e36c8f649bc51afcf43238b7f2d1e"
+        },
+        {
+            "guid": "7163acd53a6923b4d87d3e9389f8891d",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_BlackBeauty_2048.jpg",
+            "hash": "1c9000381aaed5fd189d9ce17c5f936d26d9fd5573084936e4bb17eb3dc7a46d"
+        },
+        {
+            "guid": "277acd145f90e354abdbe2bcf7cde9bd",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_CabbagesAndKings_2048.jpg",
+            "hash": "92b669752a2819250b643955b10d6db9d0161e0426b36550e7a7540b5ad3b626"
+        },
+        {
+            "guid": "f2a2b7527a221b64ea1896c5eda070dd",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_CallOfTheWild_2048.jpg",
+            "hash": "3812896258a48b304e40e6443008abe457591c0318575ee8fe725fb068f49fc9"
+        },
+        {
+            "guid": "b2da39892e54c0d489054ce04ea76eea",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_ChristmasCarol_2048.jpg",
+            "hash": "0169e7b4b479c275343e13d01e7b15092ff8669deb0d03d6d41f6912f285eb04"
+        },
+        {
+            "guid": "37b5ce85548d27543a70613b7afa863b",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_ConnecticutYankee_2048.jpg",
+            "hash": "25ff437964c9e0e9d3990cb0534720bb1de0e5989bddf9d3440ae4cafc6edefd"
+        },
+        {
+            "guid": "5e03dc760b69abe488112dbed9d8ce02",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_Dracula_2048.jpg",
+            "hash": "80901c6fe5c29d1202b206a395b8e0e6e5df65565391fc030e9f87fba003c44a"
+        },
+        {
+            "guid": "84e23b681f26fb847a34ff9c6bd2e4ca",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_DreamsOfTheRarebitFiend_2048.jpg",
+            "hash": "5a63b2eb0dd3735dda36e6b719dbfa739a06fb46312bd9464669d53574168ac1"
+        },
+        {
+            "guid": "7abfdd0ba83a3a64ba42780d7e1aea87",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_EthanFrome_2048.jpg",
+            "hash": "df4ecbb6608db5132c5fc435f9d1268d7f5b39e30142da02915d6c4a789dbe75"
+        },
+        {
+            "guid": "9192c272243333245a15d9e6fd68680e",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_GreatGatsby_2048.jpg",
+            "hash": "277b5fe7d06151eabbc613f73839060a012c9307bba76818e51a34b59bdf5f2c"
+        },
+        {
+            "guid": "0dfbd4104533b8244b83ebca22086d75",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_HongGildong_2048.jpg",
+            "hash": "61e0d9bef4f222f0244aad8263a5f8f9a5934c563c93bb8923ac252cc6f44283"
+        },
+        {
+            "guid": "6ae2dc88a519b9f49889c0d7d041b24a",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_HoundOfTheBaskervilles_2048.jpg",
+            "hash": "f74104976583a2dfc89be0e07fc61951f05e5a52644941c3007ed50941ad62db"
+        },
+        {
+            "guid": "0dc40912823c59440b4ff89dde53651d",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_HuckleberryFinn_2048.jpg",
+            "hash": "a20e39f18a8fd33454f07463d976bd0a8f6ccf47e3df1808c578d350c40dc912"
+        },
+        {
+            "guid": "6577355b37def4b4b83cfda6c5d64f7e",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_HunminjeongeumHaerye_2048.jpg",
+            "hash": "1124a9016898aedb9578ada9d42a2bb79c606dbbe63dbbe7418e6031cd4a1fa9"
+        },
+        {
+            "guid": "0678074182eb3e74b96ade6513a97cb2",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_InvisibleMan_2048.jpg",
+            "hash": "1b7058c5ca1576514e5cbfaba789e1166984bb9a757355bf5eed0251f0fe4830"
+        },
+        {
+            "guid": "efb5ee74615877343ab95c81d97cf8d5",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_JungleBook_2048.jpg",
+            "hash": "86b3c2770dd963d6378e65cea057ddf61de9b5ca272ba43eb8a2dafcfbeb36c1"
+        },
+        {
+            "guid": "25e45551e0906c04d81275215543a0e2",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_JustSoStories_2048.jpg",
+            "hash": "d28c898ebfc7f37cb194e8cd9bae70d3b2a3b4b6cb3dc8d42aaf38862341f6c8"
+        },
+        {
+            "guid": "6189a475ba3e006419a858d67ed0ff30",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_LittleWomen_2048.jpg",
+            "hash": "ba8cbdd2de9ec7451802ff48fa5ea743107e5c46d525304744d1aef129eae5be"
+        },
+        {
+            "guid": "679caa431217e6942a3aa5ffcfd706d9",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_MobyDick_2048.jpg",
+            "hash": "e86d23aa795b04e9e061fc5da01ca5f1215d58b1ba3f22b8dff9497aa36bd80e"
+        },
+        {
+            "guid": "44c10a615d0db5048b0241211f992aac",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_OpenPages_4096.jpg",
+            "hash": "22be351ac974281b835d363e952f6a6c0bbc4ea078598352cc2fcb9b4816e4ee"
+        },
+        {
+            "guid": "1cbe33449ab15334e920fbc87004b1ef",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_OriginOfSpecies_2048.jpg",
+            "hash": "0544f71487f958888f70f45fc60032ff23064d0ae25edae6512b89fa1af49521"
+        },
+        {
+            "guid": "13f61919f69526442aacb5ce7607e233",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_OzmaOfOz_2048.jpg",
+            "hash": "c86a5927fb710b4908b2b98c692a6e7d2e8cfd21cd6b76994519ecc62dd482bb"
+        },
+        {
+            "guid": "58de5475760232c48b55e847bcdbd022",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_PeterPanAndWendy_2048.jpg",
+            "hash": "8893d53e051309a4726f8e6393f9340f81e2477c902524399142d451fbcd88ef"
+        },
+        {
+            "guid": "48eaa7bc004cb5f4095a3deba786ae50",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_PictureOfDorianGray_2048.jpg",
+            "hash": "49ff50158aeda1de4f95e98249be46a0b250509f10cf03044cfe3d73c4b0b244"
+        },
+        {
+            "guid": "4df8a14edd7e28647bbd90f62158b146",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_Pinocchio_2048.jpg",
+            "hash": "6c6de0a6413240c06b52dc2a5e4f0bb003732d583168ad8682579b841b9c85eb"
+        },
+        {
+            "guid": "8ca338e89f82ded449827ebfacab9dbb",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_RedBadgeOfCourage_2048.jpg",
+            "hash": "cf91ad2c1df2a6dfd78c81f130de383084bd5319f1bfbe3bf1645d566e4ac654"
+        },
+        {
+            "guid": "8485c7d671f579c4288c935334157cc7",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_ReturnOfSherlockHolmes_2048.jpg",
+            "hash": "3199606223a421cc02bdfd32f6feb312ae36829b1423a0678879475752199243"
+        },
+        {
+            "guid": "0aaf6018cca0f7f40a6be5f4b6c85f85",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_RobinsonCrusoe_2048.jpg",
+            "hash": "04e62ad6a9becfe80e999544ddb30bc8f4fb624f1888dfba7ab4cafabfe7ea8f"
+        },
+        {
+            "guid": "07c7fe8a8b8f11247853455bff655710",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_SecretGarden_2048.jpg",
+            "hash": "1370f4ce5212144e03f6dde26db5a1f72080319b7316d3615a533296fb7b442d"
+        },
+        {
+            "guid": "48aa98c9ba467c642a7be12c8c45881d",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_SkyWindStarsPoetry_2048.jpg",
+            "hash": "02ebc0cc2cc44660cc9cf557b649a7b7c31b06c6eaa1833767c60cfb2479d54d"
+        },
+        {
+            "guid": "efe1ccf1960004a44bc4bb5d64e5c9b4",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_WarOfTheWorlds_2048.jpg",
+            "hash": "754c1468eed70297db92c64d0bf82decad02e4f5e6e8b58e7d95028dd59440bc"
+        },
+        {
+            "guid": "2ea05cecd663ee74085b3813338a30e4",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_TaleOfPeterRabbit_2048.jpg",
+            "hash": "fbbd683449ceccba78170fe4dcebb1c157522fbb6217305f37ac0da152f78d11"
+        },
+        {
+            "guid": "c2d79cc5507ecf048b6fa9144fde5a1c",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_TalesFromShakespeare_2048.jpg",
+            "hash": "920a0f0e2aa51334bfd302e136b9673128ac434db00b0d52bb509ab8bc4cabc7"
+        },
+        {
+            "guid": "0139667a3ef01e845a926ed45c168263",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_TimeMachine_2048.jpg",
+            "hash": "a6f033fcc42dcddeb5ae2547b9d160f5f0096ac95e397c72622c9456ad258dc1"
+        },
+        {
+            "guid": "330b6d4442913cf4394d114ad6d9d171",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_Ulysses_2048.jpg",
+            "hash": "dbc98ace139dc7ee24baee94c8c3a68e4b9936118b630e029fd43e2c316e795b"
+        },
+        {
+            "guid": "7a81b8fda37e20c43924c093be04d5de",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_Walden_2048.jpg",
+            "hash": "cd57ad56e2e821d59d27f84603451e5753dd130db54258fc04119f937160a6b2"
+        },
+        {
+            "guid": "cbb40f04e3d9a0d439178b22596f23e8",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_WaterBabies_2048.jpg",
+            "hash": "924e1434e802d13364d580aed760f178357743d89f4bda55a07c71a94d78b063"
+        },
+        {
+            "guid": "8a610b592de0cea4bb279ba95ddb6a2b",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_WindInTheWillows_2048.jpg",
+            "hash": "9f793cd8fcf426c2991491651e1043f831bdd7202c236a35a7fc866373b00ebf"
+        },
+        {
+            "guid": "2f7cf31852caab347a0795d493ecb167",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/book_covers/Book_WizardOfOz_2048.jpg",
+            "hash": "c1417c06f259c0ad503aa0e247121d23b720e7022d87bbd5640f57d679fc1e6e"
         }
     ]
 }
