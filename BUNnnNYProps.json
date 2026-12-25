@@ -74,9 +74,9 @@
         },
         {
             "id": "food-kitchen-drinks-01",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/food-kitchen-drinks-01-d0d617ea.jpg",
-            "sha256": "d0d617eadf0b92773cd7346b0585c74e0070fff26734b1000f918d2665613658",
-            "size": 92985,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-043645/food-kitchen-drinks-01-0218df66.jpg",
+            "sha256": "0218df6699978108bef7116611c324790e6b203489d44b581c2ab20c2a67383c",
+            "size": 93065,
             "columns": 8,
             "rows": 3,
             "cellPixels": 256
@@ -8532,11 +8532,11 @@
             "name": "Paper Coffee Cup",
             "category": "Food & Kitchen/Drinks",
             "tags": "kitchen, cup, glass, drink",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/cup-paper-coffee-1.0.0.unitypackage",
-            "sha256": "0cabd906959d61ad6e61bfcbfea1ac16a39542aebf1d8828823589f108f97a2c",
-            "size": 1855396,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-043645/cup-paper-coffee-1.0.1.unitypackage",
+            "sha256": "7dd1b5f09ca355ffc478b2c924e48f3f31b98661bf859f88bbb5ec64ffa198e0",
+            "size": 1875847,
             "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-paper-coffee",
             "prefab": "ef371a40b7a20d94a853be1fb9e3c4fd",
             "manifest": "d8201deda22bebf47a742aba66d5013c",
@@ -8562,7 +8562,7 @@
                 "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-paper-coffee/Materials/Sleeve.mat",
                 "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/cup-paper-coffee/cup-paper-coffee.prefab"
             ],
-            "content": "c909378d48d49f195828e9056967be27d5a4b7a731608db681547b16ab321302",
+            "content": "e40003ebd53efab0f698b0b27aa7186f560d34787b6ec1416ca5c023797b81fc",
             "parts": [
                 "Cup",
                 "Sleeve",
@@ -9037,11 +9037,11 @@
             "name": "Mug",
             "category": "Food & Kitchen/Drinks",
             "tags": "kitchen, cup, glass, drink",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-210928/mug-1.0.0.unitypackage",
-            "sha256": "9ca17a03c563798dfcbd7d305f4a1cef88926738f4fdb5c01b86042f615f034d",
-            "size": 268878,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-043645/mug-1.0.1.unitypackage",
+            "sha256": "cb9827bfdc39b3f71ea685c1ab57333467ab69b2a2c0919a9248bede477f7f4d",
+            "size": 299404,
             "folder": "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug",
             "prefab": "0cdfe3b525a25714592fb976fef66dc3",
             "manifest": "455386788d6a57443aaae149ee129e12",
@@ -9063,7 +9063,7 @@
                 "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug",
                 "Assets/BUNnnNY_Tool/Props/Food & Kitchen/Drinks/mug/Models"
             ],
-            "content": "0d3b89ec71e3294d3b42b8e8a6d977111ec3ff631a741fd4ebc126606b4f25f6",
+            "content": "8a2c5ca1e51e2a77b96e982cd2f9166cfe0ca823d3740b170469748e7a2a2bda",
             "parts": [
                 "Mug",
                 "Print"
