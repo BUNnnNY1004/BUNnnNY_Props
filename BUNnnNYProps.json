@@ -33,7 +33,8 @@
         "Ruins & Debris/Brick Ruins",
         "Ruins & Debris/Rebar & Scrap Metal",
         "Ruins & Debris/Timber & Finishes",
-        "Ruins & Debris/Collapsed Buildings"
+        "Ruins & Debris/Collapsed Buildings",
+        "Ruins & Debris/Ancient Ruins"
     ],
     "sheets": [
         {
@@ -367,6 +368,15 @@
             "size": 197637,
             "columns": 8,
             "rows": 5,
+            "cellPixels": 256
+        },
+        {
+            "id": "ruins-debris-ancient-ruins-01",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/ruins-debris-ancient-ruins-01-fcd33f46.jpg",
+            "sha256": "fcd33f461dcfbc7c36c125513f2267a87025c18d72288309ccab137e4efe9b70",
+            "size": 105844,
+            "columns": 8,
+            "rows": 3,
             "cellPixels": 256
         },
         {
@@ -71939,6 +71949,710 @@
             "sheet": "ruins-debris-collapsed-buildings-01",
             "cell": 11,
             "hidden": false
+        },
+        {
+            "id": "ashlar-wall-broken",
+            "name": "Broken Stone Block Wall",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/ashlar-wall-broken-1.0.0.unitypackage",
+            "sha256": "91832d852a59cd09561fa380e239b1995548a077e84023fb299f959b407f7a33",
+            "size": 3005449,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/ashlar-wall-broken",
+            "prefab": "9b9c255f5deddc04da63fbc18cd2fb1b",
+            "manifest": "5f25f30040a496a489bade2825805c5c",
+            "guids": [
+                "1b69a46731adddf4ba311d53e082ceb7",
+                "48026b7bd29d2a4428b43cbadc3aaeab",
+                "649da42783d0bac49b6cee0b366e8276",
+                "9b9c255f5deddc04da63fbc18cd2fb1b",
+                "bb28c3c8aba3eab43a6693841cf49533",
+                "f3888d993a5e25a4c8256a87949263f4",
+                "fbd671e5df63862458d1f8a8015acaee"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/ashlar-wall-broken/Materials/Broken_Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/ashlar-wall-broken/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/ashlar-wall-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/ashlar-wall-broken/ashlar-wall-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/ashlar-wall-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/ashlar-wall-broken/Materials/Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/ashlar-wall-broken/Models/ashlar-wall-broken.fbx"
+            ],
+            "content": "1d38891963c092a5c8b768fe847410d959c42c62b0f5be128ae0253f869901d9",
+            "parts": [
+                "Stone",
+                "Broken Stone"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 0,
+            "hidden": false
+        },
+        {
+            "id": "fieldstone-wall",
+            "name": "Tumbled Fieldstone Wall",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/fieldstone-wall-1.0.0.unitypackage",
+            "sha256": "8b84f8a804efef3c8b0f389dd15246a2015e8e9911b0b9ec6d9080357876ba56",
+            "size": 3394204,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/fieldstone-wall",
+            "prefab": "6aa20b0d872653341b5187ab4af33da5",
+            "manifest": "f1296cef22a08264ab77d40c0e3a47f8",
+            "guids": [
+                "074734070e1038c44a23aa7a49f56f24",
+                "153d910836682b743bbaec27bdaf9588",
+                "2d7868834f280854298f6b75087466a8",
+                "6aa20b0d872653341b5187ab4af33da5",
+                "db933cd0ca09680428d00c74831bb3a5",
+                "e03630d9b908c4940ac56983170bf103",
+                "e16bc610b31660a41a594cf7077959ae"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/fieldstone-wall/Materials/Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/fieldstone-wall/Materials/Broken_Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/fieldstone-wall/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/fieldstone-wall/fieldstone-wall.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/fieldstone-wall/Models/fieldstone-wall.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/fieldstone-wall/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/fieldstone-wall"
+            ],
+            "content": "d35aabab159797a1654777da037b55f2c5ee2013d488be0a51079d7c0d3b64f3",
+            "parts": [
+                "Stone",
+                "Broken Stone"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 1,
+            "hidden": false
+        },
+        {
+            "id": "gothic-window-ruin",
+            "name": "Ruined Pointed Window",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/gothic-window-ruin-1.0.0.unitypackage",
+            "sha256": "860f47eea28b29a57db04ad4d04846f242c0d7b6d8382207210163d292ebd0db",
+            "size": 3383063,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/gothic-window-ruin",
+            "prefab": "4cd9b81dcc7e5f544a98ff1193864d17",
+            "manifest": "ce64cffacef863a40b053b70054cd662",
+            "guids": [
+                "0601b41a85a7ca04e9ad8a937f8c1687",
+                "454c9117bc543364989c93a193702164",
+                "4cd9b81dcc7e5f544a98ff1193864d17",
+                "5731002b2005d1e47ae076ef5414605a",
+                "a1405616b2c86cb4a8ca1e681bcb3435",
+                "a9677e290cd0fe84a8ab0dcaa9263bfd",
+                "b5ec346e48e156c4bb7c1d574fa1dee8"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/gothic-window-ruin/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/gothic-window-ruin/Materials/Broken_Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/gothic-window-ruin/gothic-window-ruin.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/gothic-window-ruin/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/gothic-window-ruin/Materials/Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/gothic-window-ruin/Models/gothic-window-ruin.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/gothic-window-ruin"
+            ],
+            "content": "73580cf41bda3ed2480b8712925064d1fc5d4df400306d259fc82c9487e72307",
+            "parts": [
+                "Stone",
+                "Broken Stone"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 2,
+            "hidden": false
+        },
+        {
+            "id": "marble-capital",
+            "name": "Fallen Ionic Capital",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/marble-capital-1.0.0.unitypackage",
+            "sha256": "37b9a9656883ae90ab3e6b586257563b7d554255cdd57e52f71aa24b67e56550",
+            "size": 2244885,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-capital",
+            "prefab": "01af96023adae2348ab4ed5ddcefcdbc",
+            "manifest": "b0afdd433ec3fad43b71bc8a2e8e1719",
+            "guids": [
+                "01af96023adae2348ab4ed5ddcefcdbc",
+                "08bd10cb780177e45873a0d54c072469",
+                "29db0f324ed9cd243ae1cc2ae0d36aec",
+                "388f45d24940d814f9f6439499e39163",
+                "7c60b7f66b0bc3a4a96670a04d997dc4",
+                "9b69082be88f36340a2dfb1eb99f4d64",
+                "9b8c9a181ba6e3c4e8bc8dcf2704cc77"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-capital/marble-capital.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-capital/Models/marble-capital.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-capital/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-capital/Materials/Broken_Marble.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-capital/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-capital",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-capital/Materials/Marble.mat"
+            ],
+            "content": "77b8565285c10100342eecbd8ff2285be732cde9c89113e3083c1831f8f2c5dc",
+            "parts": [
+                "Marble",
+                "Broken Marble"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 3,
+            "hidden": false
+        },
+        {
+            "id": "marble-colonnade",
+            "name": "Ruined Colonnade",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/marble-colonnade-1.0.0.unitypackage",
+            "sha256": "d796d45ba2042315c614fbd3a1df379d0d9e9f36d52ca449029e20a684917232",
+            "size": 4532951,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-colonnade",
+            "prefab": "6f340de8f0d09bd44b6cfce5b7857259",
+            "manifest": "eed8d9b1b024eaa49b490299ca07fd0d",
+            "guids": [
+                "0f410104499d32c4aa315858f02ae6ba",
+                "4196552087399e746a1166aca65d51e8",
+                "5a4ccab091cc12047ba92a573344f1f3",
+                "61a408df9e8b56c418873398142edb7e",
+                "6f340de8f0d09bd44b6cfce5b7857259",
+                "711dd2a206c376141b0a61ec3c0bf7d7",
+                "b604648c5fef5c74fb46e129a23a4ec6",
+                "dd068b0290ef6d44a84023001e6ee7a3",
+                "e0bdbb021ef7b1c43868d08dccff10e0"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-colonnade",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-colonnade/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-colonnade/Materials/Broken_Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-colonnade/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-colonnade/marble-colonnade.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-colonnade/Materials/Broken_Marble.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-colonnade/Materials/Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-colonnade/Models/marble-colonnade.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-colonnade/Materials/Marble.mat"
+            ],
+            "content": "4403d07439eb8f61e6ef12f7e39e3a4105948de4ce888a44395a88c1a4aff54c",
+            "parts": [
+                "Stone",
+                "Broken Stone",
+                "Marble",
+                "Broken Marble"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 4,
+            "hidden": false
+        },
+        {
+            "id": "marble-column",
+            "name": "Weathered Marble Column",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/marble-column-1.0.0.unitypackage",
+            "sha256": "8891baf29e4e62be46676187b0c25a1939a4007ae823fed46509743ae4a0379d",
+            "size": 3821160,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column",
+            "prefab": "4b7cc3fa313376340bb02e8769a86581",
+            "manifest": "3479d0b481313a54eb991bc7865f25a7",
+            "guids": [
+                "0b81087c0c6be0444a8a6c2d5572ff36",
+                "23671bffbba4df544ac3c91c7811bf49",
+                "3298b6197107311448172ec439a95f1b",
+                "4b7cc3fa313376340bb02e8769a86581",
+                "599cf42cd589ce74aa155d6e987b279c",
+                "5c5b5142cf024794db42eab2ad0f43e6",
+                "6dac315d65b67c54982d16bdbf99d844",
+                "c99f3cc0252c62a4b82ddf598b7ad004",
+                "fc48901dd7e3b0247be97feb36f7890e"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column/Materials/Marble.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column/Models/marble-column.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column/marble-column.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column/Materials/Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column/Materials/Broken_Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column/Materials/Broken_Marble.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column/Models"
+            ],
+            "content": "6c114be87bfaf08d7143dfd91155403ef4135f42b09da6e274812eb5ea0f4fac",
+            "parts": [
+                "Stone",
+                "Broken Stone",
+                "Marble",
+                "Broken Marble"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 5,
+            "hidden": false
+        },
+        {
+            "id": "marble-column-broken",
+            "name": "Broken Marble Column",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/marble-column-broken-1.0.0.unitypackage",
+            "sha256": "2658b37375cacfbd2830933139bb9a0036e9f33ba44bcbecfa274c8057810e10",
+            "size": 3700581,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column-broken",
+            "prefab": "e690b5deec0f39945a59badda96e2620",
+            "manifest": "45e11aaf0268a5546aea55e68ab8607a",
+            "guids": [
+                "3ffa5316f03a7894ea03cfbbef2eaeb9",
+                "5297e2ed39455f746a8e369a03498ffa",
+                "7443cde6ed5542c4ea469338b2468a3f",
+                "7a2d2d8ece034eb4faa5e79be448df4b",
+                "9af36ca8579d09e498a0db74c86d44a1",
+                "ab7c3fc01012c71478dddd56c5f9e115",
+                "c250babea4757054ba132663cf81d565",
+                "e690b5deec0f39945a59badda96e2620",
+                "e6c65d0195861d842bc486479366dc04"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column-broken/Models/marble-column-broken.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column-broken/Materials/Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column-broken/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column-broken/Materials/Broken_Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column-broken/Materials/Broken_Marble.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column-broken/marble-column-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-column-broken/Materials/Marble.mat"
+            ],
+            "content": "d304ce9cc2a18d65748cc732f8f44c0dc09482838d97fbe59a494d55f396b49e",
+            "parts": [
+                "Stone",
+                "Broken Stone",
+                "Marble",
+                "Broken Marble"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 6,
+            "hidden": false
+        },
+        {
+            "id": "marble-drums",
+            "name": "Fallen Column Drums",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/marble-drums-1.0.0.unitypackage",
+            "sha256": "476996fadc5ca696172c5d97e9bf6dda6113d7008225838b396f538211c00489",
+            "size": 2296568,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-drums",
+            "prefab": "68e52d0513d7bb343bb7243ca7cb5600",
+            "manifest": "f9f351c31ebc5134584f3bdefdb31653",
+            "guids": [
+                "28efce9e2dfe33f4da3c401fed88069d",
+                "2b9058805a2ab23499f0cd116b10c20f",
+                "4159a394e56f9394e8534a0aa096ef7d",
+                "68e52d0513d7bb343bb7243ca7cb5600",
+                "969f245697bbe6f45a27ad6a6adaa37b",
+                "d67b6d583ab3f3c43bce57365ab9217d",
+                "efa321c5153fd8b48a0637ed5acc9f78"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-drums",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-drums/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-drums/Models/marble-drums.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-drums/marble-drums.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-drums/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-drums/Materials/Marble.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/marble-drums/Materials/Broken_Marble.mat"
+            ],
+            "content": "50eb5ebc8b218ecf1384fd2518a910f534fa08647e5b90dd4909aaa902d257ec",
+            "parts": [
+                "Marble",
+                "Broken Marble"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 7,
+            "hidden": false
+        },
+        {
+            "id": "obelisk-broken",
+            "name": "Broken Obelisk",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/obelisk-broken-1.0.0.unitypackage",
+            "sha256": "cc31d19f508513650f4ca56da5442f0c8521d6911b2dd2c10e0fc64df607c0fc",
+            "size": 2925080,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/obelisk-broken",
+            "prefab": "4441a08916306cf4f9852705ed2cb267",
+            "manifest": "67997cd4a00790d43b96edc6ffb2fb77",
+            "guids": [
+                "086789fbc64a377489f5a271b359433e",
+                "41ea39619bd81754bb64bad8029eba87",
+                "4441a08916306cf4f9852705ed2cb267",
+                "6e3c0418ab325cb44a10e64b6f995aa5",
+                "8d97a83ebda502544b648df9021c75a7",
+                "a6ef5f8869e202348bcfa4db50fb4950",
+                "fe4ee08d330411d458f66a8348a51a68"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/obelisk-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/obelisk-broken/Materials/Broken_Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/obelisk-broken/obelisk-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/obelisk-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/obelisk-broken/Models/obelisk-broken.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/obelisk-broken/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/obelisk-broken/Materials/Stone.mat"
+            ],
+            "content": "763c171e7599fcb93c6c94a1fe98ab42afaa3f27450d91eb71f44501a6a6ffec",
+            "parts": [
+                "Stone",
+                "Broken Stone"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 8,
+            "hidden": false
+        },
+        {
+            "id": "paving-broken",
+            "name": "Broken Stone Paving",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/paving-broken-1.0.0.unitypackage",
+            "sha256": "de28c38033d71e22bc6e62b6e275a0b45fde7e5a4ab04283d957bf1580aa4dd6",
+            "size": 4963368,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/paving-broken",
+            "prefab": "d2b88124eae780f4794f3af9b5b49263",
+            "manifest": "6678a3ad7f384594cb0159f6246c3b09",
+            "guids": [
+                "237b17d5d07380444aea55bc47902525",
+                "4f77e80dc8b5a8147939f4f1babccbfc",
+                "6fc85f66cc3559a499281c6262eb6fe6",
+                "80afd3e65bf6e224fb0a5d7090e08433",
+                "96d6b26cfb0077743bd98ee05ba3a2fd",
+                "d2b88124eae780f4794f3af9b5b49263",
+                "e54767f8b8ed9fb43b53eddfd4304904",
+                "ec77d42f20cbd1245900ab049ceecd55"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/paving-broken/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/paving-broken/Materials/Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/paving-broken/Models/paving-broken.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/paving-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/paving-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/paving-broken/paving-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/paving-broken/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/paving-broken/Materials/Broken_Stone.mat"
+            ],
+            "content": "8d9f4c11614cbb18410cd47d96adf30b976e0cb5308ad4d870f5b9d118b7381c",
+            "parts": [
+                "Dust",
+                "Stone",
+                "Broken Stone"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 9,
+            "hidden": false
+        },
+        {
+            "id": "pediment-fragment",
+            "name": "Fallen Pediment Fragment",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/pediment-fragment-1.0.0.unitypackage",
+            "sha256": "97d9626a70ed58f1710681df90d24cac05bd67c9b35382c70a32e94e87a713a2",
+            "size": 2213494,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/pediment-fragment",
+            "prefab": "19cddab2bd2a955409bf8c4169a83e0f",
+            "manifest": "f4bb400b492bb8e489b663543a1beac9",
+            "guids": [
+                "19cddab2bd2a955409bf8c4169a83e0f",
+                "1c45bbba238552d4388bc11965c8a4ab",
+                "429dfb6f13726b841967830bf7095ced",
+                "5c1f1412741650f4a931ff162560ecd3",
+                "9f852321bada27542aeec41aa1825999",
+                "a4da7a74616f1124ab9ecc0b8b17195e",
+                "f743d8e0de769364da8a4ebe6c993893"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/pediment-fragment/pediment-fragment.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/pediment-fragment/Materials/Marble.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/pediment-fragment/Materials/Broken_Marble.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/pediment-fragment/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/pediment-fragment/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/pediment-fragment",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/pediment-fragment/Models/pediment-fragment.fbx"
+            ],
+            "content": "c658710aeccd5325c67a43da9f620136ab5fd6ee5bd1d0dd995f7d1f19a84bc1",
+            "parts": [
+                "Marble",
+                "Broken Marble"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 10,
+            "hidden": false
+        },
+        {
+            "id": "round-tower-ruin",
+            "name": "Ruined Round Tower",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/round-tower-ruin-1.0.0.unitypackage",
+            "sha256": "ee8caa3d6e2caf9a09f0c0429e0b59f0d68a54a0014434c4ccf019171f57234a",
+            "size": 3344606,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/round-tower-ruin",
+            "prefab": "519e9b53fbd74d04c8e34462bac6ff5f",
+            "manifest": "04feccfe6dc964c4bacedbb85ede30a3",
+            "guids": [
+                "15df735d8a9df87439e66cf9b3ad21d1",
+                "1e875bf587b1e47479d17a1218c0c935",
+                "519e9b53fbd74d04c8e34462bac6ff5f",
+                "63efcb51c8987454496ea39de9093de6",
+                "7702f2440f4225f4f9dcb6b4d1574653",
+                "80faea1271a286d4e9c3f81071ec1aa1",
+                "98454079d8607c44eaecd1b32de49af3"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/round-tower-ruin/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/round-tower-ruin/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/round-tower-ruin/round-tower-ruin.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/round-tower-ruin",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/round-tower-ruin/Materials/Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/round-tower-ruin/Models/round-tower-ruin.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/round-tower-ruin/Materials/Broken_Stone.mat"
+            ],
+            "content": "e3f3b465b145d173f6a1ad505cc020eceb6af191242c7087b5eeaab555359cc9",
+            "parts": [
+                "Stone",
+                "Broken Stone"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 11,
+            "hidden": false
+        },
+        {
+            "id": "stone-arch-broken",
+            "name": "Broken Stone Arch",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/stone-arch-broken-1.0.0.unitypackage",
+            "sha256": "c5217825774c82c2ccb60c58fbf9c90ef9f75174c276d322f4b21366a9928455",
+            "size": 3153478,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-arch-broken",
+            "prefab": "4d580255092f934469c40ce9aaf06292",
+            "manifest": "90a7979587e1aea4ea0745fb63850fdc",
+            "guids": [
+                "01fca372de19040408616b658ac02586",
+                "34c5902cff5a4694ea7ea1d3bf628c37",
+                "4d580255092f934469c40ce9aaf06292",
+                "74e25936d8cdc7145b357acff89a71de",
+                "c3251be0abaaa5048b72145bd10c2584",
+                "d518d878be4ce9c4c82afa4146f68a96",
+                "dc7d80183d6c084498487070df4a0a3e"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-arch-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-arch-broken/Materials/Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-arch-broken/stone-arch-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-arch-broken/Materials/Broken_Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-arch-broken/Models/stone-arch-broken.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-arch-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-arch-broken/Models"
+            ],
+            "content": "6845e092f910418d95a151263201f3dc2a7c455e3a5eeed61caca2ea7a963359",
+            "parts": [
+                "Stone",
+                "Broken Stone"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 12,
+            "hidden": false
+        },
+        {
+            "id": "stone-blocks-pile",
+            "name": "Pile of Hewn Stones",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/stone-blocks-pile-1.0.0.unitypackage",
+            "sha256": "abec08b4f414f9f65066578690106c92ad3ef4309a206de030df6a4fa2207426",
+            "size": 4873190,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-blocks-pile",
+            "prefab": "d09de474e5179934ba3e486ecddc9971",
+            "manifest": "1ddd38c0396ebc947b9a931c0fa851fe",
+            "guids": [
+                "06a3775cac118b14d9b8874c44d5329f",
+                "074e74317bebab24d9612d0ef854cfa0",
+                "07f1038db315ec947b7f1985331901fe",
+                "3bfc4818f59e3d24eabb1305c15aa83a",
+                "d09de474e5179934ba3e486ecddc9971",
+                "d49ca5c136085b04794bfcce666b21fa",
+                "f3ef22facfb9fe64ab423dc35a566c19",
+                "f6d8484485cf11b46a4f2e8980e3b262"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-blocks-pile/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-blocks-pile/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-blocks-pile",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-blocks-pile/Materials/Broken_Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-blocks-pile/stone-blocks-pile.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-blocks-pile/Models/stone-blocks-pile.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-blocks-pile/Materials/Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-blocks-pile/Models"
+            ],
+            "content": "583c1369404da0f1be16afc8c1c7f24908c723e6875563a1f9ee443520a3e762",
+            "parts": [
+                "Dust",
+                "Stone",
+                "Broken Stone"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 13,
+            "hidden": false
+        },
+        {
+            "id": "stone-doorway",
+            "name": "Standing Stone Doorway",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/stone-doorway-1.0.0.unitypackage",
+            "sha256": "e2763bf1ef8df01c97438f2f0eed0eda390cddb3265cbcb433afe0708af42a5a",
+            "size": 2972212,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-doorway",
+            "prefab": "aa0c40bbc6539814f8c842fa78efe88e",
+            "manifest": "3d368b7b1a004ba41a18de68501916b2",
+            "guids": [
+                "196a2b653450ef749a25ab67d9223b63",
+                "19ffb1ddecd8f8e498370a351ae2a309",
+                "5d0b97a396dcdc145afe7d5d3c6a974d",
+                "630f6d557b44aff4aa25a49ea78b802c",
+                "692ebff3eae0d62449c34761db9ff718",
+                "aa0c40bbc6539814f8c842fa78efe88e",
+                "bd6f6e202fcab214ba728cc78bef1c8e"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-doorway",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-doorway/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-doorway/Models/stone-doorway.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-doorway/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-doorway/Materials/Broken_Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-doorway/stone-doorway.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-doorway/Materials/Stone.mat"
+            ],
+            "content": "9945dcca8d85dca2dfee59686e62a2fcd48ae8e800f9667b82e9680672f34b33",
+            "parts": [
+                "Stone",
+                "Broken Stone"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 14,
+            "hidden": false
+        },
+        {
+            "id": "stone-stele-broken",
+            "name": "Broken Stone Tablet",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/stone-stele-broken-1.0.0.unitypackage",
+            "sha256": "09516218de29d1b2eb61d40ac067a122d0b024eb93cedf8ba92198f8d54227f7",
+            "size": 2861561,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-stele-broken",
+            "prefab": "558cc128d6d4f7543b71d4cb06f30227",
+            "manifest": "60559bf27337f0942bfbd6388496c179",
+            "guids": [
+                "3693ce0188d8bb5498de2947a38b346e",
+                "45861ebd53fbf7b4cb2ed06e7781abae",
+                "558cc128d6d4f7543b71d4cb06f30227",
+                "6d7c73d6fe096d64e8e9d187b4f6a957",
+                "ad078de57649f7b41aa4488f1e8001a1",
+                "b09f78a6b52f90547a82ff9ea70c4a7a",
+                "cdada1d296d115f499796da5e558369f"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-stele-broken/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-stele-broken/Materials/Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-stele-broken/stone-stele-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-stele-broken/Materials/Broken_Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-stele-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-stele-broken/Models/stone-stele-broken.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-stele-broken"
+            ],
+            "content": "4f6c531ea7ff08f35a977505c6fa11bd4bcb5a46fc33791e4c714f0dafccaf0c",
+            "parts": [
+                "Stone",
+                "Broken Stone"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 15,
+            "hidden": false
+        },
+        {
+            "id": "stone-steps-broken",
+            "name": "Broken Stone Steps",
+            "category": "Ruins & Debris/Ancient Ruins",
+            "tags": "ruin, ancient, temple, stone, marble",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110614/stone-steps-broken-1.0.0.unitypackage",
+            "sha256": "374761a9e6ffa2cf8a45f3358681bf5195eaa62527196e1180fadd7e8d864d9e",
+            "size": 3090164,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-steps-broken",
+            "prefab": "629203fe9667fd24a81d85eec390a967",
+            "manifest": "04bd6e1a16591e54684bce0deb0987bc",
+            "guids": [
+                "1515f1768cf2b154a9b5b82f88139aec",
+                "5fd0e112b165d8845be1419f0f530195",
+                "629203fe9667fd24a81d85eec390a967",
+                "79574e2840fb2c24da892f6176cd8a67",
+                "8009acad955c12c4cb892b1cc4fee83f",
+                "880b465b716d1d14fa61b3bb6e765f10",
+                "a8999f88f079cf145a059d0f6747e103"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-steps-broken/Materials/Broken_Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-steps-broken/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-steps-broken/stone-steps-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-steps-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-steps-broken/Materials/Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-steps-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Ancient Ruins/stone-steps-broken/Models/stone-steps-broken.fbx"
+            ],
+            "content": "65ae09b5cf7efcbee48457927018ecc9df0d9dc00ba7ee20ade48b72311d9038",
+            "parts": [
+                "Stone",
+                "Broken Stone"
+            ],
+            "sheet": "ruins-debris-ancient-ruins-01",
+            "cell": 16,
+            "hidden": false
         }
     ],
     "shared": [
@@ -73671,6 +74385,16 @@
             "guid": "39c3b6aaff4cfe24f937d7c1cf106f3b",
             "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Char_Normal.jpg",
             "hash": "818e39a50be932bd8fedf4c5fb87260ab7cc493967517d13f70c3d3386298235"
+        },
+        {
+            "guid": "39849c4ccadadb640abd007e059092de",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Marble_Color.jpg",
+            "hash": "e0504f5c86c7cba0f8315365c90295203725400913edb2af707b91570efde1f1"
+        },
+        {
+            "guid": "91ef5cf13ebe0e24f8b728eb742bafac",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Marble_Normal.jpg",
+            "hash": "4e9c79038e62a003e50a5880cd59f9a6f3adccf63b9daf4adc2d1e97a59b41bf"
         }
     ]
 }
