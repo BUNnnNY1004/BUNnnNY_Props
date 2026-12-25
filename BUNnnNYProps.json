@@ -30,7 +30,8 @@
         "Office & Stationery/Stationery & Supplies",
         "Ruins & Debris/Rubble",
         "Ruins & Debris/Concrete Ruins",
-        "Ruins & Debris/Brick Ruins"
+        "Ruins & Debris/Brick Ruins",
+        "Ruins & Debris/Rebar & Scrap Metal"
     ],
     "sheets": [
         {
@@ -382,6 +383,15 @@
             "size": 227848,
             "columns": 8,
             "rows": 6,
+            "cellPixels": 256
+        },
+        {
+            "id": "ruins-debris-rebar-scrap-metal-01",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/ruins-debris-rebar-scrap-metal-01-a49b7c25.jpg",
+            "sha256": "a49b7c25e6f8d2e492119e4a47b8649e5d871dbd0878a19453de9479bc4483be",
+            "size": 133169,
+            "columns": 8,
+            "rows": 4,
             "cellPixels": 256
         },
         {
@@ -69565,6 +69575,1223 @@
             "sheet": "ruins-debris-brick-ruins-01",
             "cell": 16,
             "hidden": false
+        },
+        {
+            "id": "cables-torn",
+            "name": "Torn Cables and Conduit",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/cables-torn-1.0.0.unitypackage",
+            "sha256": "63f9cd49cc923e3c7160c50552a1076b3fc1a84eac509ce80f62f09814df5bdc",
+            "size": 1663062,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/cables-torn",
+            "prefab": "e4b80708f5f8045418413191ead50ba2",
+            "manifest": "ca7b67f8008bd8a40b0734d8d7eade99",
+            "guids": [
+                "0d30b84137a56e94f8081cad6e8f1da8",
+                "3f845b7f259dd3e40bdb4fcdb139ca63",
+                "6dfffbf115ee10b46a0464fcf173e140",
+                "6f22e676784193c4aabcb07c34a6c5cf",
+                "7ec128e00c8287840a016286b64294fe",
+                "c149afe8d48872940a111c0f377b92f7",
+                "e4b80708f5f8045418413191ead50ba2"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/cables-torn/Models/cables-torn.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/cables-torn",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/cables-torn/Materials/Rubber.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/cables-torn/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/cables-torn/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/cables-torn/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/cables-torn/cables-torn.prefab"
+            ],
+            "content": "6418ac922cbcdf3228e54071840929033122afafee308954f95f96e549cabe0f",
+            "parts": [
+                "Rubber",
+                "Rusty Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 0,
+            "hidden": false
+        },
+        {
+            "id": "corrugated-sheet",
+            "name": "Torn Corrugated Sheets",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/corrugated-sheet-1.0.0.unitypackage",
+            "sha256": "b78caa6045db54d24ddfafd3423c0852616ff3d973db52e7d0aa4a38c4b860f9",
+            "size": 2145160,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/corrugated-sheet",
+            "prefab": "9a41c206ad3218046a4286765e89a99c",
+            "manifest": "2ff3bc5719d5b604cadd41634592a940",
+            "guids": [
+                "77bd034e6c82a5641ba91e0e5b77cf6d",
+                "79cc7db9d5442b34bacc648dee58d8d1",
+                "7d08b3b470b3c674aa31439aa2954057",
+                "962d94286f905c74bba9dd3fc0951bd5",
+                "9a41c206ad3218046a4286765e89a99c",
+                "dbb4ecea519b0b64eb6b62648a28d52b",
+                "f1a54866711a61245b4fe018923aceaa"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/corrugated-sheet/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/corrugated-sheet/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/corrugated-sheet/Materials/Painted_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/corrugated-sheet",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/corrugated-sheet/corrugated-sheet.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/corrugated-sheet/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/corrugated-sheet/Models/corrugated-sheet.fbx"
+            ],
+            "content": "7d26fb543c8fafcef579530a74ef23fedd7cdd09da58cff0c261b3082a126805",
+            "parts": [
+                "Rusty Steel",
+                "Painted Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 1,
+            "hidden": false
+        },
+        {
+            "id": "duct-crushed",
+            "name": "Crushed Air Duct",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/duct-crushed-1.0.0.unitypackage",
+            "sha256": "8e7c508cc7d1d5a13a542ab399818e07b584330127d5371b3a4a83af7c5fb905",
+            "size": 664374,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/duct-crushed",
+            "prefab": "3a2c06e10d1beec49b54c8c17b4e7cdf",
+            "manifest": "6e3aff252c5f10c4ba8dc8772140fe48",
+            "guids": [
+                "36ed8e1b685381c41a83fbb06bc4a34c",
+                "3a2c06e10d1beec49b54c8c17b4e7cdf",
+                "3ab4ac14ac5903d41a883b57c3783905",
+                "542d5f7e4f8e14348aecb2a9eede60d0",
+                "c76dee3db18e22347b29db5b02739f10",
+                "e101909d87c0066499611011d69b11a2"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/duct-crushed/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/duct-crushed/duct-crushed.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/duct-crushed",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/duct-crushed/Models/duct-crushed.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/duct-crushed/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/duct-crushed/Materials/Painted_Steel.mat"
+            ],
+            "content": "e2a4565416076ccef0b9873f269f8f37ef41d65a46b5eceb11d40ecf1d047ab0",
+            "parts": [
+                "Painted Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 2,
+            "hidden": false
+        },
+        {
+            "id": "h-beam-bent",
+            "name": "Bent Steel Beam",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/h-beam-bent-1.0.0.unitypackage",
+            "sha256": "63f37737cbc3f749ab8623c017d6152bf431e95aa0ac0eaaaeac0e2436ecf606",
+            "size": 1467207,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-bent",
+            "prefab": "d187d6c6e025c8f4b96a212e27234377",
+            "manifest": "2458be635486a874aa9962e9dc0c19d2",
+            "guids": [
+                "1194f5577de2c074e9053bcf8dae1316",
+                "bcfd1c5e824f109418abc580f6e849bd",
+                "d187d6c6e025c8f4b96a212e27234377",
+                "dd973f149a65c8441a3ae43dcf16507c",
+                "e84eae225d196ae409020fa1074a81b8",
+                "ee0d7db4d1288e0408b5d241566e9045"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-bent/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-bent",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-bent/h-beam-bent.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-bent/Models/h-beam-bent.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-bent/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-bent/Materials"
+            ],
+            "content": "2ee1d11790ce7cea036f0b26cdb7c523716f8abac7dc684c4955657db1545768",
+            "parts": [
+                "Rusty Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 3,
+            "hidden": false
+        },
+        {
+            "id": "h-beam-pile",
+            "name": "Pile of Steel Beams",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/h-beam-pile-1.0.0.unitypackage",
+            "sha256": "f5f78d5da0b55fda9d69a9d6ad8114a9292d55d4551e3cec48d976a7eeb44553",
+            "size": 1527272,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-pile",
+            "prefab": "8538779aeca742342a3fe56dd0addf06",
+            "manifest": "d05d998c6d4245c4888263cd2e81090b",
+            "guids": [
+                "64706afbc470a5f4f9869769e3cffd02",
+                "6e67120ed47dd4845a1bb75e70ca3198",
+                "72e16209d537bc942a908cbe3f0b7c0b",
+                "8538779aeca742342a3fe56dd0addf06",
+                "e3794f64ab540ca4b98bcc9fa344e33d",
+                "e6d987e439e8af8448ad22cdb551ed25"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-pile/Models/h-beam-pile.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-pile/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-pile/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-pile/h-beam-pile.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-pile",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-pile/Materials"
+            ],
+            "content": "cf88dc2c1ae756e1b5111a2c98595e26b3391e169eb4e83e11bf64cb4e359b44",
+            "parts": [
+                "Rusty Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 4,
+            "hidden": false
+        },
+        {
+            "id": "h-beam-torn",
+            "name": "Torn Steel Beam End",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/h-beam-torn-1.0.0.unitypackage",
+            "sha256": "c427f18f91f1a0ca930554a381513618c5ac62fda9a3e681cdaa300dfb41b40d",
+            "size": 1465615,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-torn",
+            "prefab": "e2d33ee4174007c4f903b458063c04fb",
+            "manifest": "a4f850430188e29419d87acf9810fdb0",
+            "guids": [
+                "318d034d55aad8547ad425c18c8b43f7",
+                "41bbbe53ff8232240a4f16352bb4df54",
+                "a0c38ff535e4f46469b2db8565f42cdc",
+                "a94f621504596984faf2026028c1f187",
+                "bbc6440f568b9604c955b8a7b990b9a1",
+                "e2d33ee4174007c4f903b458063c04fb"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-torn/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-torn/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-torn",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-torn/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-torn/Models/h-beam-torn.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-torn/h-beam-torn.prefab"
+            ],
+            "content": "9ac5f968dcdb5f55cac9c237f329d95fac9022fdeb6e1bf53a6aa328a85b6b25",
+            "parts": [
+                "Rusty Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 5,
+            "hidden": false
+        },
+        {
+            "id": "h-beam-twisted",
+            "name": "Twisted Steel Beam",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/h-beam-twisted-1.0.0.unitypackage",
+            "sha256": "b906a0be579613bfccb2a71a9d41fc9ba7acd046c57e9dd3f7b6f8ddd3d39cd0",
+            "size": 1478279,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-twisted",
+            "prefab": "b5e03312076842944a383b9418020d53",
+            "manifest": "98ee5ea5c66be2945bc99af29f47cb55",
+            "guids": [
+                "3ee84b3841383a44d808e6646424b436",
+                "48bfe92e192c0b3489565f10420df550",
+                "72bfe59cc2179c24685f6859343d2ebd",
+                "b5e03312076842944a383b9418020d53",
+                "d53aede40492c024eb5ac70c30f893a4",
+                "db2740f1245cf684d90fe71ad4db72c0"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-twisted/Models/h-beam-twisted.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-twisted",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-twisted/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-twisted/h-beam-twisted.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-twisted/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/h-beam-twisted/Materials"
+            ],
+            "content": "b72c36287c1d423093b62743ab17e33baaad8a568d5a6dbc7879be549b8e203b",
+            "parts": [
+                "Rusty Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 6,
+            "hidden": false
+        },
+        {
+            "id": "pipes-broken",
+            "name": "Broken Pipes",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/pipes-broken-1.0.0.unitypackage",
+            "sha256": "aa064a34409b877a3749851ea39c062c67677cf81f42cca0d67580dc2468d60d",
+            "size": 1515847,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/pipes-broken",
+            "prefab": "eb08e22263a4913418f4bd1bd8c12beb",
+            "manifest": "5873cb43ee12da24fa9c88c98f322291",
+            "guids": [
+                "06157d3dea011e441b7d5b8e78acb6c0",
+                "9b2e11196dad86a4baf04f382c80a268",
+                "9ce571aa7df761c4e90ff7774b484126",
+                "b2aa5dc1b4e434e43b0ff94aa985c0e8",
+                "eb08e22263a4913418f4bd1bd8c12beb",
+                "f01bc3b3ad75ab542a8795303f9ed136"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/pipes-broken/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/pipes-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/pipes-broken/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/pipes-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/pipes-broken/pipes-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/pipes-broken/Models/pipes-broken.fbx"
+            ],
+            "content": "c5aef34602e205cba706d41059f84676ecba8cce3a0c576ead597f224b9a5d91",
+            "parts": [
+                "Rusty Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 7,
+            "hidden": false
+        },
+        {
+            "id": "railing-bent",
+            "name": "Bent Railing",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/railing-bent-1.0.0.unitypackage",
+            "sha256": "85edc8d877abe3bf48268702ff8d8af7a0f053dc5ae9086460d97ee50192cc49",
+            "size": 632386,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/railing-bent",
+            "prefab": "fad5e730cba907b4abc5ffffff1c64ec",
+            "manifest": "cd9beae91d376d34f9940705d7021dae",
+            "guids": [
+                "034f2b62e758b664187f95f8198a1e13",
+                "2ea0aa5916a59224ebf3830cc06e0b1b",
+                "7367fbb68274c564dbeefb06b3a384e1",
+                "78dbfeed888fb9647a7f67990d5ca1ec",
+                "b9c5cb57401e8064abfe115ba2f5ddc8",
+                "fad5e730cba907b4abc5ffffff1c64ec"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/railing-bent/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/railing-bent",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/railing-bent/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/railing-bent/Models/railing-bent.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/railing-bent/Materials/Painted_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/railing-bent/railing-bent.prefab"
+            ],
+            "content": "9637a3a584d8ca5116d1fa73b0db80a25eb3ba6ab196bc8cfb4fe8ef7e15265c",
+            "parts": [
+                "Painted Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 8,
+            "hidden": false
+        },
+        {
+            "id": "rebar-bent",
+            "name": "Bent Rebar",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, rebar, steel, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/rebar-bent-1.0.0.unitypackage",
+            "sha256": "86f352ce66ed0224fb1dc5b417adb4008ad6f64a99d82dd17bf8a802fe9de81b",
+            "size": 737557,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-bent",
+            "prefab": "fb85fcf854bde984e8466b42154aecbf",
+            "manifest": "14cc91b1b63afea4ebd00743e1ef6de5",
+            "guids": [
+                "0e280a0ffd97fce418bbd402f96ea42c",
+                "37194a349a987d447b56ab8962b963e6",
+                "f758a8d1c2940c445a9a114f6d11c67a",
+                "f847c32f741e0a344b17b31d957619b1",
+                "fb85fcf854bde984e8466b42154aecbf",
+                "fdcdc6105c3040540bd2044f22514576"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-bent/Models/rebar-bent.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-bent/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-bent",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-bent/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-bent/rebar-bent.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-bent/Materials/Rebar.mat"
+            ],
+            "content": "55e2bfa1b4751c0a56d9ffd25b452025c35d0e2e78677374d48cd05af502a693",
+            "parts": [
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 9,
+            "hidden": false
+        },
+        {
+            "id": "rebar-bundle",
+            "name": "Rebar Bundle",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, rebar, steel, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/rebar-bundle-1.0.0.unitypackage",
+            "sha256": "54239838af01e3f052f7530d6ef3a75b87f7b35b83f934a159e5b23ec95a2d2f",
+            "size": 730008,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-bundle",
+            "prefab": "f05960fb86667274ab796b99448cf17c",
+            "manifest": "035de0c4a74829f429bbd38dda3d3edd",
+            "guids": [
+                "07ffd1d1961266741958a0801018f38b",
+                "193c7f0aaa6bef644bb86d3e2f98a4f3",
+                "6bb6bab33e23bf54f8c46d740127090d",
+                "d7df602a7840f8d419cb6df67f373def",
+                "f05960fb86667274ab796b99448cf17c",
+                "fb02bf8b9d9b53742bb7e537dbbff89d"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-bundle/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-bundle/Models/rebar-bundle.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-bundle",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-bundle/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-bundle/rebar-bundle.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-bundle/Models"
+            ],
+            "content": "f859d3f1db4a35a0cd5198407298b028a41bf46fdf23c110338917e9bc2df82f",
+            "parts": [
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 10,
+            "hidden": false
+        },
+        {
+            "id": "rebar-cage-bent",
+            "name": "Bent Column Cage",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, rebar, steel, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/rebar-cage-bent-1.0.0.unitypackage",
+            "sha256": "8e5910c350271c22f6932aeb42bf388392d263e700734b1e37e032c0b032af0d",
+            "size": 795154,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-bent",
+            "prefab": "4983f8fe19487f44f87d791e0ff040c2",
+            "manifest": "49545ac3909d3de4d8471a00e3e0b6ae",
+            "guids": [
+                "3c67fdb648c6a9042804f3255f14e48c",
+                "4922f079ff65ced46b9536e2f5c5857f",
+                "4983f8fe19487f44f87d791e0ff040c2",
+                "5249002c0b5b62c418ca79fec6cf1178",
+                "60f53d4c407a4bb4d86573385fe3bd18",
+                "cc2bfca727d3ee24d9b0fa7178a87541"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-bent/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-bent",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-bent/rebar-cage-bent.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-bent/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-bent/Models/rebar-cage-bent.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-bent/Materials"
+            ],
+            "content": "cc873c0db87d137a4e22dec13c45028a4fb3de4a1a272f24e5e9a8710ebbcd8b",
+            "parts": [
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 11,
+            "hidden": false
+        },
+        {
+            "id": "rebar-cage-column",
+            "name": "Column Rebar Cage",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, rebar, steel, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/rebar-cage-column-1.0.0.unitypackage",
+            "sha256": "4bc44f3cc53c8c034d811b0b43c8c42c24e5744283bdcc75c144c43956bbd75b",
+            "size": 790694,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-column",
+            "prefab": "c11cd813fc1320d43abb78e9e64f48b6",
+            "manifest": "febda2f1376b68346869f042c917074f",
+            "guids": [
+                "4673bd921c25ee348a6e3d45b69dd8d8",
+                "76b24433e577433438d9254e7e5c842d",
+                "a168fc0bc5a24894f9249322303c999d",
+                "c11cd813fc1320d43abb78e9e64f48b6",
+                "f17b9e70c0ce9c44fab397269a0856b7",
+                "fd206c63b7fdb0e4bb3148df427913fc"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-column/Models/rebar-cage-column.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-column",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-column/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-column/rebar-cage-column.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-column/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-column/Materials/Rebar.mat"
+            ],
+            "content": "e7f8ce653b152ee950d457a18e2ef86b67ae28792af077c107a276ad52b94241",
+            "parts": [
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 12,
+            "hidden": false
+        },
+        {
+            "id": "rebar-cage-crushed",
+            "name": "Crushed Beam Cage",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, rebar, steel, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/rebar-cage-crushed-1.0.0.unitypackage",
+            "sha256": "0776ccf0f30cf15cbfbfd592a1b96d1dbf66577024eb5a2be5527bd7f0c835a1",
+            "size": 803324,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-crushed",
+            "prefab": "9dffe02e5e093a24794883f665f9344b",
+            "manifest": "21c506acf04ed664faab0ad6a592bb4b",
+            "guids": [
+                "0f136e287438c92469faf815de98cb81",
+                "2bca22acaafd33e4e8e31677d9e07cbc",
+                "8d6cda93da5f24743845efeb02b7c4ef",
+                "9dffe02e5e093a24794883f665f9344b",
+                "c43046ea07dfc4e4cbbe9778f8abd8a5",
+                "d33c9c9671c59584f8dcc0d00ddca68b"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-crushed/Models/rebar-cage-crushed.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-crushed/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-crushed/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-crushed/rebar-cage-crushed.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-crushed/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-cage-crushed"
+            ],
+            "content": "2e100d880296636f23cde7eda64649d9ccbe976b678b5f9129ecd334b8548b90",
+            "parts": [
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 13,
+            "hidden": false
+        },
+        {
+            "id": "rebar-kinked",
+            "name": "Kinked Rebar Piece",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, rebar, steel, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/rebar-kinked-1.0.0.unitypackage",
+            "sha256": "1fde45f08ef7a9be87eec77818e60dec29246c6a9de2712bf201a92f02696fa2",
+            "size": 684739,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-kinked",
+            "prefab": "c8edb15b994e7494591fa8891b1aef73",
+            "manifest": "5e86a6b5052b4ec4eaaaca5dd4ccf026",
+            "guids": [
+                "3f081f305dac8d44198d42eedc0f00a3",
+                "48681913f667bba49869464996807bab",
+                "8d0a614f16d5b0f4bae55f591486b0cc",
+                "a4f3b32148329ac4e98a1104046c9aa0",
+                "b9db138b6a878e9448e3f5e3f209db3d",
+                "c8edb15b994e7494591fa8891b1aef73"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-kinked/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-kinked/Models/rebar-kinked.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-kinked/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-kinked/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-kinked",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-kinked/rebar-kinked.prefab"
+            ],
+            "content": "15c12bf2d9f200ddab31e7bbc4edf9dd9c5237ca01b6e00d8e5daa216a445a89",
+            "parts": [
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 14,
+            "hidden": false
+        },
+        {
+            "id": "rebar-mat",
+            "name": "Rebar Mat",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, rebar, steel, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/rebar-mat-1.0.0.unitypackage",
+            "sha256": "e1cc42bb089ea37772db5e20b92b2731a60d420d0de1eb0094ad0d90c60e4d35",
+            "size": 756736,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-mat",
+            "prefab": "18dc431779b088549a717aaee8e75616",
+            "manifest": "07e6bb440cbe5904fb621c44464a97d1",
+            "guids": [
+                "18dc431779b088549a717aaee8e75616",
+                "27384770295013642aa62f96484da9a5",
+                "5f9125c3c0a15a247bef421ea3ac4f35",
+                "6254dad5da353de45afa7a3c6d79870b",
+                "7101c2952906aeb48bae49d2c7d31fc6",
+                "9d8992f0b1e718448895d1be1957e410"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-mat/rebar-mat.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-mat/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-mat/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-mat/Models/rebar-mat.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-mat/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-mat"
+            ],
+            "content": "189ade9a9975b9455c388416c809814bbd5f3930f398b655ddc9e51701277399",
+            "parts": [
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 15,
+            "hidden": false
+        },
+        {
+            "id": "rebar-mat-curled",
+            "name": "Curled Rebar Mat",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, rebar, steel, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/rebar-mat-curled-1.0.0.unitypackage",
+            "sha256": "038675f093d1f989f5f07804c99a8f9b8b81ecad21935920f46c68321df87ef8",
+            "size": 785686,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-mat-curled",
+            "prefab": "f90dd98a2765d3440825ec005092c017",
+            "manifest": "5f101e0c90a8e6247b1b61756956c86f",
+            "guids": [
+                "544cc28c5fa516041919b6889bfd011c",
+                "5a6972acfb5b2d14096eac5c27261178",
+                "6f8f93c0bcbf32649a8837e97d670c97",
+                "86c9e9c96481d3245a9bc1614c12e7da",
+                "f20ab8f65b4da194183d52d871f77f7a",
+                "f90dd98a2765d3440825ec005092c017"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-mat-curled",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-mat-curled/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-mat-curled/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-mat-curled/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-mat-curled/Models/rebar-mat-curled.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-mat-curled/rebar-mat-curled.prefab"
+            ],
+            "content": "84c5258d8ea845919f139d528812c90a206211004ddd0052a0417d664dc11653",
+            "parts": [
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 16,
+            "hidden": false
+        },
+        {
+            "id": "rebar-spiral-cage",
+            "name": "Broken Spiral Cage",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, rebar, steel, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/rebar-spiral-cage-1.0.0.unitypackage",
+            "sha256": "40db1a7b769097ea7881a4aa2ac6a14b0cda07e6887fefcbfc894ee9ef573739",
+            "size": 804417,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-spiral-cage",
+            "prefab": "8f6514052a7d3ef42a5ed0b5f1f1f738",
+            "manifest": "64e7bc53dac82e3419772a26d70b9474",
+            "guids": [
+                "5c1629ca75408b44493976980f85a5db",
+                "8f6514052a7d3ef42a5ed0b5f1f1f738",
+                "c6b46a74bac2e2046b892f2aba30147d",
+                "cfd4ce3c02d432146b76b1bde0606c6e",
+                "dfc96a4c7d810304689a31cee58a587c",
+                "f0d30113b324e9540b5b4a9dd186368c"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-spiral-cage/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-spiral-cage/rebar-spiral-cage.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-spiral-cage/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-spiral-cage",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-spiral-cage/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-spiral-cage/Models/rebar-spiral-cage.fbx"
+            ],
+            "content": "9a2e8f696acb5aa0d12c17043b5ba8d8c04b8b4fbbb528c0e908a977062b5648",
+            "parts": [
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 17,
+            "hidden": false
+        },
+        {
+            "id": "rebar-starters",
+            "name": "Starter Bars in a Broken Base",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, rebar, steel, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/rebar-starters-1.0.0.unitypackage",
+            "sha256": "0f3bec1f3ed0d9352b364a2619e0d4d78b94410c56e2d4cc2abfd825a99fcdba",
+            "size": 3220984,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-starters",
+            "prefab": "cc63f9446fa7bd34692da319661fcce0",
+            "manifest": "358165feb848b4f4fa52c360fdc4ae61",
+            "guids": [
+                "05d55dcab98931e4785c0bcd52b978a1",
+                "0f7e1d9143e096b4f9ca7fc5835e1842",
+                "2420348b3bef88744b1b5b88373f847d",
+                "2fbef0c82178d41489b9fc47758843bf",
+                "48d5ed775bbf0104fab620c86a491e23",
+                "a21d12ad6261eaa4bbd2ab132b973ee6",
+                "a8aba0770b84c0345891ca0acdfb1af1",
+                "cc63f9446fa7bd34692da319661fcce0"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-starters/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-starters/Models/rebar-starters.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-starters/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-starters",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-starters/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-starters/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-starters/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-starters/rebar-starters.prefab"
+            ],
+            "content": "959f5c18fe5b0f5bda6c13c792623a3fe65f4e22d9efe9116de94cb2f51e68e2",
+            "parts": [
+                "Broken Concrete",
+                "Concrete",
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 18,
+            "hidden": false
+        },
+        {
+            "id": "rebar-tangle",
+            "name": "Rebar Tangle",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, rebar, steel, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/rebar-tangle-1.0.0.unitypackage",
+            "sha256": "7a85c23a417825fdc4e127bddc350cf6ad458875e64ca0ef1214c4f01dedd84c",
+            "size": 854402,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle",
+            "prefab": "badb81100bdd7cb4cb654659fb7c1b22",
+            "manifest": "7189d87142412684fa5589840070c78d",
+            "guids": [
+                "27174142cba75524dbabd0aee4884955",
+                "74d619c2a216d3b4cac138b119ff8cec",
+                "badb81100bdd7cb4cb654659fb7c1b22",
+                "c83e8327f28574443858930c2b7a6fd2",
+                "f9a9d856e951b254aa2da72487ec71fa",
+                "fbb6304ec185d0f4dbdaf91eb65c48dc"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle/rebar-tangle.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle/Models/rebar-tangle.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle/Materials"
+            ],
+            "content": "f8c79b28de92eac71de4e476ae844b4a1b94d9e9293158715916c5cc3ce78d97",
+            "parts": [
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 19,
+            "hidden": false
+        },
+        {
+            "id": "rebar-tangle-large",
+            "name": "Large Rebar Tangle with Rubble",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, rebar, steel, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/rebar-tangle-large-1.0.0.unitypackage",
+            "sha256": "e15815f127ab28d63b54cdb0f1af30ab25328fed113e399a300da583d9a4cf17",
+            "size": 3496157,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle-large",
+            "prefab": "5ccefcbe8e7d6ad408e6109798151ec6",
+            "manifest": "aee2bfeff48d2394688c4d00bb2ef775",
+            "guids": [
+                "19dd1f9a005efd242970c686c0609b23",
+                "5429be2ac2dcb7a49afa1bc76d503db0",
+                "5ccefcbe8e7d6ad408e6109798151ec6",
+                "8c1690b7d73aebb48b8726345b1e1529",
+                "989f641b409ed7d45947759f2b362575",
+                "b19b0e96822b130448ee74e1a6db73b2",
+                "c457756b64b3ccb40901c47f6cdc49aa",
+                "f6adc98a64042b94fa83fab95f89de3a"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle-large/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle-large/Models/rebar-tangle-large.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle-large/rebar-tangle-large.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle-large/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle-large/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle-large/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle-large/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-tangle-large"
+            ],
+            "content": "a4b5cd2aa34db96103869cc78d8e3363888e6b0cbb6298ec6a7a33e8c45585b6",
+            "parts": [
+                "Rebar",
+                "Broken Concrete",
+                "Concrete"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 20,
+            "hidden": false
+        },
+        {
+            "id": "rebar-with-lumps",
+            "name": "Rebar with Concrete Lumps",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, rebar, steel, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/rebar-with-lumps-1.0.0.unitypackage",
+            "sha256": "620209157199a3d0508a6f6cb94a464d16d587e737e657743f0060cf14027f54",
+            "size": 3209110,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-with-lumps",
+            "prefab": "6be7a718a0ebd6e4fa01f76297f70fa9",
+            "manifest": "b35a277cb545e8044bf4ddc9e18cb093",
+            "guids": [
+                "14cec0021a5697a47a1c2218117e6ba4",
+                "1d104e2c04c881b47a1364b9c1588641",
+                "27bda37955c8515458284a2e5ffd8a39",
+                "5d7ae53c813b0834d9749dc63481dab4",
+                "6be7a718a0ebd6e4fa01f76297f70fa9",
+                "b167ea5dfaad28d409aea35d15683e08",
+                "bbfe82694387c514eb8b8ae00aed3108",
+                "c3c130b8f4747fb4788c37af4669c027"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-with-lumps/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-with-lumps/Models/rebar-with-lumps.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-with-lumps/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-with-lumps/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-with-lumps/rebar-with-lumps.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-with-lumps",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-with-lumps/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/rebar-with-lumps/Models"
+            ],
+            "content": "0f3efb20ea24addb37b0bafe70810df4d27bf8c27efc1a0e7d4c447507a02367",
+            "parts": [
+                "Rebar",
+                "Broken Concrete",
+                "Concrete"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 21,
+            "hidden": false
+        },
+        {
+            "id": "scaffold-wreck",
+            "name": "Wrecked Scaffolding",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/scaffold-wreck-1.0.0.unitypackage",
+            "sha256": "0e427a36a5f752ca5a06e8d200fff3934a7a236ac5b331f71d15caea48243c3a",
+            "size": 1484370,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/scaffold-wreck",
+            "prefab": "110e0bcd8e1b0b644bf48f39d9b1f554",
+            "manifest": "6e6dea1e3812d084ea9733ae597794b9",
+            "guids": [
+                "110e0bcd8e1b0b644bf48f39d9b1f554",
+                "37249cea402cffa41a0fba4043cf1b99",
+                "3ab29aa016f896e4bb92234afcbf23dc",
+                "8aebbbd6b930a224ca177e8301fe1ae3",
+                "c6f613f7554bad043b082b1067af0854",
+                "f14bdd854f6469241b6fa7fc413801e3"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/scaffold-wreck/scaffold-wreck.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/scaffold-wreck/Models/scaffold-wreck.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/scaffold-wreck/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/scaffold-wreck/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/scaffold-wreck/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/scaffold-wreck"
+            ],
+            "content": "413d04912974065c8c81bc41bec330b9705912386ae115d56415c670df268a13",
+            "parts": [
+                "Rusty Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 22,
+            "hidden": false
+        },
+        {
+            "id": "sheet-crumpled",
+            "name": "Crumpled Steel Sheet",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/sheet-crumpled-1.0.0.unitypackage",
+            "sha256": "c6de968cb13a0d016564bc90524d6b7c524d21adf18dc46d1ad620172ab1130e",
+            "size": 1584514,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/sheet-crumpled",
+            "prefab": "3998a25f45a23464586dd3ce8b230c2d",
+            "manifest": "10bd5d6ff69268a4bb1557a05d85bb2e",
+            "guids": [
+                "3998a25f45a23464586dd3ce8b230c2d",
+                "557c6d5b9d6e3d249a66a8d836dad6d1",
+                "71bf9305d36912b468f70aa8f4bd9ba7",
+                "954556d2101f0fb43bdc160f381bf6b2",
+                "d5ea8c0a280c4754aae81615b240b4e4",
+                "e9c56a4bd27b00947986d1a14276c714"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/sheet-crumpled/sheet-crumpled.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/sheet-crumpled",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/sheet-crumpled/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/sheet-crumpled/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/sheet-crumpled/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/sheet-crumpled/Models/sheet-crumpled.fbx"
+            ],
+            "content": "e6fd64478cea3723695fbf8a16801ffb684a20daba3d38428946b8269b8d79c2",
+            "parts": [
+                "Rusty Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 23,
+            "hidden": false
+        },
+        {
+            "id": "steel-angles-tangle",
+            "name": "Tangled Angle Irons",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/steel-angles-tangle-1.0.0.unitypackage",
+            "sha256": "2dab87f9198789b056fa5f3e8042242b89e2aeae8f0dc80b854df22f9b2b57ba",
+            "size": 1526781,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-angles-tangle",
+            "prefab": "d4f5dc66840fd754dacbefca212260b3",
+            "manifest": "b8931afbbd5d3014da25abd356501020",
+            "guids": [
+                "38743caf6bab9e8468a1f05c505db5b5",
+                "50f8901cbf2b8344286b00bd93abaed2",
+                "67cd66013aff4094eb34ba19f4a0f8b1",
+                "8be8e423dad2b734bb2c706c686355db",
+                "9be186ca307480b4fb73117ede4c10a3",
+                "d4f5dc66840fd754dacbefca212260b3"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-angles-tangle/Models/steel-angles-tangle.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-angles-tangle",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-angles-tangle/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-angles-tangle/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-angles-tangle/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-angles-tangle/steel-angles-tangle.prefab"
+            ],
+            "content": "de0985908f33fa4be856a7eff2646bcc0fd2a5c9aef8d21036069350dd82655c",
+            "parts": [
+                "Rusty Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 24,
+            "hidden": false
+        },
+        {
+            "id": "steel-column-base",
+            "name": "Torn Steel Column Base",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/steel-column-base-1.0.0.unitypackage",
+            "sha256": "ab9092a76261d028e817d53bcf045a5a521527e3abeabaeb5d95a4bcff005a80",
+            "size": 3910179,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-column-base",
+            "prefab": "6f0c171fa1be3b44ba0231339fd9b174",
+            "manifest": "6be857f6b2b736046ab577df86653459",
+            "guids": [
+                "0dd660ef3d375ac4d972fc8b937aacb7",
+                "1b339233346864f4eb89ef0f3979b383",
+                "51eb0de5352fa9446b9785a7b4b8fdc6",
+                "6268a675d28735c46a96cabba172ac9f",
+                "6f0c171fa1be3b44ba0231339fd9b174",
+                "85805f65c8716934c8a1ee9e69bd9a47",
+                "b6bc54df605db444587f09e6e652d079",
+                "f449f6628f4b3904a82461b52130be49"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-column-base/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-column-base/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-column-base",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-column-base/Models/steel-column-base.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-column-base/steel-column-base.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-column-base/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-column-base/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-column-base/Models"
+            ],
+            "content": "76fd4b624cfb07e64024e3480b7831e3c8332722023fa5c01e80880c135248a8",
+            "parts": [
+                "Concrete",
+                "Broken Concrete",
+                "Rusty Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 25,
+            "hidden": false
+        },
+        {
+            "id": "steel-door-dented",
+            "name": "Dented Steel Door",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/steel-door-dented-1.0.0.unitypackage",
+            "sha256": "27803d42743395e175e4d8ea70757e33857bfa005cab6200cd34af07340e6f3e",
+            "size": 2026577,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-door-dented",
+            "prefab": "e6e8c82ca8889d144bb051dc7f7caa17",
+            "manifest": "aba3fbf37d8e3f247b7fc6aab40e43c9",
+            "guids": [
+                "2b4b5aa572973b1488c6e27d12f6468b",
+                "4a223d4805173ae41875183f31658d02",
+                "66bc9aae20fb5f847b05a1248fab6284",
+                "cddd5e48e95163d4e870682d79a3a329",
+                "dfc22edad516a0844b27a2e3655ce2dc",
+                "e6e8c82ca8889d144bb051dc7f7caa17",
+                "febb32564798b29449564c4c7a3d4193"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-door-dented/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-door-dented/Materials/Painted_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-door-dented",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-door-dented/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-door-dented/Models/steel-door-dented.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-door-dented/steel-door-dented.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-door-dented/Materials"
+            ],
+            "content": "2f221efc2d995f604cc23cdba0489f2b62812bf88cae652aac560f5da538a19a",
+            "parts": [
+                "Painted Steel",
+                "Rusty Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 26,
+            "hidden": false
+        },
+        {
+            "id": "steel-stair-fallen",
+            "name": "Fallen Steel Stair",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/steel-stair-fallen-1.0.0.unitypackage",
+            "sha256": "a3d8924e924eec6d41e025c9e10937cb5bf5fa6c9fcd392207bebe23f94e3c46",
+            "size": 1456248,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-stair-fallen",
+            "prefab": "13a45b15f9c4fb242b5ab2363d3cba55",
+            "manifest": "17cf329308db2044ead9e5619875c0aa",
+            "guids": [
+                "13a45b15f9c4fb242b5ab2363d3cba55",
+                "516f7a608faf1cb459ca2c96fdeb6f7e",
+                "64ffc153eff1c584ebde8303af209aef",
+                "839cb6cabee30cb478f0c222048afbe5",
+                "ef00fb257c4b55a40895c9da0744000e",
+                "f0e76cf4c720590438db6a08ebba7eaa"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-stair-fallen/steel-stair-fallen.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-stair-fallen/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-stair-fallen",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-stair-fallen/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-stair-fallen/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/steel-stair-fallen/Models/steel-stair-fallen.fbx"
+            ],
+            "content": "5978b694253919dc1544ee13d909380fce1e4d927663cd1c4589008a431f745a",
+            "parts": [
+                "Rusty Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 27,
+            "hidden": false
+        },
+        {
+            "id": "stirrups-pile",
+            "name": "Pile of Stirrups",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, rebar, steel, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/stirrups-pile-1.0.0.unitypackage",
+            "sha256": "6e208666d37dda6bcf175a52b329b4309a2773ad7c48cb47a5811ba2fec8d4c7",
+            "size": 778963,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/stirrups-pile",
+            "prefab": "9356a4055876b1a4c8c50480965b2fb2",
+            "manifest": "ebb6ecaaf2e3fdb478fde3e08e539980",
+            "guids": [
+                "153339e2f35d9c342baa1687644ca53b",
+                "299e0f17ac750004cbb270e492adcc1c",
+                "4ed620d0ee98f6c48ba2c0a6341314b5",
+                "62cc5ea10cd45a440a9d6fcf49234561",
+                "9356a4055876b1a4c8c50480965b2fb2",
+                "9360b814d074d9a40bc319a60f012f56"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/stirrups-pile/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/stirrups-pile",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/stirrups-pile/Models/stirrups-pile.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/stirrups-pile/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/stirrups-pile/stirrups-pile.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/stirrups-pile/Models"
+            ],
+            "content": "728800cb19fa81d4a9aac616663abb15ed661bf8d0a99919d0e204abd88d5c67",
+            "parts": [
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 28,
+            "hidden": false
+        },
+        {
+            "id": "truss-collapsed",
+            "name": "Collapsed Roof Truss",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/truss-collapsed-1.0.0.unitypackage",
+            "sha256": "6bf1373420f690b48b6aafff5e11271862f5bfe4dc1421d71e5c1ca8febcf47c",
+            "size": 1478340,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/truss-collapsed",
+            "prefab": "39725d6151c6a8a45bd217dbb28e60de",
+            "manifest": "0a04d1251ccc4094ca2812a9ce3a7438",
+            "guids": [
+                "39725d6151c6a8a45bd217dbb28e60de",
+                "6588a55f62bbf8340a32b5f09d1f2d90",
+                "98cbf1ca72b464944b95bc467f0cccd0",
+                "a03dffb5c886d37409e90d6deadf4fd7",
+                "c1a169e752e8dae42926176fdf23b7bf",
+                "fa1d83117edd3e143ba395419f54b1c4"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/truss-collapsed/truss-collapsed.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/truss-collapsed/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/truss-collapsed",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/truss-collapsed/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/truss-collapsed/Models/truss-collapsed.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/truss-collapsed/Materials/Rusty_Steel.mat"
+            ],
+            "content": "2b2e8f25df2809ad976df9287d0f10420ab27a9aa0761df47ef6ee3b05f62e55",
+            "parts": [
+                "Rusty Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 29,
+            "hidden": false
+        },
+        {
+            "id": "window-frame-bent",
+            "name": "Bent Window Frame",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, steel, scrap, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/window-frame-bent-1.0.0.unitypackage",
+            "sha256": "40de2944b020ca81f507ffaa58e276aab880d650786cde6bdcd91b3da4a0e8a0",
+            "size": 607455,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/window-frame-bent",
+            "prefab": "a45ba52eb6681aa48b55f0abae6bc1ec",
+            "manifest": "56c86de1a0678ce4d8d0f06a83450c6c",
+            "guids": [
+                "0dfa67b7cfd88e742821c192f4825bd0",
+                "5c971d2d1d3c74540a36ebed0584d766",
+                "5e8d66e368316c64f88b7d1d32f9e13b",
+                "a45ba52eb6681aa48b55f0abae6bc1ec",
+                "dbc01d4ae4d6c63409202c21bbd1864e",
+                "f32cff829b0618d4a9e49f82355849f5"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/window-frame-bent",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/window-frame-bent/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/window-frame-bent/Models/window-frame-bent.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/window-frame-bent/window-frame-bent.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/window-frame-bent/Materials/Painted_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/window-frame-bent/Models"
+            ],
+            "content": "532dddbe5e372aa929e7ae121e326ec6368f70318a85f57cdb3f3c23c449c8d6",
+            "parts": [
+                "Painted Steel"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 30,
+            "hidden": false
+        },
+        {
+            "id": "wire-mesh-crumpled",
+            "name": "Crumpled Wire Mesh",
+            "category": "Ruins & Debris/Rebar & Scrap Metal",
+            "tags": "ruin, debris, rebar, steel, metal",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110227/wire-mesh-crumpled-1.0.0.unitypackage",
+            "sha256": "948f8c919326c40e158531aae644e6c531f0f18bc118ac5d6bbae76f9385f807",
+            "size": 854278,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/wire-mesh-crumpled",
+            "prefab": "f7296bf58b18c0348a4d40398e362f4f",
+            "manifest": "cb4155346a735d1429c06db194ec1b4d",
+            "guids": [
+                "0630f7538297f3a47856a88b0b375118",
+                "260935e298923a04ab80b1ba75cf2505",
+                "8a73c4ea7fa3fc8448eee0942a0587e3",
+                "ca30d5b3864515946b9b0c78c152a314",
+                "dc25b98cc1305d44298365eae533b2de",
+                "f7296bf58b18c0348a4d40398e362f4f"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/wire-mesh-crumpled/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/wire-mesh-crumpled",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/wire-mesh-crumpled/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/wire-mesh-crumpled/Models/wire-mesh-crumpled.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/wire-mesh-crumpled/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rebar & Scrap Metal/wire-mesh-crumpled/wire-mesh-crumpled.prefab"
+            ],
+            "content": "6a1dc0788d7fc0277e0d6bf7e09deb8ffaf0e287cd987ad1f0aeefb5b6b09fa4",
+            "parts": [
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rebar-scrap-metal-01",
+            "cell": 31,
+            "hidden": false
         }
     ],
     "shared": [
@@ -71277,6 +72504,16 @@
             "guid": "ad5302075587d1e4c923da26a1a05e14",
             "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Stone_Normal.jpg",
             "hash": "d5f47863327d7ce4affdd9c67c6b9e47a253cefcadf39baf3feda3e9f9e71883"
+        },
+        {
+            "guid": "0788e9a7e9818db489aa90ec2ccda66a",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Paint_Color.jpg",
+            "hash": "f57fa641b5bbe8dec66b0880c479213cfe495c0d83132b424017d778c3ab36d3"
+        },
+        {
+            "guid": "433fca4a749812145825145b8b3cd35f",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Paint_Normal.jpg",
+            "hash": "503196f0315313abe4e40c5c0f0ffa2e936a8aed5e047ab79363c71c2ffa7e74"
         }
     ]
 }
