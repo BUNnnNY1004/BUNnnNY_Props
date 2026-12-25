@@ -31,7 +31,8 @@
         "Ruins & Debris/Rubble",
         "Ruins & Debris/Concrete Ruins",
         "Ruins & Debris/Brick Ruins",
-        "Ruins & Debris/Rebar & Scrap Metal"
+        "Ruins & Debris/Rebar & Scrap Metal",
+        "Ruins & Debris/Timber & Finishes"
     ],
     "sheets": [
         {
@@ -401,6 +402,15 @@
             "size": 138843,
             "columns": 8,
             "rows": 4,
+            "cellPixels": 256
+        },
+        {
+            "id": "ruins-debris-timber-finishes-01",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110353/ruins-debris-timber-finishes-01-5dd0d0b3.jpg",
+            "sha256": "5dd0d0b34786c54426a30991f92a00b9385b4b4f33f580b43130c311aa16c996",
+            "size": 87784,
+            "columns": 8,
+            "rows": 2,
             "cellPixels": 256
         }
     ],
@@ -70792,6 +70802,569 @@
             "sheet": "ruins-debris-rebar-scrap-metal-01",
             "cell": 31,
             "hidden": false
+        },
+        {
+            "id": "beams-charred",
+            "name": "Charred Beams",
+            "category": "Ruins & Debris/Timber & Finishes",
+            "tags": "ruin, debris, wood, interior",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110353/beams-charred-1.0.0.unitypackage",
+            "sha256": "0d243e9a7a5c2c4f9f0f814a1009f6a637b10b62767e09ed78d7e28b0c5befee",
+            "size": 1276499,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/beams-charred",
+            "prefab": "79be2257fe542ef428937d82a3b8adf5",
+            "manifest": "76a9f6bd50ba56a43a19835a74062c9f",
+            "guids": [
+                "3e8b4960bdd86f24cb065d7d23e2de67",
+                "5e9e831f5b874184da8ce203d80a06b2",
+                "79be2257fe542ef428937d82a3b8adf5",
+                "9bdc67abfbd414742b33b20698b801e0",
+                "a41d9e6aaa9c6c4449ed915ea8816650",
+                "a4999082c104fd24196e5321776c27cd"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/beams-charred/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/beams-charred/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/beams-charred/beams-charred.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/beams-charred/Models/beams-charred.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/beams-charred/Materials/Charred_Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/beams-charred"
+            ],
+            "content": "4a78dbddae5698421a502c641c3b68dd3d8038b8ed910d10243d7c5fff2a85d4",
+            "parts": [
+                "Charred Wood"
+            ],
+            "sheet": "ruins-debris-timber-finishes-01",
+            "cell": 0,
+            "hidden": false
+        },
+        {
+            "id": "ceiling-collapsed",
+            "name": "Collapsed Suspended Ceiling",
+            "category": "Ruins & Debris/Timber & Finishes",
+            "tags": "ruin, debris, wood, interior",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110353/ceiling-collapsed-1.0.0.unitypackage",
+            "sha256": "ab3eb60e026b3fa386fcc5794692e382d02287ae8bc1c59af85faaaa3899eba1",
+            "size": 2191255,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/ceiling-collapsed",
+            "prefab": "bfee902c5c8f81e4a8acc49d09a2902b",
+            "manifest": "679277db536de214aa86b1c8b2ef1b27",
+            "guids": [
+                "5208dbe6a3082754692a020dd4e7d735",
+                "53715dbb4b4e0e74b8607209a3262220",
+                "64d2712bcec4c164a92aa4651435824d",
+                "865ecb0bd1638964aa12970973ae0147",
+                "884710a46e3af3b43a95969bf24c13d6",
+                "bfee902c5c8f81e4a8acc49d09a2902b",
+                "c685cb725a238f44e8e1ad59c1ab4da6",
+                "e9016fe39affdb24e94932cbdac2b201"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/ceiling-collapsed/Models/ceiling-collapsed.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/ceiling-collapsed/Materials/Gypsum.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/ceiling-collapsed",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/ceiling-collapsed/Materials/Painted_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/ceiling-collapsed/Materials/Plaster.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/ceiling-collapsed/ceiling-collapsed.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/ceiling-collapsed/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/ceiling-collapsed/Models"
+            ],
+            "content": "eab0eb27a6d80fb26fc0a5007085cb3fc20bd0df71357adfdadbaa760323d147",
+            "parts": [
+                "Painted Steel",
+                "Gypsum",
+                "Plaster"
+            ],
+            "sheet": "ruins-debris-timber-finishes-01",
+            "cell": 1,
+            "hidden": false
+        },
+        {
+            "id": "drywall-broken",
+            "name": "Broken Drywall",
+            "category": "Ruins & Debris/Timber & Finishes",
+            "tags": "ruin, debris, wood, interior",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110353/drywall-broken-1.0.0.unitypackage",
+            "sha256": "973b531ded529ad351cff103e9a520f997180f18d1af501ac0ab787241279fb7",
+            "size": 2227501,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-broken",
+            "prefab": "faae90166e0740c4fa76106cdd46967d",
+            "manifest": "4caa612721dba6948b3442c9dbc19d9f",
+            "guids": [
+                "25262d8f964f836479a9edb012e8b42a",
+                "3fe14ada72a93874dae38a5f179917ea",
+                "a3db09bd40055da47b49518f6d5d5f1d",
+                "cdf4d6afa30745d4ab4d913319bf3aee",
+                "e77dacf4b3be68442855ed01c53f47a9",
+                "e93abba26c105084d976c15828f354c8",
+                "e96ff017ee743004ba075560ba6ab5bb",
+                "faae90166e0740c4fa76106cdd46967d"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-broken/Materials/Gypsum.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-broken/Models/drywall-broken.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-broken/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-broken/Materials/Painted_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-broken/Materials/Plaster.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-broken/drywall-broken.prefab"
+            ],
+            "content": "7495745f7bf6ef6cf9a6fd6e29de4ff11242931dcf34c02a7ce767bf32edc9e0",
+            "parts": [
+                "Painted Steel",
+                "Plaster",
+                "Gypsum"
+            ],
+            "sheet": "ruins-debris-timber-finishes-01",
+            "cell": 2,
+            "hidden": false
+        },
+        {
+            "id": "drywall-pieces",
+            "name": "Broken Plasterboard Pieces",
+            "category": "Ruins & Debris/Timber & Finishes",
+            "tags": "ruin, debris, wood, interior",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110353/drywall-pieces-1.0.0.unitypackage",
+            "sha256": "280dba4d2be93d6e4b5004d7814ed6d951999550b84447e9b4cb111bd5773c21",
+            "size": 1584418,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-pieces",
+            "prefab": "62d5a00f6e49cfe4ab30a3ec6f20067f",
+            "manifest": "47945f9e120a20a489e1e95d0b9a6293",
+            "guids": [
+                "19831c8b3e452334a8723f0f66584f82",
+                "2552f16b40ce3834aa9a87a28064991c",
+                "2a4be17325ccde048bcc18095041a884",
+                "3a5e837e0d66eab4d86af9f2b2f873c1",
+                "4b4952561fb3c304a8b0bc0fec9cc916",
+                "62d5a00f6e49cfe4ab30a3ec6f20067f",
+                "f2c0c745f1679fd4c8882eb764506686"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-pieces/Models/drywall-pieces.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-pieces",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-pieces/Materials/Plaster.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-pieces/Materials/Gypsum.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-pieces/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-pieces/drywall-pieces.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/drywall-pieces/Models"
+            ],
+            "content": "b51fb214169631ba476d6d89b5c27e6197ddc0417fde67d93f6599822be1f44d",
+            "parts": [
+                "Plaster",
+                "Gypsum"
+            ],
+            "sheet": "ruins-debris-timber-finishes-01",
+            "cell": 3,
+            "hidden": false
+        },
+        {
+            "id": "floorboards-broken",
+            "name": "Broken Floorboards",
+            "category": "Ruins & Debris/Timber & Finishes",
+            "tags": "ruin, debris, wood, interior",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110353/floorboards-broken-1.0.0.unitypackage",
+            "sha256": "0c230d59f3b1a605c6214acb4dd98c563f7e1dc7b7bea4379f664b713230d164",
+            "size": 520133,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/floorboards-broken",
+            "prefab": "b8c21a753856148468efc52b29aff438",
+            "manifest": "e29bde8e3e06d9d49b5b14381834d7fb",
+            "guids": [
+                "22fb3ad326853e24590b6ab1aca35e36",
+                "64248ed5e934866499e71d336da8b966",
+                "96c2ded6faf29ea4b96bc097921c1a50",
+                "a225c81f2e80e2643942ef4bf0c1f8cb",
+                "b8c21a753856148468efc52b29aff438",
+                "bfd6c49e171b73748a041255331a3a5a"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/floorboards-broken/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/floorboards-broken/Materials/Timber.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/floorboards-broken/Models/floorboards-broken.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/floorboards-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/floorboards-broken/floorboards-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/floorboards-broken/Materials"
+            ],
+            "content": "12609d634b5531e18014abaf74af4f50da705b54dde6cbc9394110fe8da4369b",
+            "parts": [
+                "Timber"
+            ],
+            "sheet": "ruins-debris-timber-finishes-01",
+            "cell": 4,
+            "hidden": false
+        },
+        {
+            "id": "lath-plaster-wall",
+            "name": "Broken Lath and Plaster Wall",
+            "category": "Ruins & Debris/Timber & Finishes",
+            "tags": "ruin, debris, wood, interior",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110353/lath-plaster-wall-1.0.0.unitypackage",
+            "sha256": "e359f6a477475f13fc96582d73bf68be2b78918ac1b64350e5d4486d6cd35be8",
+            "size": 2744592,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/lath-plaster-wall",
+            "prefab": "baca0e8d25d2c014b873457cd10e4d2a",
+            "manifest": "41a3408b18a1d2f4097a7be43caebdf7",
+            "guids": [
+                "3cd6bc777228b134eb6ef21c7cbc4376",
+                "478c0b4b1c206a043a223cdc19513033",
+                "85f74afaad87f09489fe161c6796a29e",
+                "baca0e8d25d2c014b873457cd10e4d2a",
+                "dc0ce0a1dd1f6c741bf4b9ee0919e266",
+                "de0982ae7a16ec3429dbdaa08f2c8e56",
+                "e91e429d8c409ee44bfee9bcbf3d3607",
+                "fa2f354db9979454c92e8dc947368f9b"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/lath-plaster-wall/Materials/Render.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/lath-plaster-wall/Materials/Timber.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/lath-plaster-wall/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/lath-plaster-wall/lath-plaster-wall.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/lath-plaster-wall/Materials/Plaster.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/lath-plaster-wall",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/lath-plaster-wall/Models/lath-plaster-wall.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/lath-plaster-wall/Materials"
+            ],
+            "content": "5de597f141fcb46c4d230da862bcb90205d1e4e54dfa312be85bf01335a6bfa1",
+            "parts": [
+                "Timber",
+                "Render",
+                "Plaster"
+            ],
+            "sheet": "ruins-debris-timber-finishes-01",
+            "cell": 5,
+            "hidden": false
+        },
+        {
+            "id": "planks-broken",
+            "name": "Broken Planks",
+            "category": "Ruins & Debris/Timber & Finishes",
+            "tags": "ruin, debris, wood, interior",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110353/planks-broken-1.0.0.unitypackage",
+            "sha256": "c23c5da03d2c8737e90935c486c0cf7ed505cdd0108cebd155dc0e572b77f327",
+            "size": 512508,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/planks-broken",
+            "prefab": "b867df33b33280941b9fedb6f1a61737",
+            "manifest": "7eb49c9b444ce9346b55dedfa66c90bc",
+            "guids": [
+                "2913c0312c60214408b8c1e1fd44b631",
+                "41f7f63ea2329fe4598b73c6f642279f",
+                "7b33dd40d1313d94781d5770cc016dd6",
+                "96892a6b499bef74fb736b296bb9cb18",
+                "b867df33b33280941b9fedb6f1a61737",
+                "fd1b8c01e6ccd10438da7a5d21a88453"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/planks-broken/Models/planks-broken.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/planks-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/planks-broken/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/planks-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/planks-broken/planks-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/planks-broken/Materials/Timber.mat"
+            ],
+            "content": "86823974b2cd1bbfcaf1f2df4f7eefc8c2598c1d6e2e3123191e6a727de5ffb3",
+            "parts": [
+                "Timber"
+            ],
+            "sheet": "ruins-debris-timber-finishes-01",
+            "cell": 6,
+            "hidden": false
+        },
+        {
+            "id": "roof-frame-collapsed",
+            "name": "Collapsed Roof Frame",
+            "category": "Ruins & Debris/Timber & Finishes",
+            "tags": "ruin, debris, wood, interior",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110353/roof-frame-collapsed-1.0.0.unitypackage",
+            "sha256": "4759a0b45465b7803f4cf9f3349bc3489473d6cfd7460375c10bbc732801c5d6",
+            "size": 515739,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/roof-frame-collapsed",
+            "prefab": "75a48bd135761aa468e833d2f1afb66d",
+            "manifest": "a4c6a1111831ae041babe846fbd6dfd1",
+            "guids": [
+                "27e1f540f27cb4b42a9462c8e6b7701f",
+                "52e55b09602d722498a981d93b206290",
+                "75a48bd135761aa468e833d2f1afb66d",
+                "75fb803f51150ae409fa7efacda22edd",
+                "9e466ad8f36c24942a5545f3ba345ab8",
+                "befd0ffc5560eed479505b8a449909ff"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/roof-frame-collapsed/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/roof-frame-collapsed/Models/roof-frame-collapsed.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/roof-frame-collapsed/roof-frame-collapsed.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/roof-frame-collapsed/Materials/Timber.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/roof-frame-collapsed/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/roof-frame-collapsed"
+            ],
+            "content": "13902ffc92864ebfc24b09a9f5f76f419c4d032cc74bb931a5dbaefb7aef351a",
+            "parts": [
+                "Timber"
+            ],
+            "sheet": "ruins-debris-timber-finishes-01",
+            "cell": 7,
+            "hidden": false
+        },
+        {
+            "id": "roof-tiles-patch",
+            "name": "Broken Tiled Roof Piece",
+            "category": "Ruins & Debris/Timber & Finishes",
+            "tags": "ruin, debris, wood, interior",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110353/roof-tiles-patch-1.0.0.unitypackage",
+            "sha256": "f367fe0c1ef876f0cd6acf64d8e159a32290acfbf6c9e10af341fd17b304bd59",
+            "size": 1701279,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/roof-tiles-patch",
+            "prefab": "ddbc6c16ef7661545b23fb159fbaf0b8",
+            "manifest": "fa01b2fede21d1f418713bce7b3f7cec",
+            "guids": [
+                "3526fd089570d864dbd42b560386355c",
+                "69b50b31425137d49a146b6d066fab9c",
+                "b0d1c87a56da82449a35ba9ba9646036",
+                "b33ca58497dc8f54294560eb7cdb5077",
+                "d8384551c9e423b44939698eda30a146",
+                "ddbc6c16ef7661545b23fb159fbaf0b8",
+                "ecd651b47cdf7884b8c691ac0c3c32b5"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/roof-tiles-patch/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/roof-tiles-patch/Models/roof-tiles-patch.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/roof-tiles-patch/Materials/Roof_Tiles.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/roof-tiles-patch/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/roof-tiles-patch",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/roof-tiles-patch/roof-tiles-patch.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/roof-tiles-patch/Materials/Timber.mat"
+            ],
+            "content": "6d4cd9f773ba9b71089eb32e4109d37c9fdd8caba74896c56631a67f05619bfa",
+            "parts": [
+                "Timber",
+                "Roof Tiles"
+            ],
+            "sheet": "ruins-debris-timber-finishes-01",
+            "cell": 8,
+            "hidden": false
+        },
+        {
+            "id": "sign-broken",
+            "name": "Broken Shop Sign",
+            "category": "Ruins & Debris/Timber & Finishes",
+            "tags": "ruin, debris, wood, interior",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110353/sign-broken-1.0.0.unitypackage",
+            "sha256": "4ab3a298790302c93f01edb48d6496eac1740e39a882df875b46b50d56c674a6",
+            "size": 5367725,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/sign-broken",
+            "prefab": "e6527a423913a854c91531f1f8cfce1b",
+            "manifest": "2c9f409f3e439574d971ff095aa8e44b",
+            "guids": [
+                "1a7ae24c1f71d4841a18d7fdf0cfa13a",
+                "328cd1f6e5be9204faeef05d18e4d6a3",
+                "3616a4070070bdf4aab0ffed97cd34bd",
+                "50d86032fd490454486115af27342085",
+                "761adf6af1b456f46bbe386169568bd7",
+                "941e5c37602779e42aaa1c33faf6fb66",
+                "ad236926881131f4e9f5abb34eeff8c4",
+                "e6527a423913a854c91531f1f8cfce1b",
+                "f7aa36897bf661f4988e18ea7e0788c6",
+                "fcbe7e5a4bf81054ab7ebdd5b2c93948"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/sign-broken/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/sign-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/sign-broken/Materials/Plaster.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/sign-broken/Models/sign-broken.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/sign-broken/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/sign-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/sign-broken/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/sign-broken/sign-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/sign-broken/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/sign-broken/Materials/Painted_Steel.mat"
+            ],
+            "content": "310b93f158ff02cc4275439fbd588c2733d090997a8da9d800bbf6accb443a39",
+            "parts": [
+                "Painted Steel",
+                "Concrete",
+                "Plaster",
+                "Rusty Steel",
+                "Broken Concrete"
+            ],
+            "sheet": "ruins-debris-timber-finishes-01",
+            "cell": 9,
+            "hidden": false
+        },
+        {
+            "id": "timber-post-broken",
+            "name": "Snapped Timber Post",
+            "category": "Ruins & Debris/Timber & Finishes",
+            "tags": "ruin, debris, wood, interior",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110353/timber-post-broken-1.0.0.unitypackage",
+            "sha256": "29e9bf065e804f63e8e7920a1902fd3dec6ce3bbb88977559c7b43f44bceeeb3",
+            "size": 2925746,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/timber-post-broken",
+            "prefab": "1dd95cca166aedd4ba5316459e059642",
+            "manifest": "b601bf6322889b244b83e88c88578942",
+            "guids": [
+                "0b22bafbbb1dbd1439e3a66a89a8253e",
+                "1dd95cca166aedd4ba5316459e059642",
+                "261e5889fd6fa0f48a2506bb1ab3f325",
+                "3583d443640f1cd409d3bf5c3ec18c3a",
+                "4a103acb285303e4482aebfee7ff352d",
+                "859707876ec884a48a18d06aa8d55f4f",
+                "b1cfab3adea109449b0250058e80cddc",
+                "fca6bdfb2c7ebd444b15729fe0f0d4f9"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/timber-post-broken/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/timber-post-broken/timber-post-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/timber-post-broken/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/timber-post-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/timber-post-broken/Materials/Timber.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/timber-post-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/timber-post-broken/Models/timber-post-broken.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/timber-post-broken/Models"
+            ],
+            "content": "85b9ed1460655f8925ac3b052ad2386e38d64b24733348fd99791033e280dbb3",
+            "parts": [
+                "Timber",
+                "Broken Concrete",
+                "Concrete"
+            ],
+            "sheet": "ruins-debris-timber-finishes-01",
+            "cell": 10,
+            "hidden": false
+        },
+        {
+            "id": "wooden-door-broken",
+            "name": "Broken Wooden Door",
+            "category": "Ruins & Debris/Timber & Finishes",
+            "tags": "ruin, debris, wood, interior",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110353/wooden-door-broken-1.0.0.unitypackage",
+            "sha256": "85099b70b2eece8438957ee39b15bb07baa00c4d58a717064b12fd01e66564c6",
+            "size": 1847279,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-door-broken",
+            "prefab": "1752604350453864fa6b24bce55c81a9",
+            "manifest": "e35dad172e949a142a5bda1f79cfbff7",
+            "guids": [
+                "1752604350453864fa6b24bce55c81a9",
+                "25345392d1947d944a877d1d5f549917",
+                "29857f87cd1720d4aa6ae42fca8f7dfc",
+                "3f292ee2de1da64438a7ef1bee16d2fd",
+                "53964e891c4d0974489c170b3ca0c12c",
+                "82c9baf04e7cfff47b74d787902f7361",
+                "ae9e5b9f5a3eaae47865ebe77870b6ed"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-door-broken/wooden-door-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-door-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-door-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-door-broken/Models/wooden-door-broken.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-door-broken/Materials/Timber.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-door-broken/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-door-broken/Models"
+            ],
+            "content": "4c9440bef62c22e779610db886e56c145fb8c105a6090c591c7bd4c96191f52c",
+            "parts": [
+                "Timber",
+                "Rusty Steel"
+            ],
+            "sheet": "ruins-debris-timber-finishes-01",
+            "cell": 11,
+            "hidden": false
+        },
+        {
+            "id": "wooden-stair-broken",
+            "name": "Broken Wooden Stair",
+            "category": "Ruins & Debris/Timber & Finishes",
+            "tags": "ruin, debris, wood, interior",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110353/wooden-stair-broken-1.0.0.unitypackage",
+            "sha256": "0fef9e42642e3d9b76cb1771b53be3a4a5cd969babaa7341e9ed612f6bf3b44a",
+            "size": 475940,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-stair-broken",
+            "prefab": "814e010dad171d3448849d074501bc60",
+            "manifest": "4911caac96d9f8b4bafec668e17e383e",
+            "guids": [
+                "00c6d9b445d1eb042b581fbec3b604bc",
+                "2affd0df9c8243444bb19c5f213e3d00",
+                "6c9153b75d910b4479db4d8d9f0c44a4",
+                "71e82752e3f5dc848bc09899aabde885",
+                "814e010dad171d3448849d074501bc60",
+                "a9b49019952cc0a4c9a3da157919515c"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-stair-broken/Models/wooden-stair-broken.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-stair-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-stair-broken/Materials/Timber.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-stair-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-stair-broken/wooden-stair-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-stair-broken/Models"
+            ],
+            "content": "a46afb5ae3b60c8dce55a8d39d21034708ccd35f3664258933db2514873e559d",
+            "parts": [
+                "Timber"
+            ],
+            "sheet": "ruins-debris-timber-finishes-01",
+            "cell": 12,
+            "hidden": false
+        },
+        {
+            "id": "wooden-window-broken",
+            "name": "Broken Wooden Window",
+            "category": "Ruins & Debris/Timber & Finishes",
+            "tags": "ruin, debris, wood, interior",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110353/wooden-window-broken-1.0.0.unitypackage",
+            "sha256": "3360b702f1815bf9a9f047764d7bf8f943da78e473a434a342d90305bdb3f6a3",
+            "size": 463211,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-window-broken",
+            "prefab": "4ff241ce427f0df4081542c33792e0b0",
+            "manifest": "205846656a79549428459eb283ef48e3",
+            "guids": [
+                "4ff241ce427f0df4081542c33792e0b0",
+                "58083914f9e7faa4b820f50e14541e03",
+                "7319b5c88531af4499e3c14d96877474",
+                "cefa641a137de254d94ca047d7eebab3",
+                "e8dcd0ce52aef114e8772e8b08e95241",
+                "fcdd318e6f5e1bc438388194bb9f90c3"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-window-broken/wooden-window-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-window-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-window-broken/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-window-broken/Materials/Timber.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-window-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Timber & Finishes/wooden-window-broken/Models/wooden-window-broken.fbx"
+            ],
+            "content": "85a1e7c8b674b3309c6c39789ef91e29a021a9651e31fcc5170b5a7a601f9ff8",
+            "parts": [
+                "Timber"
+            ],
+            "sheet": "ruins-debris-timber-finishes-01",
+            "cell": 13,
+            "hidden": false
         }
     ],
     "shared": [
@@ -72514,6 +73087,16 @@
             "guid": "433fca4a749812145825145b8b3cd35f",
             "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Paint_Normal.jpg",
             "hash": "503196f0315313abe4e40c5c0f0ffa2e936a8aed5e047ab79363c71c2ffa7e74"
+        },
+        {
+            "guid": "65c7ee95c72778d40818760293bce9ec",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Char_Color.jpg",
+            "hash": "195403df926f00862516be28f8e452bc1029dd903fa8c37573ff6eaa9714ca23"
+        },
+        {
+            "guid": "39c3b6aaff4cfe24f937d7c1cf106f3b",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Char_Normal.jpg",
+            "hash": "818e39a50be932bd8fedf4c5fb87260ab7cc493967517d13f70c3d3386298235"
         }
     ]
 }
