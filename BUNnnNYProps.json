@@ -27,7 +27,8 @@
         "Lighting/Street & Outdoor",
         "Lighting/Wall",
         "Office & Stationery/Books & Documents",
-        "Office & Stationery/Stationery & Supplies"
+        "Office & Stationery/Stationery & Supplies",
+        "Ruins & Debris/Rubble"
     ],
     "sheets": [
         {
@@ -361,6 +362,15 @@
             "size": 197637,
             "columns": 8,
             "rows": 5,
+            "cellPixels": 256
+        },
+        {
+            "id": "ruins-debris-rubble-01",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/ruins-debris-rubble-01-2b600fe6.jpg",
+            "sha256": "2b600fe6fb2edbdb591c0ffec0479533f2e419a33601963eda817deb0c83a308",
+            "size": 138843,
+            "columns": 8,
+            "rows": 4,
             "cellPixels": 256
         }
     ],
@@ -65819,6 +65829,1240 @@
             "sheet": "office-stationery-stationery-supplies-03",
             "cell": 36,
             "hidden": false
+        },
+        {
+            "id": "broken-asphalt",
+            "name": "Broken Asphalt Pieces",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, concrete",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/broken-asphalt-1.0.0.unitypackage",
+            "sha256": "16c1276ca4748f89ef16086390dd481e17f727968534fec661683526b6b33ef9",
+            "size": 3509914,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-asphalt",
+            "prefab": "b670fc282e48343449a706eecf75d7b1",
+            "manifest": "2e7b5325afb7fab4e8054aaccd27d7bd",
+            "guids": [
+                "13f428af285596047b8b81be0f1112f6",
+                "2ad98c673e60fc34eb6cfa64c2f53bdb",
+                "60a2df75dd45fe844a4778c31412cb9f",
+                "8770fde063b25264cbbdce9a6119fbc9",
+                "8b0f9eb1b5b1bb547ac7650d4d1546f9",
+                "b670fc282e48343449a706eecf75d7b1",
+                "e2892e16e646be841ab2f6b932656da6"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-asphalt/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-asphalt/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-asphalt/Materials/Asphalt.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-asphalt",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-asphalt/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-asphalt/broken-asphalt.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-asphalt/Models/broken-asphalt.fbx"
+            ],
+            "content": "e3c4c63f4a87b07ba03f63534a52ee69e71969987e0fd7cf190192e709791652",
+            "parts": [
+                "Asphalt",
+                "Dust"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 0,
+            "hidden": false
+        },
+        {
+            "id": "broken-kerb",
+            "name": "Broken Kerbstone",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, concrete",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/broken-kerb-1.0.0.unitypackage",
+            "sha256": "5b0782af32316213fe1ee46f085bd49483cf6e3fef46b20d0a7391cb26556e1d",
+            "size": 2523644,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-kerb",
+            "prefab": "49127886c92e9534a8a4fa83c7b512a2",
+            "manifest": "889078dc9f070974ca471ec6d4cd0d3b",
+            "guids": [
+                "02a462b8e020e9c41a2848259332951c",
+                "158324f9f0fd9404a8670cc981763456",
+                "244ba08d6d8620945a2c7168544d49a3",
+                "3d206515565f6c9448a1580c3d1eb63e",
+                "49127886c92e9534a8a4fa83c7b512a2",
+                "be07c57af9f7f3f408998824103076ff",
+                "e8ba9d6a4efcd3a45bea6d9b57daa077"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-kerb/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-kerb/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-kerb/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-kerb",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-kerb/broken-kerb.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-kerb/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/broken-kerb/Models/broken-kerb.fbx"
+            ],
+            "content": "98a04bb5f70ce3647a223660a8f800ae4ae91ae73e33f390c128aedc175998cb",
+            "parts": [
+                "Concrete",
+                "Broken Concrete"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 1,
+            "hidden": false
+        },
+        {
+            "id": "concrete-boulder",
+            "name": "Concrete Boulder",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, concrete",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/concrete-boulder-1.0.0.unitypackage",
+            "sha256": "b97196405da85c6a421e2e583c60d12736456f5be53ac65b91cafe4654a08e3f",
+            "size": 3288320,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-boulder",
+            "prefab": "fbe02710e0c31654baee359e87ff1245",
+            "manifest": "f32d305c003679c479b983a170bf7453",
+            "guids": [
+                "55563c44d845c8249bfebbcdd5bb5378",
+                "5abb761ae9e810545bb2c62b814b2e61",
+                "965f590cbd399c54e9934ed4fe6ca284",
+                "a34026e89aadee442ad8abe93ca943b0",
+                "c55b90aaab151914da682b884bc442f5",
+                "df83e56ba6e0b1746b8e09e4c4652156",
+                "fbe02710e0c31654baee359e87ff1245",
+                "feab0de983273904fb1d911600a57378"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-boulder/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-boulder/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-boulder/Models/concrete-boulder.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-boulder/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-boulder/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-boulder/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-boulder/concrete-boulder.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-boulder"
+            ],
+            "content": "3615a12144d399b1376f80242b6e24257792ff89fc13e9dc8f0200086b849128",
+            "parts": [
+                "Rebar",
+                "Broken Concrete",
+                "Concrete"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 2,
+            "hidden": false
+        },
+        {
+            "id": "concrete-chunk-corner",
+            "name": "Concrete Corner Piece",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, concrete",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/concrete-chunk-corner-1.0.0.unitypackage",
+            "sha256": "4ef1b9fb243bc59f509a20b22c4a237b3b19a378151295d744e8be55b8f1e3e0",
+            "size": 2546806,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-corner",
+            "prefab": "2a161892dae7f9b44a998aa965c82f9a",
+            "manifest": "4ed0351937873634b9c4226a00ec0b86",
+            "guids": [
+                "2a161892dae7f9b44a998aa965c82f9a",
+                "4d4dae916de473c40b8a803aaf01e022",
+                "613e7a962246d40478d458460c5acfbe",
+                "64932dca84ee6ba45ab7d00c39f2d9f2",
+                "76fa7168184ff2e4fa178584c9b4d4fc",
+                "98997bea30c4bb348a3cf9d31a010e09",
+                "ffe49c3f69f6dbe4b976382ce1fb56ec"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-corner/concrete-chunk-corner.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-corner/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-corner/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-corner/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-corner/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-corner/Models/concrete-chunk-corner.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-corner"
+            ],
+            "content": "d90c9b0bb303c0d687c65c9bcb31060017067517fefd7f541f5b982d2fe264b8",
+            "parts": [
+                "Concrete",
+                "Broken Concrete"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 3,
+            "hidden": false
+        },
+        {
+            "id": "concrete-chunk-pipe",
+            "name": "Concrete Chunk with Pipe",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, concrete",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/concrete-chunk-pipe-1.0.0.unitypackage",
+            "sha256": "d2f734cee93f7b32660fb24a941d6bf5fecddbdc4e7fe041b6e86eef575bb187",
+            "size": 4536606,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-pipe",
+            "prefab": "57eab0217901de14fb70f22d5adc53a1",
+            "manifest": "6a999fb7597f5c946a69fae744951287",
+            "guids": [
+                "081bbe2f2afb01f4685e0c98a97a8a39",
+                "3fa46405e1076e54cbb8f01e9f8f2c72",
+                "57eab0217901de14fb70f22d5adc53a1",
+                "5a211bd12db28174289e2a80d813c680",
+                "821d836871a62944bad1a1e0b866b856",
+                "86ead748f5d70214e93b1978ea37b833",
+                "ab8f4bd42be2ed2419f9b12b5bd8a939",
+                "e8d4e34016ab3f84397e97f94847b38a",
+                "ec9433b3e6db68c4eb4e91625bc7ebeb"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-pipe/Models/concrete-chunk-pipe.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-pipe/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-pipe/concrete-chunk-pipe.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-pipe/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-pipe/Materials/Rusty_Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-pipe/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-pipe/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-pipe/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-pipe"
+            ],
+            "content": "b609e769e93b4de94e0b988460a1daf4372de8737769524aedd030f01f67da7a",
+            "parts": [
+                "Rebar",
+                "Broken Concrete",
+                "Concrete",
+                "Rusty Steel"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 4,
+            "hidden": false
+        },
+        {
+            "id": "concrete-chunk-rebar",
+            "name": "Concrete Chunk with Rebar",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, concrete",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/concrete-chunk-rebar-1.0.0.unitypackage",
+            "sha256": "533695d68d2a7658e167f34e2508697b1c3b5b83dbcf97775efbc5c7d1001486",
+            "size": 3201554,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-rebar",
+            "prefab": "16fbfd6c62f4f62439fe3af0c42c8f0f",
+            "manifest": "fdd7688d3e8070d43a69be008b0d960d",
+            "guids": [
+                "16fbfd6c62f4f62439fe3af0c42c8f0f",
+                "7aa2b389f1477a740bfc3a65a97c29ff",
+                "7e59720510a648e47ba3fe22bd90803f",
+                "b72def12cb5868d41b957a21de104026",
+                "b9d493f2926a64e419c24e094fc7e52e",
+                "d1ccb50eb7019ff4fb6bb2428a84eca1",
+                "d62113f87201b204e8fdc37b766e5f3d",
+                "eab554fb2a7347946abcb059a11c3a52"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-rebar/concrete-chunk-rebar.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-rebar/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-rebar/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-rebar/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-rebar/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-rebar/Models/concrete-chunk-rebar.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-rebar/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-rebar"
+            ],
+            "content": "8aad7b13412a9e89c95ad957568b9065e6b37a56f9a2b59cb45b0d9e0f4cf59f",
+            "parts": [
+                "Rebar",
+                "Broken Concrete",
+                "Concrete"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 5,
+            "hidden": false
+        },
+        {
+            "id": "concrete-chunk-small",
+            "name": "Small Concrete Chunk",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, concrete",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/concrete-chunk-small-1.0.0.unitypackage",
+            "sha256": "2fd3835d4333e97090cac2bb0280a9c79f7b2f97445a5a1335a57869e836bfb4",
+            "size": 2560660,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-small",
+            "prefab": "f8ca1aee55e72424aa97eadb6d0b3986",
+            "manifest": "0199ba28f3f673d4e999f7429a2e82be",
+            "guids": [
+                "07021759467227149a5063db9813c6dc",
+                "13e7dbcf7630d064790a28164c851808",
+                "168b7d93094d473438a91a0443987c44",
+                "188130a26cc8ea348b4b5af91a328a3a",
+                "a0cc2606eecaa4a45a44a9dd1367e440",
+                "f68397c91303c9448b477a04cd0394b9",
+                "f8ca1aee55e72424aa97eadb6d0b3986"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-small/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-small/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-small",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-small/Models/concrete-chunk-small.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-small/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-small/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-chunk-small/concrete-chunk-small.prefab"
+            ],
+            "content": "afffffc088e48ed4977f684de38bb60ca6865b11c17c52b53ff7ee4b021f5fc7",
+            "parts": [
+                "Broken Concrete",
+                "Concrete"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 6,
+            "hidden": false
+        },
+        {
+            "id": "concrete-flakes",
+            "name": "Concrete Flakes",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, concrete",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/concrete-flakes-1.0.0.unitypackage",
+            "sha256": "0f2f52a64ed16f768da8e53742d19412bb6e994efbf3e6c15af030dc1ae621c3",
+            "size": 2548961,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-flakes",
+            "prefab": "05771cbd10fc1e64a8c82b9a8e4444bb",
+            "manifest": "a1514ec1abd28df428b452a805d7ab6a",
+            "guids": [
+                "05771cbd10fc1e64a8c82b9a8e4444bb",
+                "2393284e9abcdde45a4d181b1fd6b47e",
+                "9fababceca0f3b04fadfdf79b0391a96",
+                "ad290c648be2007428d3af1d76b29895",
+                "b256eaf2241ebab42aa896bb8ae02257",
+                "ebafa7595ddae0d40a39b4b452b2659a",
+                "f99baf0f46bfe064387921cace7dbfec"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-flakes/concrete-flakes.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-flakes/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-flakes/Models/concrete-flakes.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-flakes/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-flakes",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-flakes/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-flakes/Models"
+            ],
+            "content": "2775976bd2f4438afb8b49b2ae8f150823c18929b6294a7c1debd57bd4ae5ff1",
+            "parts": [
+                "Broken Concrete",
+                "Concrete"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 7,
+            "hidden": false
+        },
+        {
+            "id": "concrete-pieces",
+            "name": "Scattered Concrete Pieces",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, concrete",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/concrete-pieces-1.0.0.unitypackage",
+            "sha256": "8c8e8c884305ee01e3e6d9188e1db056c511cab246b615f1a157c0259ff1bc70",
+            "size": 2609344,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-pieces",
+            "prefab": "56dc55cf715ce6a49806a98a08794ba9",
+            "manifest": "172f2a789d747a84d88a35aa4b28bb1b",
+            "guids": [
+                "0ad030cec6ff75d478989e438b1862ef",
+                "0c623ca4655fe9d4dad70501cbbfc8dc",
+                "3da9517dc2b9f5c438a9517de8c722a3",
+                "56dc55cf715ce6a49806a98a08794ba9",
+                "7729b791c4b489b4a84b7205c4940f01",
+                "99d532a73a400664c8a3261997ebcf3e",
+                "fe75fd3eecf535143b62e6f3803f4190"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-pieces/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-pieces/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-pieces",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-pieces/concrete-pieces.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-pieces/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-pieces/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-pieces/Models/concrete-pieces.fbx"
+            ],
+            "content": "c292eea0495ac9b6ab208ab0ba227d840b0a5d6dea2bc49fae12891277f1d43c",
+            "parts": [
+                "Broken Concrete",
+                "Concrete"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 8,
+            "hidden": false
+        },
+        {
+            "id": "concrete-shard",
+            "name": "Concrete Shard",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, concrete",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/concrete-shard-1.0.0.unitypackage",
+            "sha256": "82b4e8e9280f599af23c4da309fdfcc72434a476c64dca2ea825f40defb2b74f",
+            "size": 3132834,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-shard",
+            "prefab": "237c84708c7251a46b3aa6e5dd98d55a",
+            "manifest": "df1d7288e1d07a1489f431631dcfac40",
+            "guids": [
+                "16fa7b4542d9e04468607d9fa4c07e44",
+                "237c84708c7251a46b3aa6e5dd98d55a",
+                "4e32c06a33e658741bcc497cb1689bf0",
+                "7dfea2bfefd2179498a6bcb6e7958db5",
+                "abcfae4802d1fe046ab6af77c79be4f7",
+                "c9fe0be5752551a499640eea95f33565",
+                "f26dbf2f8bf513c44a546f66f7d08164",
+                "f7571c428cbd95747880e7d5015a9af6"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-shard/Models/concrete-shard.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-shard/concrete-shard.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-shard/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-shard",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-shard/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-shard/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-shard/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/concrete-shard/Materials/Broken_Concrete.mat"
+            ],
+            "content": "29a054e6cb88840299b70265d83d25304ebb43f21820f7a31bf8e9218fa8f56b",
+            "parts": [
+                "Rebar",
+                "Broken Concrete",
+                "Concrete"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 9,
+            "hidden": false
+        },
+        {
+            "id": "foundation-block",
+            "name": "Broken Foundation Block",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, concrete",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/foundation-block-1.0.0.unitypackage",
+            "sha256": "039534da3b34cb7d02d3552364b785748e703ef09c5d5fbbc88e374f18d8c230",
+            "size": 3193526,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/foundation-block",
+            "prefab": "48372d2ea65808945a7503e7a51334e6",
+            "manifest": "ce8176e0e1f72ee40a5f69faf01417e1",
+            "guids": [
+                "1140d46bff457f043ada82744fc30667",
+                "2db372a3f45722648a4c87b82d65cbc7",
+                "48372d2ea65808945a7503e7a51334e6",
+                "5a905bb7f87b2b846afd083778d7c9c5",
+                "7904f68b68e5864498488c1c947b9c52",
+                "92c72bd08570f8b47b4c61ce7dd9a9d3",
+                "bbe96414fe43ae648b373c6f5425a348",
+                "eb90b9b3617bb1641928970b9f846735"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/foundation-block/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/foundation-block",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/foundation-block/foundation-block.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/foundation-block/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/foundation-block/Models/foundation-block.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/foundation-block/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/foundation-block/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/foundation-block/Materials"
+            ],
+            "content": "041ca4cbed47349e5d51814f2ee786bbfbf04582f8dad51c42301bbb8e3c417a",
+            "parts": [
+                "Rebar",
+                "Concrete",
+                "Broken Concrete"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 10,
+            "hidden": false
+        },
+        {
+            "id": "painted-wall-chunk",
+            "name": "Painted Wall Chunk",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, concrete",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/painted-wall-chunk-1.0.0.unitypackage",
+            "sha256": "811630b92e85e1e1bdc3715b06f437e983f282d1b5984f9f7bc1c1739d762b95",
+            "size": 5339375,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/painted-wall-chunk",
+            "prefab": "0b4e7d76983fdff48b7438cd28795264",
+            "manifest": "d18bf4257421800429e62159b03e8d7a",
+            "guids": [
+                "03e0b2493bf27d846a96345ab0342e17",
+                "08f6f0f0eebc77248a1dcb5e90dbf691",
+                "0b4e7d76983fdff48b7438cd28795264",
+                "169c71bb274bbaa44993b9ead716886c",
+                "2a179a0e46b848e4db6dd9e23d43fd1a",
+                "33db4a7f8e322f84c9be89059bb3110a",
+                "54a01940315de0d40a3a2c111c5497e0",
+                "77706b387709937408b52ec53f5d9f79",
+                "a882d8d73843cfd4e8c1e6a6d7cee6c9",
+                "ada4eb2dc7ab0264ebcb07bf8ce91965"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/painted-wall-chunk/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/painted-wall-chunk/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/painted-wall-chunk/painted-wall-chunk.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/painted-wall-chunk",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/painted-wall-chunk/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/painted-wall-chunk/Models/painted-wall-chunk.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/painted-wall-chunk/Materials/Render.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/painted-wall-chunk/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/painted-wall-chunk/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/painted-wall-chunk/Materials/Plaster.mat"
+            ],
+            "content": "812db9c53686c59bf30f20e4bd400a93ff77e39f33c641ca68a2db17707725d8",
+            "parts": [
+                "Rebar",
+                "Concrete",
+                "Broken Concrete",
+                "Plaster",
+                "Render"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 11,
+            "hidden": false
+        },
+        {
+            "id": "rubble-berm",
+            "name": "Long Rubble Bank",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, heap, pile",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/rubble-berm-1.0.0.unitypackage",
+            "sha256": "bed4154b0551ccc7197d0bdfb1dd143152e2a1d8f4d64aa2e0bf8a7467940c53",
+            "size": 5661974,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-berm",
+            "prefab": "656fdcd4f98978c44aaa4aa594339acd",
+            "manifest": "5cbf6d886bf60c849a93d053332ffdab",
+            "guids": [
+                "01e48069ac8eb0a4ababc0f7075aadc9",
+                "2329b481402c3954eb952c89f5971cc3",
+                "4c147aaaaa8c0f74ca4531dd5be55738",
+                "4f62181151d625144bc93082a800d879",
+                "57fba05a49407de43bb2652314b3a64c",
+                "656fdcd4f98978c44aaa4aa594339acd",
+                "a0694a4b7802fee468687d11c54d4e79",
+                "a3ecdb8959afa474d80902599b54a778",
+                "d1240aac682f1054283269057ccff582"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-berm/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-berm/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-berm/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-berm/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-berm/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-berm/rubble-berm.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-berm/Models/rubble-berm.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-berm",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-berm/Materials/Rebar.mat"
+            ],
+            "content": "97509507bb50eb126b44aae3801b02cf1e56230b747bc35f461157ca7207d73f",
+            "parts": [
+                "Dust",
+                "Concrete",
+                "Broken Concrete",
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 12,
+            "hidden": false
+        },
+        {
+            "id": "rubble-block",
+            "name": "Block Rubble Heap",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, heap, pile",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/rubble-block-1.0.0.unitypackage",
+            "sha256": "54567220ba16cb8f27c06340652f528c50eb0ecbb3596ad6e5a1401eca01d044",
+            "size": 3993688,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-block",
+            "prefab": "d36ee018b42bf5340a864bc2640a1ce2",
+            "manifest": "1aea302aa4ee349458dcfc8b759d6abe",
+            "guids": [
+                "22d01624e98c65e4c901a8b934d81b2d",
+                "5756fb55dd11ef44ab83c7cf7bfb85ea",
+                "829b118fb54e82640a2627a0782ccf5a",
+                "94de21140d687664d92bf3ce8cca4927",
+                "9982e557eb817aa42829ed7e2299edcb",
+                "d36ee018b42bf5340a864bc2640a1ce2",
+                "e1b4574841c18bd47af9db614f2aea0b"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-block/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-block/Materials/Block.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-block/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-block",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-block/Models/rubble-block.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-block/rubble-block.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-block/Models"
+            ],
+            "content": "b3b3efcd15255cad534248a2b53f4c80c30bc4caef3137a5640989ada920a1fc",
+            "parts": [
+                "Dust",
+                "Block"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 13,
+            "hidden": false
+        },
+        {
+            "id": "rubble-brick",
+            "name": "Brick Rubble Heap",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, heap, pile",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/rubble-brick-1.0.0.unitypackage",
+            "sha256": "2d641db9e6ff3f5b619b5a98954a63d148b83c14bf0ea1d8b60aa40e927a7de6",
+            "size": 4664072,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-brick",
+            "prefab": "dd2106b38e8b46e49a9c68e8aa24d51b",
+            "manifest": "49a27d82a8deb774d802f0ad9ccbffde",
+            "guids": [
+                "0e2a1ee2c6b1eda42a534fd73ae4316b",
+                "1350775610a9bbd4e9b710c11c35e9ef",
+                "24fca9f6ab6c77e4aa538d97bb7bc0b8",
+                "4941ca2873da03942bd02d6913fad07d",
+                "75c1fbcb7cadd444b88c16b405e8c983",
+                "bc70c4a384a12244dbb212dd626a84be",
+                "c2381292f775a9941a4ce43cc73e3cf4",
+                "dd2106b38e8b46e49a9c68e8aa24d51b"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-brick/Models/rubble-brick.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-brick/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-brick/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-brick/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-brick",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-brick/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-brick/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-brick/rubble-brick.prefab"
+            ],
+            "content": "425d4d03dd527e3248f5f9a7d913389679c04da24d456613c70ca2d75a8d2321",
+            "parts": [
+                "Dust",
+                "Brick",
+                "Mortar"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 14,
+            "hidden": false
+        },
+        {
+            "id": "rubble-field",
+            "name": "Scattered Rubble Field",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, heap, pile",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/rubble-field-1.0.0.unitypackage",
+            "sha256": "6bfc7d256690e657c6615c8dbb1fa3de218cf34b65b412efc66ba3138c065577",
+            "size": 5437746,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-field",
+            "prefab": "edbfd0ea2b1b35e48972b02468d72239",
+            "manifest": "e5494437fe668c549bb2b7fc0d8504cb",
+            "guids": [
+                "0b1395976357fff40a9b53d1d16b4790",
+                "0d19a8b8c4599744a8811e67cfea5d35",
+                "1b91fa0fc7d9c3e4c8b2afa1799a8ccd",
+                "40b4654085f76a1468d728ad683c4420",
+                "d6d21b32cb6ad484d80f76902c6dcf7f",
+                "db666d877d0a8534fa9a9d5d495d8842",
+                "dd57fa5a1c22bbb4dba27007307bf304",
+                "edbfd0ea2b1b35e48972b02468d72239",
+                "fd1cf28690282594d8df565b4bc1c3f7"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-field",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-field/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-field/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-field/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-field/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-field/Models/rubble-field.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-field/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-field/rubble-field.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-field/Materials/Brick.mat"
+            ],
+            "content": "081b077cd1854011c143ddd83253892b568bc02abecf878bac734f7d022fe929",
+            "parts": [
+                "Concrete",
+                "Brick",
+                "Broken Concrete",
+                "Mortar"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 15,
+            "hidden": false
+        },
+        {
+            "id": "rubble-fines",
+            "name": "Heap of Dust and Gravel",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, heap, pile",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/rubble-fines-1.0.0.unitypackage",
+            "sha256": "4079854a1cf2f782f8eb8d1164113e9efce195bcf76bcc52a38a3630aa003785",
+            "size": 4981897,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-fines",
+            "prefab": "77f29713947fff843a2674a9ccb7b133",
+            "manifest": "b7d695b6e4df8a14387c71678592d72b",
+            "guids": [
+                "095d14fdcf8e8b84783e6c3326effe94",
+                "21381b66df2637e49aa276561ef06080",
+                "45bb6b7bc2d7dcf4fb1497780134bf2a",
+                "77f29713947fff843a2674a9ccb7b133",
+                "ca81675717ee9c74292fcf90c3de459a",
+                "ee020e5442a5f6146ab0d9d8139ae9d6",
+                "ee465c8665beb0845b28dcf9d82b4bb4",
+                "fe6640d995f42984db421c0240c63349"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-fines/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-fines/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-fines/Models/rubble-fines.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-fines/rubble-fines.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-fines",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-fines/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-fines/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-fines/Materials/Broken_Concrete.mat"
+            ],
+            "content": "6a3b68b81dcb1d646ad3edd8af0390a1d0f04a7bdb8f34584b7f3efacede9667",
+            "parts": [
+                "Dust",
+                "Broken Concrete",
+                "Concrete"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 16,
+            "hidden": false
+        },
+        {
+            "id": "rubble-heap",
+            "name": "Concrete Rubble Heap",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, heap, pile",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/rubble-heap-1.0.0.unitypackage",
+            "sha256": "50b26eefec9bed390ab5d6ef6fa35e68e6936cdfe37145ea1008ef76ffba5aea",
+            "size": 5520522,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap",
+            "prefab": "4291511a09a0db54a9cc9bc9d27cf596",
+            "manifest": "10e94a53992683142a3d46a9f4cf0eee",
+            "guids": [
+                "07c0d1c0b09e11140a827f6af60b52bd",
+                "0d6d925ea45534d4ca8a82ab5297b08e",
+                "3af6217a3a84ec544bebdd745679e929",
+                "4291511a09a0db54a9cc9bc9d27cf596",
+                "4b7023ad65b3ea245a1036f0e3511783",
+                "512b6e4892caa2148a701bfce1ae88a4",
+                "87891b522c97ff84997efca2ae53fc78",
+                "c55ba0ed4a7dd7d4dae493e69fca1a43",
+                "c65834aa8159971499645cb1fe41452e"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap/rubble-heap.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap/Models/rubble-heap.fbx"
+            ],
+            "content": "9a47553cbf14bde8805b53efd6246ea8e2f4463db746801246a9635e5e4779b8",
+            "parts": [
+                "Dust",
+                "Concrete",
+                "Broken Concrete",
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 17,
+            "hidden": false
+        },
+        {
+            "id": "rubble-heap-large",
+            "name": "Large Rubble Heap",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, heap, pile",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/rubble-heap-large-1.0.0.unitypackage",
+            "sha256": "047af5e9369323035b1f307677c8ed70dd23954b10cdf9ffc260b0e5ee0902d3",
+            "size": 5857128,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-large",
+            "prefab": "35b4785577c21924fa2ebbe6d8e503ab",
+            "manifest": "ffa41a003301d174992a11bf45378d50",
+            "guids": [
+                "05b461d3e4973e0488e6528ed89343a5",
+                "16ae2d6fb070a30488351c6a6bcf98f0",
+                "32c298ddf0b7aae4c9d1ae260ceee86b",
+                "35b4785577c21924fa2ebbe6d8e503ab",
+                "9c74545d0937a23418d2f9956f9ec9e0",
+                "a9f165a21caf3bb47ace20dd50c67ec2",
+                "af87170c503a540489691270d9f74da7",
+                "e068dbfe7200dea4eacba91a9ccb6c1e",
+                "faf7a5cd4b02a7a4da5138a3eedd0cd7"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-large/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-large/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-large/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-large/rubble-heap-large.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-large/Models/rubble-heap-large.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-large",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-large/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-large/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-large/Materials/Rebar.mat"
+            ],
+            "content": "938a540ce58e41c251370f8aa918fea96af538162e6bb4fde96787342f845617",
+            "parts": [
+                "Dust",
+                "Broken Concrete",
+                "Concrete",
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 18,
+            "hidden": false
+        },
+        {
+            "id": "rubble-heap-small",
+            "name": "Small Rubble Heap",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, heap, pile",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/rubble-heap-small-1.0.0.unitypackage",
+            "sha256": "6c239ee2985ebfb7b18b592b88e87576473dfc45b1502bf691c363b60ab1b366",
+            "size": 5187493,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-small",
+            "prefab": "3871d18bcddca71409312bdb79defdb7",
+            "manifest": "19fd03743275652479f15dc186f53bb8",
+            "guids": [
+                "0952d580189a779438c341a871620e43",
+                "1d40fdda89ec4a048ab1f5a9f9a3425d",
+                "3871d18bcddca71409312bdb79defdb7",
+                "573eda10433a17a479d2a121a243f62b",
+                "6d1271f6b1924ea4e9d637e26e4c9417",
+                "744fe02f0dc08af469eef6ed276183fa",
+                "9c2efa313cf9d0044af758faf28fee07",
+                "9d9cabbd996ea9e46ae200810591a9d6",
+                "b9e04725e90cbab4887dd42f886e1fbb"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-small",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-small/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-small/rubble-heap-small.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-small/Models/rubble-heap-small.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-small/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-small/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-small/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-small/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-heap-small/Materials/Broken_Concrete.mat"
+            ],
+            "content": "c3c26ede8fa748de2f03edb627b157ccee272b84a7f64c21ea344c0272b2adc8",
+            "parts": [
+                "Dust",
+                "Broken Concrete",
+                "Concrete",
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 19,
+            "hidden": false
+        },
+        {
+            "id": "rubble-mixed",
+            "name": "Mixed Building Rubble",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, heap, pile",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/rubble-mixed-1.0.0.unitypackage",
+            "sha256": "00d45aeaad2360c90111fbc5b279dda1d0467e62490270ba3c84f60c3cd039ca",
+            "size": 8229996,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-mixed",
+            "prefab": "052312392c6a0fe498ba3ee270d26e26",
+            "manifest": "93bfe3ac1a85e9f4ea3c58c656c7fd24",
+            "guids": [
+                "052312392c6a0fe498ba3ee270d26e26",
+                "12cdc8814773ccf45aa355811d7ab95b",
+                "2543187432b2742469251d97b3806515",
+                "362f76a95aa9097419f1d612a1e449cd",
+                "426ebe38311bf1c4f92a80b896c50724",
+                "5c7732bf41ecb8948a09a7b3eab306d8",
+                "5cedbada9c77dcc4695900411c6b66e8",
+                "73632a1c60609e142ae4fc18529f4386",
+                "9f80607196f25a74b926ed8497f62322",
+                "a91023d140bcb6a48a1163ecb0efe30c",
+                "aaf836ea331e0bd4c8f5d077e9a92deb",
+                "cf28c26fc783b604a9469b44802d0449"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-mixed/rubble-mixed.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-mixed/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-mixed/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-mixed/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-mixed/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-mixed/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-mixed",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-mixed/Materials/Timber.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-mixed/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-mixed/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-mixed/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-mixed/Models/rubble-mixed.fbx"
+            ],
+            "content": "c0f6e6cbadfa00864053b6e6372ddf080fa75de57fcc77fdedb933469b5e6ca2",
+            "parts": [
+                "Dust",
+                "Broken Concrete",
+                "Concrete",
+                "Timber",
+                "Brick",
+                "Mortar",
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 20,
+            "hidden": false
+        },
+        {
+            "id": "rubble-plaster",
+            "name": "Plaster and Board Rubble",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, heap, pile",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/rubble-plaster-1.0.0.unitypackage",
+            "sha256": "f3d14615d780b55921d1d0213e499d96f573ed3e770ae2bbc29f8acfa497a53c",
+            "size": 4882556,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-plaster",
+            "prefab": "82efaf5ebd3b9af4aaf9a5a6e1d14230",
+            "manifest": "536c9441bf9f60f47a89d028394b9c64",
+            "guids": [
+                "07d739ae70943314c9f6baf69cc1d8ea",
+                "0b894814601c32d49a080084bb82db99",
+                "222ee9152b7c79245b28ffb40bc0d794",
+                "239854d0781cf8c448628b72f0691326",
+                "4dcab6ea8dd530c4a84bdf633b41226d",
+                "82efaf5ebd3b9af4aaf9a5a6e1d14230",
+                "9352082ca320458478d5a9076f886364",
+                "ab396b5473722c74093bdd6a45023724",
+                "e7e34c1e885b397468ff3bc4218c87c1"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-plaster/Materials/Render.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-plaster",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-plaster/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-plaster/Materials/Gypsum.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-plaster/Models/rubble-plaster.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-plaster/rubble-plaster.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-plaster/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-plaster/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-plaster/Materials/Plaster.mat"
+            ],
+            "content": "ad888671a52f053a9665fe8eb39a1de90709066092318d9a18e16ad51e1f08ec",
+            "parts": [
+                "Dust",
+                "Plaster",
+                "Gypsum",
+                "Render"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 21,
+            "hidden": false
+        },
+        {
+            "id": "rubble-rebar",
+            "name": "Rubble Heap with Rebar",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, heap, pile",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/rubble-rebar-1.0.0.unitypackage",
+            "sha256": "0bf521e3188f4b4c979ea18fdb033d94bae2274626ff8de69c53eeaa42e7c25a",
+            "size": 5482139,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-rebar",
+            "prefab": "39b8d3fe8357f4347b0bc86054107ccb",
+            "manifest": "2262a51c267fa8545884bf3841cb1c77",
+            "guids": [
+                "15fceaf2d9affee4a977bf59cae9ff27",
+                "18ca7f8df952cf140a6a9ac2d6e4a073",
+                "39b8d3fe8357f4347b0bc86054107ccb",
+                "66bb85ae6fdea544f937fa7016a677cc",
+                "7ffdad026064e68499d2b685878dc65e",
+                "ddb813df5e923764ca462d973796aa88",
+                "e49250973a405064ca199130cb96eaf9",
+                "eeabc17ceb36cec4e8a45cf212a94faa",
+                "f4fd0d18421f00c4f9d0192ee2123d9c"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-rebar/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-rebar",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-rebar/rubble-rebar.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-rebar/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-rebar/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-rebar/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-rebar/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-rebar/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-rebar/Models/rubble-rebar.fbx"
+            ],
+            "content": "e030c44f343ef180706888b17ee8f58a26541d3fe2eb4f5aec5c527590bf6998",
+            "parts": [
+                "Dust",
+                "Broken Concrete",
+                "Concrete",
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 22,
+            "hidden": false
+        },
+        {
+            "id": "rubble-roof-tiles",
+            "name": "Roof Tile Rubble",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, heap, pile",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/rubble-roof-tiles-1.0.0.unitypackage",
+            "sha256": "59ba77bd4c9fdaf256de1a95c8a6e8738d5f1226152a9f445296855265a47198",
+            "size": 3660132,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-roof-tiles",
+            "prefab": "b8aa3bf99ae91ff419514c22ecaad196",
+            "manifest": "c20a76321f59aeb43823649c876df67f",
+            "guids": [
+                "07c7c7f8258b44544880589cb00e5ee3",
+                "0975932824a820247b9f8637361caa58",
+                "2183995004a0a9941aee94ed97a8f672",
+                "50d20ac41c4bfb04fb17915adfb67326",
+                "5bab5092c93d21a4ebf5d0c8091bb404",
+                "990bd8b978a2f594eaba3d9e029afba5",
+                "b8aa3bf99ae91ff419514c22ecaad196",
+                "bb1eb7c1da3c7f846af5e28c7a67d493"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-roof-tiles/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-roof-tiles/Models/rubble-roof-tiles.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-roof-tiles/Materials/Timber.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-roof-tiles/Materials/Roof_Tiles.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-roof-tiles/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-roof-tiles",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-roof-tiles/rubble-roof-tiles.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-roof-tiles/Materials"
+            ],
+            "content": "d0b8d42ab5c6703068238b8cc96d433bf933c74b17c0789ba51876bf71e0e00e",
+            "parts": [
+                "Dust",
+                "Roof Tiles",
+                "Timber"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 23,
+            "hidden": false
+        },
+        {
+            "id": "rubble-slabs",
+            "name": "Heap of Broken Slabs",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, heap, pile",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/rubble-slabs-1.0.0.unitypackage",
+            "sha256": "9d1b5c6491236595d92cbd1546088382500ee1b3d86bc088ccd4ed784af8c0fd",
+            "size": 5476768,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-slabs",
+            "prefab": "d9323750acafece41b2904333aaca2a3",
+            "manifest": "15f97eb3ca2377f4fb19c1c16e78d3b6",
+            "guids": [
+                "3b3ae48e59f812c468cbb1ee2b5216c3",
+                "3c449fd5917b7e144b1848baed3f0de8",
+                "430402168241d7348a640bcc78e0f957",
+                "d655f95e4b7c86540b75fde0a2fd1d34",
+                "d9323750acafece41b2904333aaca2a3",
+                "ec20c9b9d6ece3f43b87190431a059f7",
+                "eecb508fdfa0a4b45bd7fb24be777d77",
+                "f1a0a45d3011c3641a2e21cf349c873f",
+                "f41da3f3ab3798c4aaeb3f7dc86e033b"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-slabs/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-slabs/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-slabs/Models/rubble-slabs.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-slabs",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-slabs/rubble-slabs.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-slabs/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-slabs/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-slabs/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-slabs/Materials/Rebar.mat"
+            ],
+            "content": "8934bd27e635a375ad82fae35b77db5923c222b3f585bd59f5ab8cc21cd327be",
+            "parts": [
+                "Dust",
+                "Concrete",
+                "Broken Concrete",
+                "Rebar"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 24,
+            "hidden": false
+        },
+        {
+            "id": "rubble-timber",
+            "name": "Timber Rubble Heap",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, heap, pile",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/rubble-timber-1.0.0.unitypackage",
+            "sha256": "4d5261b7aba68dc3821dfa20e5e9de914ee9d10ef011eb24d1ea006c3980bc8c",
+            "size": 4797503,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-timber",
+            "prefab": "8771be1f4f637d44a8a7215d20b555f6",
+            "manifest": "110e75ca1e0e05e4aa0969eee7453ee9",
+            "guids": [
+                "03477ec3fca37a140aa222f384f4b851",
+                "623e90058c03d5444bce1477557f6085",
+                "6595a346984dbee4eb47ca3f538cb5a2",
+                "7e8bbeec6222de649b348ccc06ba19a7",
+                "8771be1f4f637d44a8a7215d20b555f6",
+                "93dead19a059109419b4dd017561d171",
+                "c390bf94c11d9304a93bde2096301c54",
+                "dd07b571d43a6424f9a6b9cdb94ef018",
+                "e85195cfb87b05e448ab5aaec976c0ee"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-timber/Models/rubble-timber.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-timber/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-timber/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-timber",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-timber/rubble-timber.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-timber/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-timber/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-timber/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/rubble-timber/Materials/Timber.mat"
+            ],
+            "content": "3bc9073d3f7e5f85c16bb428d5607b3b85726822e40eee6af50fb86dcc279935",
+            "parts": [
+                "Dust",
+                "Timber",
+                "Brick",
+                "Mortar"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 25,
+            "hidden": false
+        },
+        {
+            "id": "split-concrete-block",
+            "name": "Split Concrete Block",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, concrete",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/split-concrete-block-1.0.0.unitypackage",
+            "sha256": "2d2950e2ac43b3cb17f7f998c7ffba5b07e94b2d73dccd7d97addec0a5a0f048",
+            "size": 3239656,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/split-concrete-block",
+            "prefab": "3596f57346c45e94e86cf17db86d9eef",
+            "manifest": "495395381d9cc5e4a8a0a3c08a0e5b05",
+            "guids": [
+                "0bf34b97531e65343b8ba7c85cb37a29",
+                "1de9d4b26ea2ee2459547bcd5640a27a",
+                "3596f57346c45e94e86cf17db86d9eef",
+                "6e4226aaaf9721f4abf57e85ee2266a5",
+                "bd072e04f6ae9b040b7a6565046e7395",
+                "bff1c86427ac6e64f91c6c01e7386282",
+                "d02c296f597f73e458fbc0a894b717d2",
+                "f633abc57a10bf64f92f8a57348ebe94"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/split-concrete-block",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/split-concrete-block/Models/split-concrete-block.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/split-concrete-block/split-concrete-block.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/split-concrete-block/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/split-concrete-block/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/split-concrete-block/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/split-concrete-block/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/split-concrete-block/Models"
+            ],
+            "content": "007f1beac6e0f11bd5931abcbae2dd2a4344bf3c804396411ee2aca414be7e71",
+            "parts": [
+                "Rebar",
+                "Concrete",
+                "Broken Concrete"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 26,
+            "hidden": false
+        },
+        {
+            "id": "tiled-concrete-chunk",
+            "name": "Concrete Chunk with Tiles",
+            "category": "Ruins & Debris/Rubble",
+            "tags": "ruin, debris, rubble, concrete",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-105407/tiled-concrete-chunk-1.0.0.unitypackage",
+            "sha256": "52759e35deb280811d4ad681e9042441fdce12a0af2961ac87bc65af72fc481c",
+            "size": 3563636,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/tiled-concrete-chunk",
+            "prefab": "64353a52adc8d3c4a9e54d427cd469d6",
+            "manifest": "5cf5a989687142e49b1b0f6b3f6c2f09",
+            "guids": [
+                "172c18f428aec174ebc9ebfc10df88b8",
+                "1ae50ded08d646349a6cfe0ee43032b6",
+                "20c94baa9078d804a970619ee5a49e0f",
+                "2b4b463464fa83842aab1f711f93d1a4",
+                "2cb674b14563fd34dba2a88cb2fbca0a",
+                "585bbf74d367905489286bae6aac1295",
+                "64353a52adc8d3c4a9e54d427cd469d6",
+                "c5f57c7c7f3b08841807e98dd12d48db",
+                "e325b1c138591ab468d827b791dd3c85"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/tiled-concrete-chunk/Materials/Rebar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/tiled-concrete-chunk",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/tiled-concrete-chunk/Materials/Tiles.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/tiled-concrete-chunk/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/tiled-concrete-chunk/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/tiled-concrete-chunk/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/tiled-concrete-chunk/tiled-concrete-chunk.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/tiled-concrete-chunk/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Rubble/tiled-concrete-chunk/Models/tiled-concrete-chunk.fbx"
+            ],
+            "content": "1ae58b275ffa195c2c47a16e3d3281f98a3db18ce67949c51126fbd227e86e7f",
+            "parts": [
+                "Rebar",
+                "Concrete",
+                "Broken Concrete",
+                "Tiles"
+            ],
+            "sheet": "ruins-debris-rubble-01",
+            "cell": 27,
+            "hidden": false
         }
     ],
     "shared": [
@@ -67386,6 +68630,141 @@
             "guid": "dd3c9d7dcbe533b48b76d23e14a7fc5d",
             "path": "Assets/BUNnnNY_Tool/Props/Shared/box_surfaces/Box_Embossed_Normal.jpg",
             "hash": "71e91714aae52bcfa12b2738e357c07e1bd8dc5e8b956d42c89d588bd19e1b95"
+        },
+        {
+            "guid": "81313d1fc8892824bb1b04b3cafc8b36",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces",
+            "hash": "273746b85efa35aea22535f6c521d28c7feec9088b5f24c84ed2b8ed33451147"
+        },
+        {
+            "guid": "ade7455a80236774a97297aa7dc7efb1",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Asphalt_Color.jpg",
+            "hash": "579bda03c49cb8f9604e3b3d3c514850448e4ca252ad5e12103436b54d1b1a63"
+        },
+        {
+            "guid": "a31062c9785c2c647aa90073f2b91f22",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Asphalt_Normal.jpg",
+            "hash": "c91d6c5736cc271354fd1275f1fb4a8e25122d38151a7c0ce02cd144e682c350"
+        },
+        {
+            "guid": "e652200e6684de245ac1f353e7bf463c",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Dust_Color.jpg",
+            "hash": "9dce75279bf5d9af006e7379f828ececff57e412c1c91d6294ac5284e966c7e1"
+        },
+        {
+            "guid": "0d4f034c7db3fbe45ad87dad28ccb837",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Dust_Normal.jpg",
+            "hash": "95e59787579a9f82557f8ab2112e5d3b3143138e446d80e182fedd4ba46e036f"
+        },
+        {
+            "guid": "d0df8ea955fb7b045a568b709265af1b",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Break_Color.jpg",
+            "hash": "b3e7f748e7037a7ae9d50e66fb04313acad4ae8b1aa714f779e25cfd2a4c629f"
+        },
+        {
+            "guid": "bc93ce327ba64784bbbacec242f0a5f2",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Break_Normal.jpg",
+            "hash": "5a574da848c149c6a6b8fd9d2f6f7f5ddbde16b4204a0a7a3fc83dbacab59fae"
+        },
+        {
+            "guid": "2c23f430ad913c64c962a1e2abb46c16",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Cast_Color.jpg",
+            "hash": "16b929860ec9658df49d8259a4a9dbac0f03b6573213181fcb4dfa4d32684fe7"
+        },
+        {
+            "guid": "16163139891fb554bb21e86d25e5b98a",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Cast_Normal.jpg",
+            "hash": "4b698b8214ed2d72ef77e6fa69ac034d309334b2bf42fe81fceb2f4d00b087ab"
+        },
+        {
+            "guid": "3826b917a15dd2241883361bb1c483b9",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Rebar_Color.jpg",
+            "hash": "e39c545e3f99bee1c6fdba213c98ef931f117ed01f3cb4b2b3bbc99e997ae864"
+        },
+        {
+            "guid": "d6b773ceb8265a14c941946c8f4de9a9",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Rebar_Normal.jpg",
+            "hash": "87e1e8c53348121d27f1c9931c1b357771a0c34f9aea46a2759e1553b4cfd679"
+        },
+        {
+            "guid": "c81aba5e7cd304849ac2b861ba12919f",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Rust_Color.jpg",
+            "hash": "40f85be70a25786914cfda60014e55262aece13dae999408c4b9d8d992eb2105"
+        },
+        {
+            "guid": "6fc255165d0eda24d9618a55ca46e3ee",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Rust_Normal.jpg",
+            "hash": "567f1ecfeb13d47e22d609ddfc75cfba420c6bd9ffc3707c6294aea0aed89567"
+        },
+        {
+            "guid": "c2853fac73da6e04dbf4567bcea9914c",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Mortar_Color.jpg",
+            "hash": "bc6f3d78a0458eb8cf96883dd40e1184e335db142f639e8c12333001d341cf0a"
+        },
+        {
+            "guid": "483055d611cbc08499902f3a747b73d4",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Mortar_Normal.jpg",
+            "hash": "0f9122aa5cb6ca4c0b4b81d5474cb4c39d0da63854057e7806925a5760037275"
+        },
+        {
+            "guid": "e9305e03d7454af40932fbc93083b836",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Plaster_Color.jpg",
+            "hash": "13594870f7d4aee1b7d2c3e35a6e05e58300c194ed10e9707d5bf03c258001da"
+        },
+        {
+            "guid": "ff5d885db4efff24bb30d49f2f7909a6",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Plaster_Normal.jpg",
+            "hash": "558b40a139ea412686d0f358114d9892205fb4520291a5a056701bf8fada357e"
+        },
+        {
+            "guid": "88e688909d2a9584caca258c4effe5ac",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Block_Color.jpg",
+            "hash": "1ec9ee99aa2fd6467ea5c45e4a5e94f3db21e8ee57462054ecd945e4d411e4f5"
+        },
+        {
+            "guid": "74aaadc22405a3346af7c1cbbfd5906f",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Block_Normal.jpg",
+            "hash": "0fd671719ca7063ce0a102a9b1396014156c49ab3f764425d659fc38529e071c"
+        },
+        {
+            "guid": "1163870c28da6eb458a044332eb70fc4",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Clay_Color.jpg",
+            "hash": "a0078e1c4eeb311963ed0b45518e40ada1ad43e0edcf59d2113f0b60ca1cee78"
+        },
+        {
+            "guid": "c75449ad1ebfeb843ada9df1d5a3cf67",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Clay_Normal.jpg",
+            "hash": "e83754a1a4dbf20e1afef2f68d4192f257f78d6e852000ec94152b1f43291901"
+        },
+        {
+            "guid": "3ca6174e5cafbaf4e8f4562ab655dcac",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Timber_Color.jpg",
+            "hash": "9a9ce78e6a45a20c483e8db113f13d3d465c796700db4c9306f5a47400be58ae"
+        },
+        {
+            "guid": "bd8adfc8da548d74bb97a6b10564f1c7",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Timber_Normal.jpg",
+            "hash": "de2ddc051b045f6ad26d963996f5ebb0d58f98f30f110b4fd49563ff76f0f5de"
+        },
+        {
+            "guid": "98d96de75e1952949b14770eb6226ecc",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Paper_Color.jpg",
+            "hash": "2da254723fff8d91664fc27b13400293d74082d6a20128fbdbdaccc11f79f6d5"
+        },
+        {
+            "guid": "0f45229cec7c17f4786ea69379b35f97",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Paper_Normal.jpg",
+            "hash": "8d60a2f8534882be7df22e3db32d5c676d787c799642b224d47d50c55b433326"
+        },
+        {
+            "guid": "d0901e4540f332f4b92697654178ae28",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Glaze_Color.jpg",
+            "hash": "5efb0601dd2b320378e9f28605ed26bb52de18cca7693690d921ae30f8ce74d0"
+        },
+        {
+            "guid": "04ee98de9283c624499f0396ce8851c9",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Glaze_Normal.jpg",
+            "hash": "6494ae5ea050fc6241c80af63836a1377a0927e4b944d92e0747a66ff540ab6e"
         }
     ]
 }
