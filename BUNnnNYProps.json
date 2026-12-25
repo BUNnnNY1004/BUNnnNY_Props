@@ -29,7 +29,8 @@
         "Office & Stationery/Books & Documents",
         "Office & Stationery/Stationery & Supplies",
         "Ruins & Debris/Rubble",
-        "Ruins & Debris/Concrete Ruins"
+        "Ruins & Debris/Concrete Ruins",
+        "Ruins & Debris/Brick Ruins"
     ],
     "sheets": [
         {
@@ -363,6 +364,15 @@
             "size": 197637,
             "columns": 8,
             "rows": 5,
+            "cellPixels": 256
+        },
+        {
+            "id": "ruins-debris-brick-ruins-01",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/ruins-debris-brick-ruins-01-c31b1295.jpg",
+            "sha256": "c31b129597c2accd38fafbaff59c4bda51300fceacd2c4ca51dbe97bcb3c69ac",
+            "size": 116902,
+            "columns": 8,
+            "rows": 3,
             "cellPixels": 256
         },
         {
@@ -68857,6 +68867,704 @@
             "sheet": "ruins-debris-concrete-ruins-01",
             "cell": 40,
             "hidden": false
+        },
+        {
+            "id": "block-wall-broken",
+            "name": "Broken Block Wall",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/block-wall-broken-1.0.0.unitypackage",
+            "sha256": "f43ab517e4bba025181024a41f428ac390b398dc3238eab3a1dd4dbcea9d3af2",
+            "size": 3067965,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/block-wall-broken",
+            "prefab": "8dbffb710f41f4e43bf8e722fe2afa12",
+            "manifest": "13b098bba0b60274597092405a868d40",
+            "guids": [
+                "239272135fe5fa947b890b2220dc8db0",
+                "46a632cd4ec0f1145821c173f4221810",
+                "46da9bcee2c708a41a26a46b85aeac1f",
+                "605730062a01e734baac7b9e134e4a76",
+                "7ef34e04ffe0eb24889e1a5cebe7cbe1",
+                "8dbffb710f41f4e43bf8e722fe2afa12",
+                "db250868b39a60048a27fd6ae8feec9a"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/block-wall-broken/Materials/Block.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/block-wall-broken/Models/block-wall-broken.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/block-wall-broken/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/block-wall-broken/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/block-wall-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/block-wall-broken/block-wall-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/block-wall-broken/Materials"
+            ],
+            "content": "c8edb1cd790bef9cb2f7d5c068ecf0e9b9b32750dfda4833bd4ba38ce46995c5",
+            "parts": [
+                "Block",
+                "Mortar"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 0,
+            "hidden": false
+        },
+        {
+            "id": "blocks-broken",
+            "name": "Broken Hollow Blocks",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/blocks-broken-1.0.0.unitypackage",
+            "sha256": "2cffd82a9be2616743e9491ee4ec8be123ffa6f54f034258494c983cbbb68b1c",
+            "size": 1779486,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/blocks-broken",
+            "prefab": "ca51c6b83c39f14469e9002180bee546",
+            "manifest": "27aea3d7d93f2c74e8e08371bcca2b1f",
+            "guids": [
+                "6711630d61a29954088742f01f0c3b48",
+                "7ff751c5b60f9744c9336025414c56f8",
+                "acd914d691fb7054d92ac941f84d41c1",
+                "ca51c6b83c39f14469e9002180bee546",
+                "e5e92c7e45e39a14f8115c21a83bcafd",
+                "facb6afcc05ade64b9238260fa713a82"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/blocks-broken/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/blocks-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/blocks-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/blocks-broken/blocks-broken.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/blocks-broken/Models/blocks-broken.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/blocks-broken/Materials/Block.mat"
+            ],
+            "content": "6421e4d2846a43d43d90a07bc7c3b9fa6efb1c2f178da632738db5de510e371c",
+            "parts": [
+                "Block"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 1,
+            "hidden": false
+        },
+        {
+            "id": "brick-arch",
+            "name": "Broken Brick Arch",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/brick-arch-1.0.0.unitypackage",
+            "sha256": "c9ef4fbc2d6dca8bc5b702268a1ef4c8ac56ef355c759bf7b81d48ad63103b5a",
+            "size": 2737054,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-arch",
+            "prefab": "2e8489d4d0602184b92ac2e473e86374",
+            "manifest": "3790790e99831f24f8ef9eff2a471617",
+            "guids": [
+                "2e8489d4d0602184b92ac2e473e86374",
+                "370c98d0f8ed03a4d9d8b81e94883c63",
+                "3a0b1959c5c45034ebfa4de6b282f328",
+                "8b90cc1c9de0f0347b8c046ef663772e",
+                "e0417b76cd3a373419cc3946e24e6804",
+                "e3848b3b6c5795f4ea35bdf5af417772",
+                "f710c67e831381947b53834bafa2df53"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-arch/brick-arch.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-arch/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-arch/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-arch/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-arch/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-arch/Models/brick-arch.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-arch"
+            ],
+            "content": "13fd1e937ff72a8f52c9b4df701afb79324063a1a54519627e42d63f870fb5c2",
+            "parts": [
+                "Brick",
+                "Mortar"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 2,
+            "hidden": false
+        },
+        {
+            "id": "brick-chimney",
+            "name": "Ruined Chimney Stack",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/brick-chimney-1.0.0.unitypackage",
+            "sha256": "12d7f56486e960539873e94c9dad6559e6a4ed9c1cc5025a141fc43cc83cc044",
+            "size": 2876542,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-chimney",
+            "prefab": "2936d2f4686902944b8a80c81c5627c3",
+            "manifest": "ec1098a237eb7e14f9606f239f89c980",
+            "guids": [
+                "2936d2f4686902944b8a80c81c5627c3",
+                "3b9a7e17047e71b49900da4f04a64c84",
+                "8fb11bcb173566943aedee6c0b91541f",
+                "a79107a3dd2b71949999a3e1dc032268",
+                "c215fb8435e41bf4aad04753ad5e1789",
+                "ebffeb2cfc8e54042988250387a79cce",
+                "fcf519816719c2b44a60b5c07ee60f22"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-chimney/brick-chimney.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-chimney/Models/brick-chimney.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-chimney/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-chimney/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-chimney/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-chimney",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-chimney/Materials/Brick.mat"
+            ],
+            "content": "f0ed76eb036c27cba60a220e8bb2a343b506e9039f716a8603e73190ab9be8dd",
+            "parts": [
+                "Brick",
+                "Mortar"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 3,
+            "hidden": false
+        },
+        {
+            "id": "brick-lump",
+            "name": "Mortared Brick Lump",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/brick-lump-1.0.0.unitypackage",
+            "sha256": "5d828eb7810d3b249d5f00c3a5e454779b9eda595b0c7305ab77cc8e3cebc4e1",
+            "size": 2544500,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-lump",
+            "prefab": "7c35fc7e852e4ca4e8f4a85ba39f6a72",
+            "manifest": "e9f6903522a5dac4bad4714a3955313d",
+            "guids": [
+                "078748c428d2816499949ec01a2f4c5e",
+                "2bdad553a31d17d4ba3139de1b61fd4e",
+                "51d14014de7ebe242919535419164356",
+                "7c35fc7e852e4ca4e8f4a85ba39f6a72",
+                "7f39027ab6e19e243a59be98aab81c1e",
+                "c1ce4b7486549d341a027013dfcd2d8f",
+                "f6746d20070b03d45b440c02cd157cba"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-lump/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-lump/Models/brick-lump.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-lump/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-lump/brick-lump.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-lump/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-lump/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-lump"
+            ],
+            "content": "17417b2b0948346ca6c3fd84eff7e7dcadad19c11ddfe31cd2066710ed1303c6",
+            "parts": [
+                "Brick",
+                "Mortar"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 4,
+            "hidden": false
+        },
+        {
+            "id": "brick-pile",
+            "name": "Pile of Bricks",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/brick-pile-1.0.0.unitypackage",
+            "sha256": "d4a06f13813d5dccf9caac6d22691af1324f828fb59b288a2a20e836268cfdd6",
+            "size": 4273424,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pile",
+            "prefab": "844db79f6283dcf41b444427f4902be6",
+            "manifest": "8dcaf4cdc39f0ed4eb7c687373f8dc2d",
+            "guids": [
+                "119763ba7f602e948ae339937c3eb8c0",
+                "402552d6f16c0154db786ab03b2ceb88",
+                "45fd3ed2c5b40d84cbd7283c8498cfba",
+                "68596007fd5e0d945b0ee358df86eb42",
+                "6fc852d26ee37764c8052121b972194b",
+                "844db79f6283dcf41b444427f4902be6",
+                "98041a87119c2ac478096b916b655aef",
+                "cb170238dd61ae64dad79f7255a84eda"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pile/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pile/Materials/Dust.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pile/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pile/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pile",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pile/brick-pile.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pile/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pile/Models/brick-pile.fbx"
+            ],
+            "content": "f7b165edcab99153bfd97281bb8890c69aea1d4e6c3e0416c06a5a4850c7d288",
+            "parts": [
+                "Dust",
+                "Brick",
+                "Mortar"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 5,
+            "hidden": false
+        },
+        {
+            "id": "brick-pillar",
+            "name": "Broken Brick Pillar",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/brick-pillar-1.0.0.unitypackage",
+            "sha256": "6b58ab46ab8286cf8417e750cd8e0c09f63e9f03a41df335121f93d34f1a8fa5",
+            "size": 2553732,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pillar",
+            "prefab": "bbd9d9ff5d2fe0442b383198e7500611",
+            "manifest": "b2adec2bd08bc9942b9b4d4fce471085",
+            "guids": [
+                "1220a4794e63c2c488fb8738a0857128",
+                "1afacb0d58012cc41b4c819d3240abca",
+                "460e6d135584c90419d0281a241323d1",
+                "bbc4c6a70d239a64682b1cdf0791ebd1",
+                "bbd9d9ff5d2fe0442b383198e7500611",
+                "db731131fd66527499045979c63f1f54",
+                "fcde79c5fcf53cf458d965d795cb62c8"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pillar/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pillar/Models/brick-pillar.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pillar/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pillar",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pillar/brick-pillar.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pillar/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-pillar/Materials"
+            ],
+            "content": "740c2a021eac72490401feeabb27c0da56e77e0550e910b39675e2121f4a2e4a",
+            "parts": [
+                "Brick",
+                "Mortar"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 6,
+            "hidden": false
+        },
+        {
+            "id": "brick-wall-broken",
+            "name": "Broken Brick Wall",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/brick-wall-broken-1.0.0.unitypackage",
+            "sha256": "8ce4b538ebd3b46be4988cbe0e09218db1a41af5c0d3928aa41e4f8b43dc9e36",
+            "size": 2799844,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-broken",
+            "prefab": "f8bb1e81d7683de4fb1367feab7fa863",
+            "manifest": "c58f58483832a724bac88ffd51a7f9a0",
+            "guids": [
+                "0c03089e5160f624ea6dbda792e0f10a",
+                "16ae17b2de19cc0499cebf9f2ee20530",
+                "24468c5df28b0ca43be32c3a849dc0c7",
+                "71579ab3659a57c4da3129a96117e542",
+                "acca201b8b4e81c448d7bf91366256c4",
+                "c066b23e9f8663741bc474b6ca2f59b0",
+                "f8bb1e81d7683de4fb1367feab7fa863"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-broken/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-broken/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-broken/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-broken",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-broken/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-broken/Models/brick-wall-broken.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-broken/brick-wall-broken.prefab"
+            ],
+            "content": "cbef3920f259c1ed4b37713193c799b25f2bc72ffabb4388e9e848c5ec10f1c3",
+            "parts": [
+                "Brick",
+                "Mortar"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 7,
+            "hidden": false
+        },
+        {
+            "id": "brick-wall-corner",
+            "name": "Ruined Brick Corner",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/brick-wall-corner-1.0.0.unitypackage",
+            "sha256": "55b7698265433d30405137ae9317c29b5e9ff81a09a884c95b9ec319d6142981",
+            "size": 2912943,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-corner",
+            "prefab": "075e6574bfaade641b8515f8a7a92124",
+            "manifest": "09aec6162ba5b0b4798fc9417770b3e6",
+            "guids": [
+                "075e6574bfaade641b8515f8a7a92124",
+                "4a42d32cfb091964c8a9b9cadeffb763",
+                "4e9af6c60e313b7489ba9af7a76c4bf8",
+                "69957ebfc1646874e8b8abdda00a4199",
+                "7fe91ca6aa36ee2458a42676bae115ff",
+                "c5cc49892a4c5b04faaf1a2e51b16715",
+                "ffe55f67fa854ac4bbb67087cef2c60f"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-corner/brick-wall-corner.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-corner/Models/brick-wall-corner.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-corner/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-corner/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-corner/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-corner",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-corner/Models"
+            ],
+            "content": "462fef067ad8bb7d3d28e984492a5091065ad9848877bbfddfd675d3f50dad51",
+            "parts": [
+                "Brick",
+                "Mortar"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 8,
+            "hidden": false
+        },
+        {
+            "id": "brick-wall-doorway",
+            "name": "Brick Wall with an Arched Doorway",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/brick-wall-doorway-1.0.0.unitypackage",
+            "sha256": "c6d0c51ea30aabe6219cad17ad7e7582fa6bcb55d8b68c0e56a423ddfbfd43a6",
+            "size": 2785402,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-doorway",
+            "prefab": "54bfaca53b2e8214c941ccbcc5a259e1",
+            "manifest": "9bed53552efbeb84298d8b75f4a41ced",
+            "guids": [
+                "3266162b7ad2ebe42ad1ef07d0a2d64b",
+                "54bfaca53b2e8214c941ccbcc5a259e1",
+                "9b4513318fc34f549a0bce5dda88dbed",
+                "a85163799fe78444e900488151f3894c",
+                "b518ffe20c991ea46b1a14c86ba6bc00",
+                "dfbd3bfc3d9da6249ab0f7f17f0b13ae",
+                "f649ecedffd2630458353132976e19cc"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-doorway/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-doorway/brick-wall-doorway.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-doorway",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-doorway/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-doorway/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-doorway/Models/brick-wall-doorway.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-doorway/Models"
+            ],
+            "content": "7e817e2f26246acf05b082e0db8a6bd80d361271026e33e35925f0ba870d7428",
+            "parts": [
+                "Brick",
+                "Mortar"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 9,
+            "hidden": false
+        },
+        {
+            "id": "brick-wall-fallen",
+            "name": "Fallen Brick Wall",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/brick-wall-fallen-1.0.0.unitypackage",
+            "sha256": "921065b0f06f6a6d5ffe1d3977d3a2dc5efdf34db066912f703b8e0910a70c71",
+            "size": 2730613,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-fallen",
+            "prefab": "3d316ffd5d8155349965fe5f2c1bba88",
+            "manifest": "7d1ed7d96417e2543b4899569e317bcb",
+            "guids": [
+                "08669a0833a8b894fa655b00b9393592",
+                "2edb806346943894bb8456fdaef9df06",
+                "390270545a53ba846823d133ebf5dcbf",
+                "3d316ffd5d8155349965fe5f2c1bba88",
+                "6906ebe189df26d42b566ac054222c58",
+                "b04fb35341c9dac44b6e5dd55166b6a1",
+                "f9a8fc76d63e7f54bbdf81e462051f84"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-fallen/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-fallen",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-fallen/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-fallen/brick-wall-fallen.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-fallen/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-fallen/Models/brick-wall-fallen.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-fallen/Materials"
+            ],
+            "content": "cd52103b0754b2feadd5d785bb7e37f4d2e8a1b3c9756881246d949aaf169b75",
+            "parts": [
+                "Brick",
+                "Mortar"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 10,
+            "hidden": false
+        },
+        {
+            "id": "brick-wall-hole",
+            "name": "Brick Wall with a Hole",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/brick-wall-hole-1.0.0.unitypackage",
+            "sha256": "baf2c3c76fd46132f1fd7693996507ed3b39fdbd3cb85e7893af47479baeaaa9",
+            "size": 2813989,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-hole",
+            "prefab": "70956da1843bff6409f7c989a71e8d40",
+            "manifest": "dfcd26fade1d43d4096e121be7387375",
+            "guids": [
+                "1837dd84cfe5a094e8cb915dd5c8129f",
+                "4cc1fb740d60b5844807203d69e18923",
+                "5175abe0717eb2745b73bcc9f6a19fc7",
+                "70956da1843bff6409f7c989a71e8d40",
+                "77364984752fdd742a81df03844f7c06",
+                "d41f7ea9411d7624f9dcbfb8c792bf86",
+                "f2ecdafcf0bbad64f9b49a9a721d2d3c"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-hole/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-hole",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-hole/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-hole/brick-wall-hole.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-hole/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-hole/Models/brick-wall-hole.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-hole/Models"
+            ],
+            "content": "875084138403037b8171a6a6415706b66d25a18733f50fe1edba826880c15c40",
+            "parts": [
+                "Brick",
+                "Mortar"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 11,
+            "hidden": false
+        },
+        {
+            "id": "brick-wall-low",
+            "name": "Low Brick Wall",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/brick-wall-low-1.0.0.unitypackage",
+            "sha256": "1adbcb402d75dc94eb422c7ee16123b068d94cb6ee6350bdbebcaa9dc6c19268",
+            "size": 2569015,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-low",
+            "prefab": "ce6ae2d89762e73428604c877557b536",
+            "manifest": "069be2d4e882fb4498c16c3117278a14",
+            "guids": [
+                "1a9505060d604534c816d6c4862938a6",
+                "1e16e50a75dfbb94f900f1b88cb3d3e7",
+                "45dae4810072bd14fa5de404907ca98b",
+                "79fd0da7a33a51447927e35fe5d7d421",
+                "8cad3cebe6005e44e8428dfd1436aa41",
+                "c134a33fb571b8445a3307842c215109",
+                "ce6ae2d89762e73428604c877557b536"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-low/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-low/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-low/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-low",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-low/Models/brick-wall-low.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-low/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-low/brick-wall-low.prefab"
+            ],
+            "content": "107ae2d73aae3824745dede6382bf48494c357b4ed125289669b28dd2615c545",
+            "parts": [
+                "Brick",
+                "Mortar"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 12,
+            "hidden": false
+        },
+        {
+            "id": "brick-wall-plastered",
+            "name": "Plastered Brick Wall",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/brick-wall-plastered-1.0.0.unitypackage",
+            "sha256": "4cbc0dddc0dc6ccda2ac277df8237447110677a68945a3d922a5c5ec54398917",
+            "size": 3821265,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-plastered",
+            "prefab": "9bb4a40fd2b3b6b418d55dd2bd34b47f",
+            "manifest": "2157b884fb4071a418bd5b21b9fd333e",
+            "guids": [
+                "08e073b4e187016488c8dfe5955206ad",
+                "0caeb95200f34aa48afb9fae3d1ed350",
+                "21333d1c1a36cc3498f336aebf671492",
+                "54982ad197ca6be4894e4f37b287275d",
+                "5c5b5bf8d2e8bda4fab7b736e518ea35",
+                "60e62d894a09ce04191df966af776583",
+                "9bb4a40fd2b3b6b418d55dd2bd34b47f",
+                "cb6b67690b7380f47af41b62bd348a19",
+                "e104e3a64ed05c74d8fa3ecf09822aa3"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-plastered/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-plastered/Models/brick-wall-plastered.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-plastered/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-plastered/Materials/Plaster.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-plastered/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-plastered/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-plastered/brick-wall-plastered.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-plastered/Materials/Render.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-plastered"
+            ],
+            "content": "939ec7e253335ce09b071f6c204aaaae586f16ffc6a5dfe05c71e60fb171710d",
+            "parts": [
+                "Brick",
+                "Mortar",
+                "Plaster",
+                "Render"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 13,
+            "hidden": false
+        },
+        {
+            "id": "brick-wall-window",
+            "name": "Brick Wall with a Window",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/brick-wall-window-1.0.0.unitypackage",
+            "sha256": "bc3924651406758b2a148d68fe7512c2dc52dce1fa6a8966af5e7d80135cff31",
+            "size": 5259613,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-window",
+            "prefab": "962ae353a2638d44d843f8712ce0d2fe",
+            "manifest": "10237ec84e5c03141a48cab83adaac90",
+            "guids": [
+                "4f5aed6a4a848bf4d87aa09e50a149bc",
+                "74d5252b47ac48d46baacb4f296883bc",
+                "84264793022042a429a73ba1158bbe3d",
+                "962ae353a2638d44d843f8712ce0d2fe",
+                "9a7abb2d1c0941b4ebefbdf17ecfcabc",
+                "9fd6f666ec6f5e444979aec629448cdc",
+                "aba3249d927d25b47a35f6ce240b6e80",
+                "abff75c4912f1ed499ac5f9a177a92a9",
+                "f364cdf3b628b374f9e348e0cceb6692"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-window/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-window/Models/brick-wall-window.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-window/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-window/brick-wall-window.prefab",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-window/Materials/Broken_Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-window",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-window/Materials/Concrete.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-window/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/brick-wall-window/Materials/Brick.mat"
+            ],
+            "content": "6083b14fcafad36ac47ad98ef68b85ce99b3527b40b3af07befc761e49a740dd",
+            "parts": [
+                "Brick",
+                "Mortar",
+                "Concrete",
+                "Broken Concrete"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 14,
+            "hidden": false
+        },
+        {
+            "id": "bricks-scattered",
+            "name": "Scattered Bricks",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/bricks-scattered-1.0.0.unitypackage",
+            "sha256": "6f16e948f0889d3df81b9c88b672c1730d973315a4551da14a0552dfa720b1e3",
+            "size": 2433779,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/bricks-scattered",
+            "prefab": "dbf1abdb1a0c6434787e30c9781e4481",
+            "manifest": "cfa80479ddc53a0499ebcfbc31681d5f",
+            "guids": [
+                "266e5f86af831b547b6dc68e0dfe75d1",
+                "38004a6fc74bc5b4ea8ede9ae9ce6246",
+                "67298c5d912be164d9eb8c182777c7cc",
+                "79b4019d2dde8a8488149cb16ff1af2a",
+                "a4717ca7a5e39ca41b1d335270be3b4d",
+                "b75bb1073bc2ec94eaae03e2d745f3ee",
+                "dbf1abdb1a0c6434787e30c9781e4481"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/bricks-scattered/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/bricks-scattered/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/bricks-scattered/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/bricks-scattered",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/bricks-scattered/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/bricks-scattered/Models/bricks-scattered.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/bricks-scattered/bricks-scattered.prefab"
+            ],
+            "content": "69f102d790a4f3428c3e4e25ae4c5eb5f4a44c8f4dfae3e5e8639a25c0f6dacb",
+            "parts": [
+                "Mortar",
+                "Brick"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 15,
+            "hidden": false
+        },
+        {
+            "id": "fireplace-ruin",
+            "name": "Ruined Fireplace",
+            "category": "Ruins & Debris/Brick Ruins",
+            "tags": "ruin, debris, brick, block, wall",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-110039/fireplace-ruin-1.0.0.unitypackage",
+            "sha256": "1c04bce1d2ced4297cd96e2ba81c0c614bf7d118c00cebc288bc7ed601eb8922",
+            "size": 4203840,
+            "folder": "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/fireplace-ruin",
+            "prefab": "d95637bd288b25f44be8be9e257692ba",
+            "manifest": "6eb02a21b89919d4ca704b13db2ae7a4",
+            "guids": [
+                "24bc8e3998c75b745ad4c81d32b08b9f",
+                "43c180c8f2983004bb40f86c0d525c88",
+                "43d8b96aac032b14a8f808bff0675a7d",
+                "734374f7078c1c043af702b5a19ee36e",
+                "c4f8a0655a4e1024b9c923681f5812ad",
+                "c95e0d238b2d03245bad7f55cd116f0c",
+                "d3fdca5ae1620934fbd53b6476f9b28a",
+                "d54ee0551a561cd48b944870d7682680",
+                "d95637bd288b25f44be8be9e257692ba"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/fireplace-ruin/Models",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/fireplace-ruin/Materials/Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/fireplace-ruin/Materials",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/fireplace-ruin/Materials/Brick.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/fireplace-ruin/Materials/Mortar.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/fireplace-ruin/Materials/Broken_Stone.mat",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/fireplace-ruin/Models/fireplace-ruin.fbx",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/fireplace-ruin",
+                "Assets/BUNnnNY_Tool/Props/Ruins & Debris/Brick Ruins/fireplace-ruin/fireplace-ruin.prefab"
+            ],
+            "content": "cd709c9ac3c9491b0e748204a34ad1310415c777dd3d3e98206cb10a89d0080f",
+            "parts": [
+                "Brick",
+                "Mortar",
+                "Stone",
+                "Broken Stone"
+            ],
+            "sheet": "ruins-debris-brick-ruins-01",
+            "cell": 16,
+            "hidden": false
         }
     ],
     "shared": [
@@ -70559,6 +71267,16 @@
             "guid": "04ee98de9283c624499f0396ce8851c9",
             "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Glaze_Normal.jpg",
             "hash": "6494ae5ea050fc6241c80af63836a1377a0927e4b944d92e0747a66ff540ab6e"
+        },
+        {
+            "guid": "ba2829916993ba341985dde0523e203f",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Stone_Color.jpg",
+            "hash": "31a28af4410fb6292d481df5b8214dead529812bc45c4b671ee0f8b1c7756c2a"
+        },
+        {
+            "guid": "ad5302075587d1e4c923da26a1a05e14",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/ruin_surfaces/Ruin_Stone_Normal.jpg",
+            "hash": "d5f47863327d7ce4affdd9c67c6b9e47a253cefcadf39baf3feda3e9f9e71883"
         }
     ]
 }
