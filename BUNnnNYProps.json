@@ -3,6 +3,7 @@
     "categories": [
         "Architecture/Outdoor Structures",
         "Buildings/Apartments",
+        "Containers & Storage/Cans, Tins & Bottles",
         "Electronics & Appliances/Audio & Video",
         "Electronics & Appliances/Clocks & Timepieces",
         "Food & Kitchen/Cookware",
@@ -43,6 +44,15 @@
             "size": 337996,
             "columns": 8,
             "rows": 4,
+            "cellPixels": 256
+        },
+        {
+            "id": "containers-storage-cans-tins-bottles-01",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-081423/containers-storage-cans-tins-bottles-01-deebd794.jpg",
+            "sha256": "deebd794cfc5a0780132d7101796a8e47049ea21ccbd1ae54e7b27f706a7b070",
+            "size": 51670,
+            "columns": 8,
+            "rows": 1,
             "cellPixels": 256
         },
         {
@@ -3193,6 +3203,300 @@
             ],
             "sheet": "buildings-apartments-01",
             "cell": 30,
+            "hidden": false
+        },
+        {
+            "id": "bin-bread",
+            "name": "Enamel Bread Bin",
+            "category": "Containers & Storage/Cans, Tins & Bottles",
+            "tags": "metal, container, storage",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-081423/bin-bread-1.0.0.unitypackage",
+            "sha256": "5c38ee4b33afe99112d30049934e50f419a32232135d3695a77a0db922d82989",
+            "size": 1518406,
+            "folder": "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/bin-bread",
+            "prefab": "b8839dfcb37ada940967fb03e7e9f3d4",
+            "manifest": "ef8d5089c642174478de3750a3f99c71",
+            "guids": [
+                "03b81df2e0640864587c60c5347aca1e",
+                "28b9f05860a15ac4c875472a41ad3cf4",
+                "3a9c3d1f8fe64a84eb7d8608c417cd53",
+                "5820ce015ed0b8b46aa72d1d78354880",
+                "60bf62c560aedc04a95cef696949dc7d",
+                "637b5494997f35c4994d82f75589ad66",
+                "79e057ba474532a4baa2a5c4c1e4378e",
+                "7e144ad29d9ba484e931ac69a04a9da4",
+                "acdbd69cb602cc143b89145a2accc61f",
+                "b8839dfcb37ada940967fb03e7e9f3d4"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/bin-bread/Materials/Enamel.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/bin-bread",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/bin-bread/Materials",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/bin-bread/Materials/Wood.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/bin-bread/Models/bin-bread.fbx",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/bin-bread/Materials/Rim.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/bin-bread/Models",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/bin-bread/Textures",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/bin-bread/Materials/Print.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/bin-bread/bin-bread.prefab"
+            ],
+            "content": "7a8de653083057a1d86c9234bb91576c533d75e1ddbcfebea3b48d6107bb8fd2",
+            "parts": [
+                "Enamel",
+                "Rim",
+                "Print",
+                "Wood"
+            ],
+            "sheet": "containers-storage-cans-tins-bottles-01",
+            "cell": 0,
+            "hidden": false
+        },
+        {
+            "id": "can-milk-churn",
+            "name": "Milk Churn",
+            "category": "Containers & Storage/Cans, Tins & Bottles",
+            "tags": "metal, container, storage",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-081423/can-milk-churn-1.0.0.unitypackage",
+            "sha256": "bac6f4f5b861869496f3adf5cd25e3bd58ad184dd2f97d02a16d5a8950ed272a",
+            "size": 1030918,
+            "folder": "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/can-milk-churn",
+            "prefab": "e502c89c8d1b813468d71a5dc14a2dbe",
+            "manifest": "eac5baef6018661428fd8cd04d911fbc",
+            "guids": [
+                "08040feb34420744f80ebedca4b59ecc",
+                "68352b42299bb2e4aa6113475b80eec1",
+                "98e53583a8231a449864545b4cbec281",
+                "a0a5a67dc02896b4da13278d64c74e75",
+                "aad99e536b67e5b46b6b4261154b9cf0",
+                "e502c89c8d1b813468d71a5dc14a2dbe",
+                "e9bea4cdc72c07c45ab3f684d4a29c56",
+                "f309e3703222fad4da362d647421f6fa"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/can-milk-churn/Textures",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/can-milk-churn",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/can-milk-churn/Models",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/can-milk-churn/Models/can-milk-churn.fbx",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/can-milk-churn/Materials",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/can-milk-churn/can-milk-churn.prefab",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/can-milk-churn/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/can-milk-churn/Materials/Brass.mat"
+            ],
+            "content": "b62b277ef871965518edcaeec41cb2ae383cfb0d17d4baac4e3e602d4fa990c8",
+            "parts": [
+                "Steel",
+                "Brass"
+            ],
+            "sheet": "containers-storage-cans-tins-bottles-01",
+            "cell": 1,
+            "hidden": false
+        },
+        {
+            "id": "tin-biscuit",
+            "name": "Biscuit Tin",
+            "category": "Containers & Storage/Cans, Tins & Bottles",
+            "tags": "metal, container, storage",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-081423/tin-biscuit-1.0.0.unitypackage",
+            "sha256": "a89139cc1934032d16145dc147693195f88b1315bd983655c677cea9a6120ae7",
+            "size": 650297,
+            "folder": "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-biscuit",
+            "prefab": "c686acd6504ae41468b041df488b5e29",
+            "manifest": "1af68f20b31352e4db2a022d100799a6",
+            "guids": [
+                "068172a63e7ee2a499c6bd66093d5fdd",
+                "1508c834b53548549b58051501f2d241",
+                "38281bc57da4bc3459b1ca1387836731",
+                "644233e27680716418c574970a355fec",
+                "6e0b93554ac5d184499fa9ac8c1319ab",
+                "acac8243ac968a449b8c25de6d1735f1",
+                "c686acd6504ae41468b041df488b5e29",
+                "c6a159a2d2d152043b560952eb51e883",
+                "e7e2910c23ded3d408193682c8c99743",
+                "f986a8d0d444f5747a375c4eee4cf4f2"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-biscuit",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-biscuit/Models",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-biscuit/Materials/Tin.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-biscuit/Materials/Gold.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-biscuit/Textures",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-biscuit/Materials/Enamel.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-biscuit/tin-biscuit.prefab",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-biscuit/Models/tin-biscuit.fbx",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-biscuit/Materials",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-biscuit/Materials/Fix_Side.mat"
+            ],
+            "content": "6a72028bf572805dfcb5671ec2f984d57995b5c85958939b591ae66b08e23ef6",
+            "parts": [
+                "Tin",
+                "Side",
+                "Enamel",
+                "Gold"
+            ],
+            "sheet": "containers-storage-cans-tins-bottles-01",
+            "cell": 2,
+            "hidden": false
+        },
+        {
+            "id": "tin-cookie-round",
+            "name": "Round Cookie Tin",
+            "category": "Containers & Storage/Cans, Tins & Bottles",
+            "tags": "metal, container, storage",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-081423/tin-cookie-round-1.0.0.unitypackage",
+            "sha256": "ef70d38fc133009b81f339d2999ee78054b3051afde101a2ce579891e547d556",
+            "size": 997063,
+            "folder": "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-cookie-round",
+            "prefab": "9609783eabd7cc546b4101d09ee2fe9e",
+            "manifest": "071f8bf328a43e14d8f540f6d6b44b3e",
+            "guids": [
+                "2481fc1c553babe4a957f0db3c90e935",
+                "374a2e8f91d19f4449ed5a190cf206a1",
+                "4771fe24d2cf3744088063bdf44eab27",
+                "58564d0cdbb6061468a3cd2a227d55f9",
+                "79bf8a49e3d404f4daafa0a0e23d7760",
+                "92b166f8ca14a4943bdf29a4b8e24a1b",
+                "92c21948abab8dc4780625d1cac59244",
+                "9609783eabd7cc546b4101d09ee2fe9e",
+                "a48549cd220d5b244a9de060d971b31c",
+                "b40a3efa6a3d4cb40adff609b314ffaa",
+                "cd39c7138e4d3c44e908089bae61d5d4",
+                "f1e80866e809976488b682040fc8a2e4"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-cookie-round/Textures/Box_print_biscuit_lid_2048_Normal.jpg",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-cookie-round/Materials/Blue.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-cookie-round/Materials",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-cookie-round/Materials/Tin.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-cookie-round/Models/tin-cookie-round.fbx",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-cookie-round",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-cookie-round/Textures/Box_print_biscuit_lid.jpg",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-cookie-round/tin-cookie-round.prefab",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-cookie-round/Materials/Fix_Lid.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-cookie-round/Textures",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-cookie-round/Materials/Fix_Side.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-cookie-round/Models"
+            ],
+            "content": "d619da954f6473061f9af7d0306928db391e5cebf13200dade95f1768e6a3589",
+            "parts": [
+                "Tin",
+                "Side",
+                "Blue",
+                "Lid"
+            ],
+            "sheet": "containers-storage-cans-tins-bottles-01",
+            "cell": 3,
+            "hidden": false
+        },
+        {
+            "id": "tin-first-aid",
+            "name": "First Aid Tin",
+            "category": "Containers & Storage/Cans, Tins & Bottles",
+            "tags": "metal, container, storage",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-081423/tin-first-aid-1.0.0.unitypackage",
+            "sha256": "f0aaff83c78c4f1b12548aa6a37155aa941da0d7cc4d5872b8ca346a899bf5bb",
+            "size": 822748,
+            "folder": "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-first-aid",
+            "prefab": "4bbf10242c94ad7488c7f230c3948601",
+            "manifest": "8ba80a391d4450c4a9e41bd82946e7dc",
+            "guids": [
+                "03b55c0ec344c934c8077c801fe8a206",
+                "06ee9be9dd06dee49ba1e320a144b0e0",
+                "0a55ab3a34aa5aa4aa2b49841412088e",
+                "2a48577a115304347a08c5a3b702ea48",
+                "336713c50d1f9d742b78946f50edcc69",
+                "41b6b4312414b7244813e8f0ef8e563d",
+                "41edcc69cc148be488c8470592a2db9e",
+                "4bbf10242c94ad7488c7f230c3948601",
+                "6001986dec49d8e4bb7a5be3297c6669",
+                "927281903dcddc04597da23526b7a9a7",
+                "d493fe9718f31d747ab2e078a409fe4f",
+                "fbcff955b323b45468a3138a40ed7062"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-first-aid/Textures",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-first-aid/Models/tin-first-aid.fbx",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-first-aid/Materials/Green.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-first-aid",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-first-aid/Textures/Box_print_aid_lid_2048.jpg",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-first-aid/Models",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-first-aid/Materials",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-first-aid/tin-first-aid.prefab",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-first-aid/Materials/Steel.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-first-aid/Materials/Fix_Lid.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-first-aid/Textures/Box_print_aid_lid_2048_Normal.jpg",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-first-aid/Materials/Metal.mat"
+            ],
+            "content": "8cf04eb6cd6d16f1acc3d7e3c94c50abc7397cc5aeb34c1586946d0f15ea4bb4",
+            "parts": [
+                "Steel",
+                "Metal",
+                "Green",
+                "Lid"
+            ],
+            "sheet": "containers-storage-cans-tins-bottles-01",
+            "cell": 4,
+            "hidden": false
+        },
+        {
+            "id": "tin-tea-caddy",
+            "name": "Tea Caddy",
+            "category": "Containers & Storage/Cans, Tins & Bottles",
+            "tags": "metal, container, storage",
+            "version": "1.0.0",
+            "minToolVersion": "2.0.0",
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-081423/tin-tea-caddy-1.0.0.unitypackage",
+            "sha256": "2d86d3f6d2bfc6c491acda5d0348930bebc46948b9413e167c2dafb222b543a8",
+            "size": 753774,
+            "folder": "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-tea-caddy",
+            "prefab": "553ab8a5065fba243b7026b3ceae14b9",
+            "manifest": "26edad2543d08ee4db2d9ac93afc500d",
+            "guids": [
+                "1a5db57b9cf9a9e4aad71266fb9d7c9f",
+                "25d1cac83c911d94ab61948110f246eb",
+                "322e053ddb2cb334fb83c59366a1b74c",
+                "3bf08440bffa496419698bbd482f5854",
+                "553ab8a5065fba243b7026b3ceae14b9",
+                "630500e0951b89c47b4c33b6aaba2347",
+                "9b229a89c1d4c3542a648d49caad168e",
+                "a29b14cdc3d93c94dbac6b9d02d51880",
+                "a31b575f1fdec864db6f8994fd86d737",
+                "af71d6cd57fa4cc418ad0517e028f456",
+                "edcdb78216985454fb8b960578455078",
+                "fcf909e9a6d525349b57957beb2196bd"
+            ],
+            "paths": [
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-tea-caddy/Materials",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-tea-caddy/Models",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-tea-caddy/Materials/Tin.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-tea-caddy/Materials/Fix_Side.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-tea-caddy/tin-tea-caddy.prefab",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-tea-caddy/Textures/Box_print_tea_side_2048.jpg",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-tea-caddy/Materials/Green.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-tea-caddy/Textures",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-tea-caddy/Textures/Box_print_tea_side_2048_Normal.jpg",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-tea-caddy/Materials/Gold.mat",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-tea-caddy",
+                "Assets/BUNnnNY_Tool/Props/Containers & Storage/Cans, Tins & Bottles/tin-tea-caddy/Models/tin-tea-caddy.fbx"
+            ],
+            "content": "8700545f13479a11db75c1e0ec557c6353a17bf7065d930b9d84f9a9eb60c282",
+            "parts": [
+                "Tin",
+                "Side",
+                "Green",
+                "Gold"
+            ],
+            "sheet": "containers-storage-cans-tins-bottles-01",
+            "cell": 5,
             "hidden": false
         },
         {
@@ -61739,6 +62043,41 @@
             "guid": "75ef47c312f9dd8469e39b5680b35bf0",
             "path": "Assets/BUNnnNY_Tool/Props/Shared/art_surfaces/Art_Foil_Normal.jpg",
             "hash": "037dbcebe38c7eb8a7f0fed402868ae5f2c58c6cd9a27832e5bcda444b429821"
+        },
+        {
+            "guid": "aa891b5eae72fbf4991941fec3f6b0c1",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/box_surfaces",
+            "hash": "a2a9c8c52ff9a178eee20c63debb733c4a2f11e363c23b9208a63576020a0e72"
+        },
+        {
+            "guid": "01341c50dca2aef46a24a9f2248ff08c",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/box_surfaces/Box_Tin_Color.jpg",
+            "hash": "28dca25a73ac709874f89e9ccb6da53096271bdc0f7230e59e0dce5095432a27"
+        },
+        {
+            "guid": "76d1b79347ce59441a11513e0c56228e",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/box_surfaces/Box_Tin_Normal.jpg",
+            "hash": "b8f2b2e4af6ae6310f006b3e90b45620c58a648285abc75deed284f91b3508ee"
+        },
+        {
+            "guid": "45443bae7441e324b8978ddfa3a856f5",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/box_surfaces/Box_Zinc_Color.jpg",
+            "hash": "7773bd0bacb3824a9bb169eec7da65912aa25ac350e18c2e3d486029b8f9e36a"
+        },
+        {
+            "guid": "97d7555b39048f6469b8de9ae0c53514",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/box_surfaces/Box_Zinc_Normal.jpg",
+            "hash": "98a7c00467e99b4f377fce35b7c53ae4a9c296a69f21e73fc0257ccabfe1aff8"
+        },
+        {
+            "guid": "94f2ddec53ecd2742933b0e9ee96e49a",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/box_surfaces/Box_print_biscuit_side_2048.jpg",
+            "hash": "993a1e231c25b375819f5f9539c01f3ca9824eabfe12c42b608138bfbdec4072"
+        },
+        {
+            "guid": "86aba01c737045d42b6b47e5e5678ef7",
+            "path": "Assets/BUNnnNY_Tool/Props/Shared/box_surfaces/Box_print_biscuit_side_2048_Normal.jpg",
+            "hash": "5f37b0ef5bb6ae99c5662dd1f58010d8b68a92a6142a0bf44ac023ef25967528"
         }
     ]
 }
