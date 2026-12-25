@@ -182,9 +182,9 @@
         },
         {
             "id": "industrial-infrastructure-gears-01",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-185357/industrial-infrastructure-gears-01-9b48947e.jpg",
-            "sha256": "9b48947ec70fb7277945864c30ef3ac1bea93da764f32e9b1b47b09b42886158",
-            "size": 437187,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-043603/industrial-infrastructure-gears-01-e4e3ef97.jpg",
+            "sha256": "e4e3ef97caacb06ffd21023fa579a784637d1fb3d314734d1bb96f80078827fe",
+            "size": 437120,
             "columns": 8,
             "rows": 7,
             "cellPixels": 256
@@ -29653,11 +29653,11 @@
             "name": "Bunny Swirl Sprocket",
             "category": "Industrial & Infrastructure/Gears",
             "tags": "gear, cog, sprocket, chainring, metal, machine, steampunk",
-            "version": "1.1.0",
+            "version": "1.1.1",
             "minToolVersion": "2.0.0",
-            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261223-185357/sprocket-bunny-swirl-1.1.0.unitypackage",
-            "sha256": "e0adfc1e9a5eb509f74cdabc0d2d162a0edf32286e9935f24eb25888af0a4e0c",
-            "size": 4010845,
+            "url": "https://github.com/BUNnnNY1004/BUNnnNY_Props/releases/download/props-20261225-043603/sprocket-bunny-swirl-1.1.1.unitypackage",
+            "sha256": "8d2cd038aee3a2e8c3102c3fd5ef1bcb90f28259408e5fc0e12ac91fc89fefa8",
+            "size": 4048775,
             "folder": "Assets/BUNnnNY_Tool/Props/Industrial & Infrastructure/Gears/sprocket-bunny-swirl",
             "prefab": "8a0fd8d7ce819aa4d8fdfda80dff5df5",
             "manifest": "929988f8073d85740adae75bc44554d1",
@@ -29701,7 +29701,7 @@
                 "Assets/BUNnnNY_Tool/Props/Industrial & Infrastructure/Gears/sprocket-bunny-swirl/Textures/Worn_Color_Gold.jpg",
                 "Assets/BUNnnNY_Tool/Props/Industrial & Infrastructure/Gears/sprocket-bunny-swirl/Textures/Worn_Normal.jpg"
             ],
-            "content": "4431cf57521b0a9ff3d28aecdb2b721bbb69e42a487c9c13b47336fdedfedbf4",
+            "content": "6c35651bf3482ba8c1c484a8da799bdcc7f295997d68783f972606c27980624d",
             "parts": [
                 "Teeth",
                 "Spokes",
